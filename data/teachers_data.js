@@ -547,7 +547,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -702,6 +701,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech002-11"
       },
       {
+        "code": "CDLTCGKL15_2\n026",
+        "subject": "Gia công trên máy tiện CNC (***)",
+        "className": "CD26CGKL-LT",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X5.101(TCNC)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech002-12"
+      },
+      {
         "code": "CD25CDT24",
         "subject": "Gia công trên máy CNC",
         "className": "CD25CDT2",
@@ -728,7 +745,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "rose",
-        "id": "bctech002-12"
+        "id": "bctech002-13"
       },
       {
         "code": "CD25CGKL18",
@@ -746,7 +763,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "bctech002-13"
+        "id": "bctech002-14"
       }
     ]
   },
@@ -850,47 +867,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech003-4"
       },
       {
-        "code": "CD25CGKL15",
-        "subject": "Gia công nguội cơ bản",
-        "className": "CD25CGKL",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "violet",
-        "id": "bctech003-5"
-      },
-      {
-        "code": "CD25CGKL15",
-        "subject": "Gia công nguội cơ bản",
-        "className": "CD25CGKL",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          17
-        ],
-        "color": "violet",
-        "id": "bctech003-6"
-      },
-      {
         "code": "TC15QTM24",
         "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
         "className": "T26CGKL2",
@@ -916,7 +892,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "bctech003-7"
+        "id": "bctech003-5"
       },
       {
         "code": "TC15QTM24",
@@ -931,7 +907,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "bctech003-8"
+        "id": "bctech003-6"
       },
       {
         "code": "TC26CGKL15",
@@ -960,7 +936,26 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "violet",
-        "id": "bctech003-9"
+        "id": "bctech003-7"
+      },
+      {
+        "code": "CD25CGKL15",
+        "subject": "Gia công nguội cơ bản",
+        "className": "CD25CGKL",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          17
+        ],
+        "color": "violet",
+        "id": "bctech003-8"
       },
       {
         "code": "CD25CGKL27",
@@ -976,7 +971,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech003-10"
+        "id": "bctech003-9"
       },
       {
         "code": "CD25CGKL27",
@@ -996,6 +991,28 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
+        "id": "bctech003-10"
+      },
+      {
+        "code": "CD25CGKL15",
+        "subject": "Gia công nguội cơ bản",
+        "className": "CD25CGKL",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "violet",
         "id": "bctech003-11"
       },
       {
@@ -1123,10 +1140,10 @@ const ALL_TEACHERS_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
-          15
+          15,
+          16
         ],
         "color": "emerald",
         "id": "bctech004-5"
@@ -1145,10 +1162,10 @@ const ALL_TEACHERS_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
-          15
+          15,
+          16
         ],
         "color": "emerald",
         "id": "bctech004-6"
@@ -1830,22 +1847,20 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech008-1"
       },
       {
-        "code": "CD25CNOT22",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
+        "code": "CD25CNOT25",
+        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
         "className": "CD25CNOT1 ...",
         "dow": 2,
         "periods": [
           11,
           12,
-          13,
-          14
+          13
         ],
         "room": "P.ONLINE",
         "weeks": [
-          15,
           16
         ],
-        "color": "orange",
+        "color": "teal",
         "id": "bctech008-2"
       },
       {
@@ -2119,13 +2134,13 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.101(X.GAM)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "teal",
         "id": "bctech008-13"
@@ -2144,31 +2159,33 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.101(X.GAM)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "teal",
         "id": "bctech008-14"
       },
       {
-        "code": "CD25CNOT25",
-        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
+        "code": "CD25CNOT22",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
         "className": "CD25CNOT1 ...",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          11,
-          12,
-          13
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "P.ONLINE",
+        "room": "DN",
         "weeks": [
+          15,
           16
         ],
-        "color": "teal",
+        "color": "orange",
         "id": "bctech008-15"
       },
       {
@@ -2197,6 +2214,22 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
+        ],
+        "color": "violet",
+        "id": "bctech008-17"
+      },
+      {
+        "code": "TC25CNOT19",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
+        "className": "T25CNOT1 ...",
+        "dow": 8,
+        "periods": [
+          6,
           7,
           8,
           9
@@ -2210,22 +2243,6 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "violet",
-        "id": "bctech008-17"
-      },
-      {
-        "code": "TC25CNOT19",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
-        "className": "T25CNOT1 ...",
-        "dow": 8,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
         ],
         "color": "violet",
         "id": "bctech008-18"
@@ -2312,12 +2329,15 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "2X3.202(ĐCO)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "bctech009-4"
@@ -2331,15 +2351,12 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "2X3.202(ĐCO)",
         "weeks": [
-          13,
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "bctech009-5"
@@ -2378,11 +2395,16 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "2X3.202(ĐCO)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "bctech009-7"
@@ -2395,16 +2417,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "2X3.202(ĐCO)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "bctech009-8"
@@ -2639,8 +2656,8 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech009-18"
       },
       {
-        "code": "CDLTCNOT09",
-        "subject": "Điện tử cơ bản",
+        "code": "CDLTCNOT10",
+        "subject": "Sửa chữa mạng truyền thông trên ô tô",
         "className": "CD26CNOT3-LT",
         "dow": 7,
         "periods": [
@@ -2652,51 +2669,19 @@ const ALL_TEACHERS_DATABASE =
         "room": "2X4.101(ĐIOT1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "rose",
+        "color": "blue",
         "id": "bctech009-19"
       },
       {
         "code": "CDLTCNOT09",
         "subject": "Điện tử cơ bản",
-        "className": "CD26CNOT3-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2X4.101(ĐIOT1)",
-        "weeks": [
-          19
-        ],
-        "color": "rose",
-        "id": "bctech009-20"
-      },
-      {
-        "code": "CDLTCNOT10",
-        "subject": "Sửa chữa mạng truyền thông trên ô tô",
-        "className": "CD26CNOT3-LT",
-        "dow": 7,
-        "periods": [
-          8,
-          9
-        ],
-        "room": "2X4.101(ĐIOT1)",
-        "weeks": [
-          19
-        ],
-        "color": "blue",
-        "id": "bctech009-21"
-      },
-      {
-        "code": "CDLTCNOT10",
-        "subject": "Sửa chữa mạng truyền thông trên ô tô",
         "className": "CD26CNOT3-LT",
         "dow": 7,
         "periods": [
@@ -2708,15 +2693,15 @@ const ALL_TEACHERS_DATABASE =
         "room": "2X4.101(ĐIOT1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "blue",
-        "id": "bctech009-22"
+        "color": "rose",
+        "id": "bctech009-20"
       },
       {
         "code": "CD25CNOT23",
@@ -2732,7 +2717,24 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech009-23"
+        "id": "bctech009-21"
+      },
+      {
+        "code": "CD25CNOT28",
+        "subject": "Kỹ thuật lái xe ô tô",
+        "className": "CD25CNOT3 ...",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          11
+        ],
+        "color": "blue",
+        "id": "bctech009-22"
       },
       {
         "code": "CD25CNOT28",
@@ -2752,24 +2754,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "bctech009-24"
-      },
-      {
-        "code": "CD25CNOT28",
-        "subject": "Kỹ thuật lái xe ô tô",
-        "className": "CD25CNOT3 ...",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          11
-        ],
-        "color": "blue",
-        "id": "bctech009-25"
+        "id": "bctech009-23"
       },
       {
         "code": "CD25CNOT23",
@@ -2791,6 +2776,38 @@ const ALL_TEACHERS_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "blue",
+        "id": "bctech009-24"
+      },
+      {
+        "code": "CDLTCNOT09",
+        "subject": "Điện tử cơ bản",
+        "className": "CD26CNOT3-LT",
+        "dow": 8,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "2X4.101(ĐIOT1)",
+        "weeks": [
+          19
+        ],
+        "color": "rose",
+        "id": "bctech009-25"
+      },
+      {
+        "code": "CDLTCNOT10",
+        "subject": "Sửa chữa mạng truyền thông trên ô tô",
+        "className": "CD26CNOT3-LT",
+        "dow": 8,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "2X4.101(ĐIOT1)",
+        "weeks": [
+          19
         ],
         "color": "blue",
         "id": "bctech009-26"
@@ -3075,6 +3092,39 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech011-2"
       },
       {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "className": "CD25CNOT1 ...",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "bctech011-3"
+      },
+      {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "className": "CD25CNOT1 ...",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "bctech011-4"
+      },
+      {
         "code": "TC23CNOT24",
         "subject": "Thực hành nâng cao",
         "className": "T25CNOT1 ...",
@@ -3105,7 +3155,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "rose",
-        "id": "bctech011-3"
+        "id": "bctech011-5"
       },
       {
         "code": "TC23CNOT24",
@@ -3132,7 +3182,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "rose",
-        "id": "bctech011-4"
+        "id": "bctech011-6"
       },
       {
         "code": "TC23CNOT24",
@@ -3150,39 +3200,6 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "rose",
-        "id": "bctech011-5"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "className": "CD25CNOT1 ...",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "1X.ĐIOTO1",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
-        "id": "bctech011-6"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "className": "CD25CNOT1 ...",
-        "dow": 3,
-        "periods": [
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
         "id": "bctech011-7"
       },
       {
@@ -3223,12 +3240,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1X.ĐIOTO2(EV)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "rose",
         "id": "bctech011-9"
@@ -3244,9 +3258,12 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "1X.ĐIOTO2(EV)",
         "weeks": [
-          17
+          13,
+          14,
+          15,
+          16
         ],
         "color": "rose",
         "id": "bctech011-10"
@@ -4615,22 +4632,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech014-18"
       },
       {
-        "code": "CD26CNOT10",
-        "subject": "Dung sai lắp ghép và đo lường",
-        "className": "CD26CNOT3 ...",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          8,
-          9
-        ],
-        "color": "orange",
-        "id": "bctech014-19"
-      },
-      {
         "code": "TC25CNOT22",
         "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển động cơ",
         "className": "T25CNOT5",
@@ -4647,7 +4648,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech014-20"
+        "id": "bctech014-19"
       },
       {
         "code": "TC25CNOT22",
@@ -4668,7 +4669,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech014-21"
+        "id": "bctech014-20"
       },
       {
         "code": "TC25CNOT22",
@@ -4700,6 +4701,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
+        "id": "bctech014-21"
+      },
+      {
+        "code": "CD26CNOT10",
+        "subject": "Dung sai lắp ghép và đo lường",
+        "className": "CD26CNOT3 ...",
+        "dow": 8,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          8,
+          9
+        ],
+        "color": "orange",
         "id": "bctech014-22"
       }
     ]
@@ -5219,39 +5236,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech016-7"
       },
       {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "className": "CD26CNOT1",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.103(X.ĐCƠ)",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech016-8"
-      },
-      {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "className": "CD26CNOT1",
-        "dow": 3,
-        "periods": [
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech016-9"
-      },
-      {
         "code": "TC26CNOT10",
         "subject": "Dung sai lắp ghép và đo lường",
         "className": "T26CNOT3",
@@ -5265,7 +5249,22 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech016-10"
+        "id": "bctech016-8"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "className": "CD26CNOT3 ...",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech016-9"
       },
       {
         "code": "TC26HAN10",
@@ -5297,7 +5296,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech016-11"
+        "id": "bctech016-10"
       },
       {
         "code": "CD26HAN10",
@@ -5316,7 +5315,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech016-12"
+        "id": "bctech016-11"
       },
       {
         "code": "CD26CNOT09",
@@ -5343,7 +5342,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech016-13"
+        "id": "bctech016-12"
       },
       {
         "code": "TC26HAN10",
@@ -5362,7 +5361,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech016-14"
+        "id": "bctech016-13"
       },
       {
         "code": "CD26CNOT09",
@@ -5380,22 +5379,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech016-15"
-      },
-      {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "className": "CD26CNOT3 ...",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech016-16"
+        "id": "bctech016-14"
       },
       {
         "code": "CD26HAN10",
@@ -5427,7 +5411,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech016-17"
+        "id": "bctech016-15"
       },
       {
         "code": "CD26CTCK10",
@@ -5446,6 +5430,39 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "violet",
+        "id": "bctech016-16"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "className": "CD26CNOT1",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech016-17"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "className": "CD26CNOT1",
+        "dow": 7,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
         "id": "bctech016-18"
       },
       {
@@ -5474,13 +5491,13 @@ const ALL_TEACHERS_DATABASE =
         "code": "CD26CTCK12",
         "subject": "Vẽ kỹ thuật",
         "className": "CD26CTCK1",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
+          1,
+          2,
+          3,
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -5539,24 +5556,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech017-1"
       },
       {
-        "code": "CDLTCNOT08",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
-        "className": "CD26CNOT1-LT ...",
-        "dow": 2,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.108",
-        "weeks": [
-          20
-        ],
-        "color": "orange",
-        "id": "bctech017-2"
-      },
-      {
         "code": "TC25CNOT19",
         "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
         "className": "T25CNOT5",
@@ -5586,7 +5585,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "violet",
-        "id": "bctech017-3"
+        "id": "bctech017-2"
       },
       {
         "code": "TC25CNOT20",
@@ -5605,7 +5604,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech017-4"
+        "id": "bctech017-3"
       },
       {
         "code": "TC25CNOT19",
@@ -5637,7 +5636,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "violet",
-        "id": "bctech017-5"
+        "id": "bctech017-4"
       },
       {
         "code": "CDLTCNOT08",
@@ -5655,7 +5654,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech017-6"
+        "id": "bctech017-5"
       },
       {
         "code": "CDLTCNOT08",
@@ -5671,17 +5670,17 @@ const ALL_TEACHERS_DATABASE =
         "room": "1A.107",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "bctech017-7"
+        "id": "bctech017-6"
       },
       {
         "code": "TC23CNOT24",
@@ -5699,7 +5698,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "rose",
-        "id": "bctech017-8"
+        "id": "bctech017-7"
       },
       {
         "code": "TC23CNOT24",
@@ -5715,6 +5714,24 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "rose",
+        "id": "bctech017-8"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
+        "className": "CD26CNOT1-LT ...",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
         "id": "bctech017-9"
       },
       {
@@ -5829,33 +5846,16 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.103(X.ĐCƠ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19,
+          20
         ],
         "color": "teal",
         "id": "bctech017-14"
-      },
-      {
-        "code": "CDLTCNOT11_2\n026",
-        "subject": "Bảo dưỡng - Sửa chữa hộp số tự động ô tô",
-        "className": "CD26CNOT1-LT",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X.ĐIOTO2(EV)",
-        "weeks": [
-          19
-        ],
-        "color": "teal",
-        "id": "bctech017-15"
       },
       {
         "code": "CDLTCNOT11_2\n026",
@@ -5871,31 +5871,15 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.103(X.ĐCƠ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "teal",
-        "id": "bctech017-16"
-      },
-      {
-        "code": "TC25CNOT19",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
-        "className": "T25CNOT5",
-        "dow": 7,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "violet",
-        "id": "bctech017-17"
+        "id": "bctech017-15"
       },
       {
         "code": "TC25CNOT19",
@@ -5919,7 +5903,23 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "violet",
-        "id": "bctech017-18"
+        "id": "bctech017-16"
+      },
+      {
+        "code": "TC25CNOT19",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
+        "className": "T25CNOT5",
+        "dow": 7,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "violet",
+        "id": "bctech017-17"
       }
     ]
   },
@@ -6054,7 +6054,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "2A.202",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -6132,24 +6131,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech019-7"
       },
       {
-        "code": "CDLTCNOT08",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
-        "className": "CD26CNOT3-LT",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.202",
-        "weeks": [
-          20
-        ],
-        "color": "orange",
-        "id": "bctech019-8"
-      },
-      {
         "code": "TC25CNOT19",
         "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
         "className": "T25CNOT2",
@@ -6171,7 +6152,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "violet",
-        "id": "bctech019-9"
+        "id": "bctech019-8"
       },
       {
         "code": "TC25CNOT19",
@@ -6187,7 +6168,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "violet",
-        "id": "bctech019-10"
+        "id": "bctech019-9"
       },
       {
         "code": "TC25CNOT20",
@@ -6205,7 +6186,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech019-11"
+        "id": "bctech019-10"
       },
       {
         "code": "CD25CNOT21",
@@ -6227,7 +6208,7 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "color": "blue",
-        "id": "bctech019-12"
+        "id": "bctech019-11"
       },
       {
         "code": "CD25CNOT22",
@@ -6243,7 +6224,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "bctech019-13"
+        "id": "bctech019-12"
       },
       {
         "code": "CD25CNOT22",
@@ -6262,7 +6243,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "orange",
-        "id": "bctech019-14"
+        "id": "bctech019-13"
       },
       {
         "code": "CD25CNOT21",
@@ -6283,7 +6264,7 @@ const ALL_TEACHERS_DATABASE =
           4
         ],
         "color": "blue",
-        "id": "bctech019-15"
+        "id": "bctech019-14"
       },
       {
         "code": "CD25CNOT21",
@@ -6302,6 +6283,23 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "color": "blue",
+        "id": "bctech019-15"
+      },
+      {
+        "code": "CD25CNOT25",
+        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
+        "className": "CD25CNOT3 ...",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
+        ],
+        "color": "teal",
         "id": "bctech019-16"
       },
       {
@@ -6323,23 +6321,6 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "teal",
         "id": "bctech019-17"
-      },
-      {
-        "code": "CD25CNOT25",
-        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
-        "className": "CD25CNOT3 ...",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
-        ],
-        "color": "teal",
-        "id": "bctech019-18"
       },
       {
         "code": "CDLTCNOT11",
@@ -6364,7 +6345,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech019-19"
+        "id": "bctech019-18"
       },
       {
         "code": "CD25CNOT21",
@@ -6382,6 +6363,24 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "color": "blue",
+        "id": "bctech019-19"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
+        "className": "CD26CNOT3-LT",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
         "id": "bctech019-20"
       },
       {
@@ -6407,6 +6406,25 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "teal",
         "id": "bctech019-21"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
+        "className": "CD26CNOT3-LT",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "bctech019-22"
       }
     ]
   },
@@ -6478,25 +6496,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech021-3"
       },
       {
-        "code": "CD26CTCK11",
-        "subject": "Vật liệu cơ khí",
-        "className": "CD26CTCK2",
-        "dow": 2,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16,
-          17
-        ],
-        "color": "emerald",
-        "id": "bctech021-4"
-      },
-      {
         "code": "TC26CTCK11",
         "subject": "Vật liệu cơ khí",
         "className": "T26CTCK ...",
@@ -6518,7 +6517,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "emerald",
-        "id": "bctech021-5"
+        "id": "bctech021-4"
       },
       {
         "code": "TC26CTCK12",
@@ -6538,7 +6537,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech021-6"
+        "id": "bctech021-5"
       },
       {
         "code": "TC26CTCK11",
@@ -6554,7 +6553,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "emerald",
-        "id": "bctech021-7"
+        "id": "bctech021-6"
       },
       {
         "code": "TC26CTCK12",
@@ -6569,7 +6568,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech021-8"
+        "id": "bctech021-7"
       },
       {
         "code": "CD26CTCK09",
@@ -6591,7 +6590,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "blue",
-        "id": "bctech021-9"
+        "id": "bctech021-8"
       },
       {
         "code": "CD26CTCK11",
@@ -6613,7 +6612,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "bctech021-10"
+        "id": "bctech021-9"
       },
       {
         "code": "TC26CTCK12",
@@ -6645,7 +6644,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech021-11"
+        "id": "bctech021-10"
       },
       {
         "code": "TC26CTCK12",
@@ -6663,7 +6662,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech021-12"
+        "id": "bctech021-11"
       },
       {
         "code": "TC26CTCK12",
@@ -6678,7 +6677,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech021-13"
+        "id": "bctech021-12"
       },
       {
         "code": "CD26CNOT08",
@@ -6702,6 +6701,26 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "violet",
+        "id": "bctech021-13"
+      },
+      {
+        "code": "CD26CTCK11",
+        "subject": "Vật liệu cơ khí",
+        "className": "CD26CTCK2",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16,
+          17
+        ],
+        "color": "emerald",
         "id": "bctech021-14"
       },
       {
@@ -6752,13 +6771,13 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.107",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "bctech021-17"
@@ -6777,12 +6796,12 @@ const ALL_TEACHERS_DATABASE =
         "room": "2A.203",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "blue",
         "id": "bctech021-18"
@@ -6798,26 +6817,10 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2A.203",
         "weeks": [
-          19
+          20
         ],
         "color": "blue",
         "id": "bctech021-19"
-      },
-      {
-        "code": "CDLTOT07",
-        "subject": "Cơ – ứng dụng",
-        "className": "CD26CNOT2-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.107",
-        "weeks": [
-          19
-        ],
-        "color": "blue",
-        "id": "bctech021-20"
       },
       {
         "code": "CDLTOT07",
@@ -6833,7 +6836,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "1A.107",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -6841,7 +6843,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech021-21"
+        "id": "bctech021-20"
       },
       {
         "code": "CDLTOT07",
@@ -6857,7 +6859,41 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
+        "id": "bctech021-21"
+      },
+      {
+        "code": "CDLTOT07",
+        "subject": "Cơ – ứng dụng",
+        "className": "CD26CNOT2-LT",
+        "dow": 7,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "1A.107",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
         "id": "bctech021-22"
+      },
+      {
+        "code": "CDLTOT07",
+        "subject": "Cơ – ứng dụng",
+        "className": "CD26CNOT1-LT",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "bctech021-23"
       }
     ]
   },
@@ -7344,6 +7380,22 @@ const ALL_TEACHERS_DATABASE =
         "dow": 2,
         "periods": [
           11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "bctech024-2"
+      },
+      {
+        "code": "TC25HAN13",
+        "subject": "Hàn hồ quang nâng cao",
+        "className": "T25HAN2",
+        "dow": 2,
+        "periods": [
+          11,
           12,
           13,
           14
@@ -7367,22 +7419,6 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           17
-        ],
-        "color": "blue",
-        "id": "bctech024-2"
-      },
-      {
-        "code": "TC25HAN13",
-        "subject": "Hàn hồ quang nâng cao",
-        "className": "T25HAN2",
-        "dow": 2,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
         ],
         "color": "blue",
         "id": "bctech024-3"
@@ -7573,16 +7609,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "1X2.HAN",
         "weeks": [
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "bctech024-11"
@@ -7594,11 +7625,16 @@ const ALL_TEACHERS_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "1X2.HAN",
         "weeks": [
-          18
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "bctech024-12"
@@ -8516,11 +8552,16 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12,
-          13
+          13,
+          14
         ],
         "room": "2A.201",
         "weeks": [
-          18
+          12,
+          13,
+          14,
+          15,
+          16
         ],
         "color": "orange",
         "id": "bctech026-8"
@@ -8533,16 +8574,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12,
-          13,
-          14
+          13
         ],
         "room": "2A.201",
         "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
+          18
         ],
         "color": "orange",
         "id": "bctech026-9"
@@ -8613,11 +8649,14 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12,
-          13
+          13,
+          14
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          14,
+          15,
+          16
         ],
         "color": "orange",
         "id": "bctech026-12"
@@ -8630,14 +8669,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12,
-          13,
-          14
+          13
         ],
         "room": "P.ONLINE",
         "weeks": [
-          14,
-          15,
-          16
+          18
         ],
         "color": "orange",
         "id": "bctech026-13"
@@ -9582,6 +9618,22 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech029-1"
       },
       {
+        "code": "CD26CGKL13",
+        "subject": "Vẽ Autocad",
+        "className": "CD26CGKL",
+        "dow": 3,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech029-2"
+      },
+      {
         "code": "TC26CGKL12",
         "subject": "Vẽ kỹ thuật",
         "className": "T26CGKL1 ...",
@@ -9610,7 +9662,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "bctech029-2"
+        "id": "bctech029-3"
       },
       {
         "code": "TC26CGKL12",
@@ -9626,7 +9678,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech029-3"
+        "id": "bctech029-4"
       },
       {
         "code": "TC26CGKL12",
@@ -9642,7 +9694,22 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech029-4"
+        "id": "bctech029-5"
+      },
+      {
+        "code": "TC25CGKL14",
+        "subject": "Kỹ thuật an toàn lao động",
+        "className": "T25CGKL1 ...",
+        "dow": 4,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "bctech029-6"
       },
       {
         "code": "CD26CGKL13",
@@ -9671,37 +9738,6 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech029-5"
-      },
-      {
-        "code": "TC25CGKL14",
-        "subject": "Kỹ thuật an toàn lao động",
-        "className": "T25CGKL1 ...",
-        "dow": 5,
-        "periods": [
-          1
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "violet",
-        "id": "bctech029-6"
-      },
-      {
-        "code": "CD26CGKL13",
-        "subject": "Vẽ Autocad",
-        "className": "CD26CGKL",
-        "dow": 5,
-        "periods": [
-          1,
-          2
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
         "id": "bctech029-7"
       },
       {
@@ -9718,7 +9754,7 @@ const ALL_TEACHERS_DATABASE =
         "room": "1C.202",
         "weeks": [
           10,
-          11,
+          12,
           13,
           14,
           15,
@@ -10150,31 +10186,15 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X3.HAN",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          17
-        ],
-        "color": "teal",
-        "id": "bctech031-10"
-      },
-      {
-        "code": "CDLTHAN08_20\n26",
-        "subject": "Hàn MIG/MAG",
-        "className": "CD26HAN-LT",
-        "dow": 4,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1X3.HAN",
-        "weeks": [
+          17,
           18
         ],
         "color": "teal",
-        "id": "bctech031-11"
+        "id": "bctech031-10"
       },
       {
         "code": "TC25HAN13",
@@ -10201,7 +10221,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "bctech031-12"
+        "id": "bctech031-11"
       },
       {
         "code": "CDLTHAN08_20\n26",
@@ -10222,7 +10242,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech031-13"
+        "id": "bctech031-12"
       },
       {
         "code": "CDLTHAN08_20\n26",
@@ -10240,6 +10260,22 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16,
+          18
+        ],
+        "color": "teal",
+        "id": "bctech031-13"
+      },
+      {
+        "code": "CDLTHAN08_20\n26",
+        "subject": "Hàn MIG/MAG",
+        "className": "CD26HAN-LT",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1X3.HAN",
+        "weeks": [
           18
         ],
         "color": "teal",
@@ -10311,15 +10347,12 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "emerald",
         "id": "bctech031-18"
@@ -10333,12 +10366,15 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          12,
+          13,
+          14,
+          15,
+          16
         ],
         "color": "emerald",
         "id": "bctech031-19"
@@ -10667,22 +10703,6 @@ const ALL_TEACHERS_DATABASE =
         "dow": 7,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "bctech203-9"
-      },
-      {
-        "code": "TC25CTCK16",
-        "subject": "Chế tạo khung nhà công nghiệp",
-        "className": "T25CTCK1",
-        "dow": 7,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -10697,6 +10717,22 @@ const ALL_TEACHERS_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "bctech203-9"
+      },
+      {
+        "code": "TC25CTCK16",
+        "subject": "Chế tạo khung nhà công nghiệp",
+        "className": "T25CTCK1",
+        "dow": 7,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "bctech203-10"
@@ -10737,22 +10773,6 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
-        ],
-        "color": "violet",
-        "id": "bctech203-12"
-      },
-      {
-        "code": "TC25CTCK13",
-        "subject": "Gia công các chi tiết bằng tay",
-        "className": "T25CTCK2",
-        "dow": 8,
-        "periods": [
-          6,
           7,
           8,
           9
@@ -10766,6 +10786,22 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14
+        ],
+        "color": "violet",
+        "id": "bctech203-12"
+      },
+      {
+        "code": "TC25CTCK13",
+        "subject": "Gia công các chi tiết bằng tay",
+        "className": "T25CTCK2",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
         ],
         "color": "violet",
         "id": "bctech203-13"
@@ -10940,16 +10976,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "P.ONLINE",
         "weeks": [
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "emerald",
         "id": "bctech034-7"
@@ -10961,11 +10992,16 @@ const ALL_TEACHERS_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          14,
+          15,
+          16,
+          17
         ],
         "color": "emerald",
         "id": "bctech034-8"
@@ -11333,22 +11369,6 @@ const ALL_TEACHERS_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "bctech039-14"
-      },
-      {
-        "code": "CD25CDT29",
-        "subject": "Tin học nâng cao",
-        "className": "CD25CDT2",
-        "dow": 5,
-        "periods": [
-          6,
           7,
           8,
           9
@@ -11362,6 +11382,22 @@ const ALL_TEACHERS_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "bctech039-14"
+      },
+      {
+        "code": "CD25CDT29",
+        "subject": "Tin học nâng cao",
+        "className": "CD25CDT2",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "bctech039-15"
@@ -11884,6 +11920,22 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech041-1"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26DCN3-LT",
+        "dow": 2,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "2B.302(LAB3)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "bctech041-2"
+      },
+      {
         "code": "CD25CNTT18",
         "subject": "Thiết kế web",
         "className": "CD25CNTT1 ...",
@@ -11903,7 +11955,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech041-2"
+        "id": "bctech041-3"
       },
       {
         "code": "TC25TKDH21",
@@ -11937,7 +11989,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech041-3"
+        "id": "bctech041-4"
       },
       {
         "code": "CDLTMH05",
@@ -11959,22 +12011,6 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           17
-        ],
-        "color": "emerald",
-        "id": "bctech041-4"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26DCN3-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "2B.302(LAB3)",
-        "weeks": [
-          18
         ],
         "color": "emerald",
         "id": "bctech041-5"
@@ -12263,6 +12299,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech042-6"
       },
       {
+        "code": "CDLTTKDH08_2\n026",
+        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
+        "className": "CD26TKDH-LT",
+        "dow": 2,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "bctech042-7"
+      },
+      {
         "code": "TC25DCN23",
         "subject": "Tin học nâng cao",
         "className": "T25HAN1",
@@ -12278,7 +12332,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-7"
+        "id": "bctech042-8"
       },
       {
         "code": "TC25DCN23",
@@ -12296,7 +12350,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-8"
+        "id": "bctech042-9"
       },
       {
         "code": "CD25CNOT31",
@@ -12322,7 +12376,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech042-9"
+        "id": "bctech042-10"
       },
       {
         "code": "TC25CNTT13",
@@ -12342,7 +12396,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "blue",
-        "id": "bctech042-10"
+        "id": "bctech042-11"
       },
       {
         "code": "CD25CNOT31",
@@ -12374,7 +12428,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech042-11"
+        "id": "bctech042-12"
       },
       {
         "code": "TC25KTML23",
@@ -12392,7 +12446,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-12"
+        "id": "bctech042-13"
       },
       {
         "code": "TC25DCN23",
@@ -12411,7 +12465,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech042-13"
+        "id": "bctech042-14"
       },
       {
         "code": "TC25DCN23",
@@ -12446,7 +12500,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech042-14"
+        "id": "bctech042-15"
       },
       {
         "code": "TC25KTML23",
@@ -12464,7 +12518,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-15"
+        "id": "bctech042-16"
       },
       {
         "code": "TC25DCN23",
@@ -12491,7 +12545,25 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech042-16"
+        "id": "bctech042-17"
+      },
+      {
+        "code": "CDLTTKDH08_2\n026",
+        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
+        "className": "CD26TKDH-LT",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "bctech042-18"
       },
       {
         "code": "TC25DCN23",
@@ -12518,7 +12590,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech042-17"
+        "id": "bctech042-19"
       },
       {
         "code": "CD25CDT29",
@@ -12550,7 +12622,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech042-18"
+        "id": "bctech042-20"
       },
       {
         "code": "TC25CNTT13",
@@ -12569,7 +12641,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech042-19"
+        "id": "bctech042-21"
       },
       {
         "code": "TC25KTML23",
@@ -12587,7 +12659,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-20"
+        "id": "bctech042-22"
       },
       {
         "code": "TC25DCN23",
@@ -12620,7 +12692,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech042-21"
+        "id": "bctech042-23"
       },
       {
         "code": "TC25KTML23",
@@ -12638,7 +12710,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-22"
+        "id": "bctech042-24"
       },
       {
         "code": "CDLTMH05",
@@ -12653,32 +12725,16 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.305(LAB1)",
         "weeks": [
-          11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19,
+          20
         ],
         "color": "emerald",
-        "id": "bctech042-23"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26CNOT1-LT",
-        "dow": 6,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.305(LAB1)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech042-24"
+        "id": "bctech042-25"
       },
       {
         "code": "TC25KTML23",
@@ -12700,7 +12756,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech042-25"
+        "id": "bctech042-26"
       },
       {
         "code": "CD25CDT29",
@@ -12721,24 +12777,6 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "color": "emerald",
-        "id": "bctech042-26"
-      },
-      {
-        "code": "CDLTTKDH08_2\n026",
-        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
-        "className": "CD26TKDH-LT",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
-          20
-        ],
-        "color": "rose",
         "id": "bctech042-27"
       },
       {
@@ -12806,24 +12844,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech042-30"
       },
       {
-        "code": "CDLTTKDH08_2\n026",
-        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
-        "className": "CD26TKDH-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
-          20
-        ],
-        "color": "rose",
-        "id": "bctech042-31"
-      },
-      {
         "code": "CDLTMH05",
         "subject": "Tin học",
         "className": "CD26CNOT2-LT",
@@ -12837,7 +12857,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -12845,7 +12864,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech042-32"
+        "id": "bctech042-31"
       },
       {
         "code": "CDLTMH05",
@@ -12855,6 +12874,22 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech042-32"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CNOT1-LT",
+        "dow": 7,
+        "periods": [
+          13,
+          14
         ],
         "room": "1A.305(LAB1)",
         "weeks": [
@@ -12957,6 +12992,24 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "emerald",
         "id": "bctech042-37"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CNOT2-LT",
+        "dow": 8,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech042-38"
       }
     ]
   },
@@ -12974,16 +13027,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 2,
         "periods": [
           1,
-          2,
-          3,
-          4
+          2
         ],
-        "room": "1A.308(LAB4)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          18
         ],
         "color": "blue",
         "id": "bctech043-1"
@@ -12995,11 +13043,16 @@ const ALL_TEACHERS_DATABASE =
         "dow": 2,
         "periods": [
           1,
-          2
+          2,
+          3,
+          4
         ],
-        "room": "P.ONLINE",
+        "room": "1A.308(LAB4)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16
         ],
         "color": "blue",
         "id": "bctech043-2"
@@ -13106,6 +13159,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech043-6"
       },
       {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "CD26CNTT-LT",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech043-7"
+      },
+      {
         "code": "TC26CNTT11",
         "subject": "Lập trình cơ bản",
         "className": "T26CNTT1",
@@ -13134,27 +13205,6 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech043-7"
-      },
-      {
-        "code": "TC26CNTT11",
-        "subject": "Lập trình cơ bản",
-        "className": "T26CNTT1",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          14,
-          15,
-          16,
-          18
-        ],
-        "color": "blue",
         "id": "bctech043-8"
       },
       {
@@ -13175,6 +13225,27 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "blue",
         "id": "bctech043-9"
+      },
+      {
+        "code": "TC26CNTT11",
+        "subject": "Lập trình cơ bản",
+        "className": "T26CNTT1",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          14,
+          15,
+          16,
+          18
+        ],
+        "color": "blue",
+        "id": "bctech043-10"
       },
       {
         "code": "TC17DTC09",
@@ -13199,7 +13270,25 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "blue",
-        "id": "bctech043-10"
+        "id": "bctech043-11"
+      },
+      {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "CD26CNTT-LT",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech043-12"
       },
       {
         "code": "TC26CNTT11",
@@ -13215,7 +13304,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech043-11"
+        "id": "bctech043-13"
+      },
+      {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "CD26CNTT-LT",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech043-14"
       },
       {
         "code": "CDLTCNTT08_2\n026",
@@ -13230,7 +13337,6 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.308(LAB4)",
         "weeks": [
-          12,
           13,
           14,
           15,
@@ -13240,7 +13346,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "bctech043-12"
+        "id": "bctech043-15"
       },
       {
         "code": "TC26CNTT11",
@@ -13261,59 +13367,6 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech043-13"
-      },
-      {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "CD26CNTT-LT",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
-        "id": "bctech043-14"
-      },
-      {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "CD26CNTT-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
-        "id": "bctech043-15"
-      },
-      {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "CD26CNTT-LT",
-        "dow": 7,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
         "id": "bctech043-16"
       },
       {
@@ -13329,13 +13382,13 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.308(LAB4)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "bctech043-17"
@@ -13379,6 +13432,23 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "blue",
         "id": "bctech043-19"
+      },
+      {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "CD26CNTT-LT",
+        "dow": 8,
+        "periods": [
+          11,
+          12,
+          13
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech043-20"
       }
     ]
   },
@@ -13417,6 +13487,22 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech045-1"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CDT-LT",
+        "dow": 3,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "DN",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech045-2"
+      },
+      {
         "code": "TC25DCN23",
         "subject": "Tin học nâng cao",
         "className": "T25CNOT5",
@@ -13449,7 +13535,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech045-2"
+        "id": "bctech045-3"
       },
       {
         "code": "TC25DCN23",
@@ -13468,7 +13554,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech045-3"
+        "id": "bctech045-4"
       },
       {
         "code": "CDLTMH05",
@@ -13490,22 +13576,6 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           18
-        ],
-        "color": "emerald",
-        "id": "bctech045-4"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26CDT-LT",
-        "dow": 8,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "2B.302(LAB3)",
-        "weeks": [
-          19
         ],
         "color": "emerald",
         "id": "bctech045-5"
@@ -14284,13 +14354,13 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2B.203(LAB2)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "bctech047-22"
@@ -14309,13 +14379,13 @@ const ALL_TEACHERS_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "bctech047-23"
@@ -14334,13 +14404,13 @@ const ALL_TEACHERS_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "bctech047-24"
@@ -14359,12 +14429,12 @@ const ALL_TEACHERS_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "blue",
         "id": "bctech047-25"
@@ -14381,7 +14451,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2B.203(LAB2)",
         "weeks": [
-          19
+          20
         ],
         "color": "blue",
         "id": "bctech047-26"
@@ -14687,22 +14757,6 @@ const ALL_TEACHERS_DATABASE =
         "dow": 5,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "bctech049-8"
-      },
-      {
-        "code": "CD25CDT29",
-        "subject": "Tin học nâng cao",
-        "className": "CD25CNOT3 ...",
-        "dow": 5,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -14716,6 +14770,22 @@ const ALL_TEACHERS_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "bctech049-8"
+      },
+      {
+        "code": "CD25CDT29",
+        "subject": "Tin học nâng cao",
+        "className": "CD25CNOT3 ...",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "bctech049-9"
@@ -14942,6 +15012,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech050-6"
       },
       {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "T26CNTT2",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "bctech050-7"
+      },
+      {
         "code": "TC25TKDH17",
         "subject": "Hiệu ứng âm thanh với Adobe Audition",
         "className": "T25TKDH1",
@@ -14965,30 +15053,6 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "emerald",
-        "id": "bctech050-7"
-      },
-      {
-        "code": "TC17DTC09",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "T26CNTT2",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2B.203(LAB2)",
-        "weeks": [
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "color": "blue",
         "id": "bctech050-8"
       },
       {
@@ -15018,45 +15082,11 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16,
-          17
+          17,
+          18
         ],
         "color": "blue",
         "id": "bctech050-9"
-      },
-      {
-        "code": "TC17DTC09",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "T26CNTT2",
-        "dow": 4,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "2B.303(LAB4)",
-        "weeks": [
-          18
-        ],
-        "color": "blue",
-        "id": "bctech050-10"
-      },
-      {
-        "code": "TC17DTC09",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "className": "T26CNTT2",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "blue",
-        "id": "bctech050-11"
       },
       {
         "code": "CD25TKDH19",
@@ -15090,7 +15120,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech050-12"
+        "id": "bctech050-10"
       },
       {
         "code": "CD25CDT29",
@@ -15122,7 +15152,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech050-13"
+        "id": "bctech050-11"
       },
       {
         "code": "CD25TKDH19",
@@ -15140,6 +15170,47 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
+        "id": "bctech050-12"
+      },
+      {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "T26CNTT2",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "blue",
+        "id": "bctech050-13"
+      },
+      {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "T26CNTT2",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
         "id": "bctech050-14"
       },
       {
@@ -15157,11 +15228,11 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18
         ],
         "color": "emerald",
         "id": "bctech050-15"
@@ -15177,26 +15248,10 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2B.303(LAB4)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "bctech050-16"
-      },
-      {
-        "code": "TC25TKDH17",
-        "subject": "Hiệu ứng âm thanh với Adobe Audition",
-        "className": "T25TKDH2",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "bctech050-17"
       },
       {
         "code": "TC25TKDH17",
@@ -15215,6 +15270,22 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16
+        ],
+        "color": "emerald",
+        "id": "bctech050-17"
+      },
+      {
+        "code": "TC25TKDH17",
+        "subject": "Hiệu ứng âm thanh với Adobe Audition",
+        "className": "T25TKDH2",
+        "dow": 7,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
         ],
         "color": "emerald",
         "id": "bctech050-18"
@@ -15263,6 +15334,22 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           1,
+          2
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          9
+        ],
+        "color": "emerald",
+        "id": "bctech050-21"
+      },
+      {
+        "code": "TC25TKDH17",
+        "subject": "Hiệu ứng âm thanh với Adobe Audition",
+        "className": "T25TKDH1",
+        "dow": 8,
+        "periods": [
+          1,
           2,
           3,
           4
@@ -15275,23 +15362,23 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "emerald",
-        "id": "bctech050-21"
+        "id": "bctech050-22"
       },
       {
-        "code": "TC25TKDH17",
-        "subject": "Hiệu ứng âm thanh với Adobe Audition",
-        "className": "T25TKDH1",
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "className": "T26CNTT2",
         "dow": 8,
         "periods": [
-          1,
-          2
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          9
+          18
         ],
-        "color": "emerald",
-        "id": "bctech050-22"
+        "color": "blue",
+        "id": "bctech050-23"
       }
     ]
   },
@@ -15406,13 +15493,13 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2B.202(LAB1)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "emerald",
         "id": "bctech051-5"
@@ -15421,10 +15508,10 @@ const ALL_TEACHERS_DATABASE =
         "code": "CDLTMH05",
         "subject": "Tin học",
         "className": "CD26CNOT3-LT",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          3,
-          4
+          6,
+          7
         ],
         "room": "2B.202(LAB1)",
         "weeks": [
@@ -15594,22 +15681,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech052-6"
       },
       {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26DCN1-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "bctech052-7"
-      },
-      {
         "code": "TC26MC02",
         "subject": "Tin học",
         "className": "T26CNTT1",
@@ -15634,7 +15705,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "bctech052-8"
+        "id": "bctech052-7"
       },
       {
         "code": "TC26CNTT09",
@@ -15654,7 +15725,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech052-9"
+        "id": "bctech052-8"
       },
       {
         "code": "TC26MC02",
@@ -15671,7 +15742,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech052-10"
+        "id": "bctech052-9"
       },
       {
         "code": "CD26TKDH09",
@@ -15689,7 +15760,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech052-11"
+        "id": "bctech052-10"
       },
       {
         "code": "TC26MC02",
@@ -15703,6 +15774,22 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.ONLINE",
         "weeks": [
           13
+        ],
+        "color": "emerald",
+        "id": "bctech052-11"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CNTT-LT",
+        "dow": 4,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          17
         ],
         "color": "emerald",
         "id": "bctech052-12"
@@ -15724,22 +15811,6 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "emerald",
         "id": "bctech052-13"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26CNTT-LT",
-        "dow": 4,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
-          17
-        ],
-        "color": "emerald",
-        "id": "bctech052-14"
       },
       {
         "code": "CD26CNTT09",
@@ -15771,7 +15842,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech052-15"
+        "id": "bctech052-14"
       },
       {
         "code": "CD26CNTT09",
@@ -15788,7 +15859,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech052-16"
+        "id": "bctech052-15"
       },
       {
         "code": "TC26CNTT09",
@@ -15806,6 +15877,22 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
+        "id": "bctech052-16"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26DCN1-LT",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
         "id": "bctech052-17"
       },
       {
@@ -15858,7 +15945,6 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.309(LAB5)",
         "weeks": [
-          16,
           18,
           19,
           20
@@ -15879,28 +15965,12 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1A.309(LAB5)",
         "weeks": [
-          16,
           18,
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech052-21"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26CTCK-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
+          19,
           20
         ],
         "color": "emerald",
-        "id": "bctech052-22"
+        "id": "bctech052-21"
       },
       {
         "code": "TC26CNTT09",
@@ -15916,6 +15986,24 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
+        "id": "bctech052-22"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CTCK-LT",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
         "id": "bctech052-23"
       },
       {
@@ -15933,6 +16021,22 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "orange",
         "id": "bctech052-24"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CTCK-LT",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
+        "id": "bctech052-25"
       },
       {
         "code": "CDLTMH05",
@@ -15956,7 +16060,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech052-25"
+        "id": "bctech052-26"
       },
       {
         "code": "CDLTMH05",
@@ -15972,7 +16076,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech052-26"
+        "id": "bctech052-27"
       }
     ]
   },
@@ -16856,12 +16960,12 @@ const ALL_TEACHERS_DATABASE =
         "code": "CD26LGT16",
         "subject": "Quản trị Chuỗi cung ứng",
         "className": "T26LOG ...",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9
+          1,
+          2,
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -16950,6 +17054,28 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech156-2"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN2 ...",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech156-3"
+      },
+      {
         "code": "CD25LGT14",
         "subject": "Vận tải đa phương thức",
         "className": "CD25LOG ...",
@@ -16964,7 +17090,28 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "bctech156-3"
+        "id": "bctech156-4"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN2 ...",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech156-5"
       },
       {
         "code": "CD25LGT14",
@@ -16979,7 +17126,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "bctech156-4"
+        "id": "bctech156-6"
       }
     ]
   },
@@ -17167,9 +17314,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "bctech061-8"
@@ -17185,9 +17332,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "bctech061-9"
@@ -17217,22 +17364,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech061-10"
       },
       {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26DCN2-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.305(LAB1)",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "bctech061-11"
-      },
-      {
         "code": "TC25DCN23",
         "subject": "Tin học nâng cao",
         "className": "T25DCN2",
@@ -17265,7 +17396,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech061-12"
+        "id": "bctech061-11"
       },
       {
         "code": "TC25DCN23",
@@ -17283,7 +17414,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech061-13"
+        "id": "bctech061-12"
       },
       {
         "code": "CD26MC02",
@@ -17313,7 +17444,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech061-14"
+        "id": "bctech061-13"
       },
       {
         "code": "TC25DCN23",
@@ -17333,7 +17464,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech061-15"
+        "id": "bctech061-14"
       },
       {
         "code": "TC25DCN23",
@@ -17351,7 +17482,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech061-16"
+        "id": "bctech061-15"
       },
       {
         "code": "TC25CNOT26",
@@ -17378,7 +17509,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech061-17"
+        "id": "bctech061-16"
       },
       {
         "code": "TC25DCN23",
@@ -17397,7 +17528,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech061-18"
+        "id": "bctech061-17"
       },
       {
         "code": "TC25DCN23",
@@ -17415,7 +17546,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech061-19"
+        "id": "bctech061-18"
       },
       {
         "code": "TC25CNTT21",
@@ -17448,7 +17579,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech061-20"
+        "id": "bctech061-19"
       },
       {
         "code": "TC25DCN23",
@@ -17466,7 +17597,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech061-21"
+        "id": "bctech061-20"
       },
       {
         "code": "CDLTMH05",
@@ -17483,11 +17614,26 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
           16
+        ],
+        "color": "emerald",
+        "id": "bctech061-21"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26DCN2-LT",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          18
         ],
         "color": "emerald",
         "id": "bctech061-22"
@@ -17538,9 +17684,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "bctech061-25"
@@ -17556,9 +17702,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "bctech061-26"
@@ -17590,22 +17736,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech061-27"
       },
       {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26CGKL-LT",
-        "dow": 6,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "bctech061-28"
-      },
-      {
         "code": "CD25CDT29",
         "subject": "Tin học nâng cao",
         "className": "CD25CGKL ...",
@@ -17616,7 +17746,7 @@ const ALL_TEACHERS_DATABASE =
           3,
           4
         ],
-        "room": "P.G.MEET",
+        "room": "1X8.204.N",
         "weeks": [
           1,
           2,
@@ -17633,6 +17763,24 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16
+        ],
+        "color": "emerald",
+        "id": "bctech061-28"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26CGKL-LT",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1X8.204.N",
+        "weeks": [
+          18,
+          19
         ],
         "color": "emerald",
         "id": "bctech061-29"
@@ -17826,6 +17974,28 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech062-1"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN3 ...",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech062-2"
+      },
+      {
         "code": "CD25LGT27",
         "subject": "Hệ thống thông tin logistics",
         "className": "CD25LOG",
@@ -17840,7 +18010,28 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "orange",
-        "id": "bctech062-2"
+        "id": "bctech062-3"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN3 ...",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech062-4"
       },
       {
         "code": "CD25LGT27",
@@ -17855,7 +18046,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "orange",
-        "id": "bctech062-3"
+        "id": "bctech062-5"
       },
       {
         "code": "CD25LGT27",
@@ -17876,7 +18067,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "bctech062-4"
+        "id": "bctech062-6"
       }
     ]
   },
@@ -18239,11 +18430,12 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          18
         ],
         "color": "rose",
         "id": "bctech201-3"
@@ -18257,12 +18449,11 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          17
         ],
         "color": "rose",
         "id": "bctech201-4"
@@ -18508,6 +18699,48 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech023-8"
       },
       {
+        "code": "CDLTCDT08_20\n26",
+        "subject": "Thiết kế cơ khí",
+        "className": "CD26CDT-LT",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2X1.302(TĐH2)",
+        "weeks": [
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech023-9"
+      },
+      {
+        "code": "CDLTCDT08_20\n26",
+        "subject": "Thiết kế cơ khí",
+        "className": "CD26CDT-LT",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2X1.302(TĐH2)",
+        "weeks": [
+          17,
+          18
+        ],
+        "color": "emerald",
+        "id": "bctech023-10"
+      },
+      {
         "code": "TC26CDT13",
         "subject": "Thiết kế cơ khí",
         "className": "T26CDT1 ...",
@@ -18533,7 +18766,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech023-9"
+        "id": "bctech023-11"
       },
       {
         "code": "TC25CDT13",
@@ -18561,7 +18794,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "bctech023-10"
+        "id": "bctech023-12"
       },
       {
         "code": "TC26CDT10",
@@ -18588,7 +18821,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "blue",
-        "id": "bctech023-11"
+        "id": "bctech023-13"
       },
       {
         "code": "TC25CDT13",
@@ -18605,7 +18838,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "emerald",
-        "id": "bctech023-12"
+        "id": "bctech023-14"
       },
       {
         "code": "TC25CDT13",
@@ -18627,48 +18860,6 @@ const ALL_TEACHERS_DATABASE =
           8,
           9,
           10
-        ],
-        "color": "emerald",
-        "id": "bctech023-13"
-      },
-      {
-        "code": "CDLTCDT08_20\n26",
-        "subject": "Thiết kế cơ khí",
-        "className": "CD26CDT-LT",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.201(X.TĐH)",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15
-        ],
-        "color": "emerald",
-        "id": "bctech023-14"
-      },
-      {
-        "code": "CDLTCDT08_20\n26",
-        "subject": "Thiết kế cơ khí",
-        "className": "CD26CDT-LT",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "1X8.201(X.TĐH)",
-        "weeks": [
-          16,
-          18
         ],
         "color": "emerald",
         "id": "bctech023-15"
@@ -18790,11 +18981,14 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           1,
-          2
+          2,
+          3,
+          4
         ],
         "room": "DN_RENZE",
         "weeks": [
-          18
+          16,
+          17
         ],
         "color": "emerald",
         "id": "bctech023-22"
@@ -18806,14 +19000,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           1,
-          2,
-          3,
-          4
+          2
         ],
         "room": "DN_RENZE",
         "weeks": [
-          16,
-          17
+          18
         ],
         "color": "emerald",
         "id": "bctech023-23"
@@ -19350,22 +19541,6 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "bctech064-23"
-      },
-      {
-        "code": "CD26CDT14",
-        "subject": "Kỹ thuật điện tử",
-        "className": "CD26CDT1",
-        "dow": 8,
-        "periods": [
-          6,
           7,
           8,
           9
@@ -19378,6 +19553,22 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           17
+        ],
+        "color": "orange",
+        "id": "bctech064-23"
+      },
+      {
+        "code": "CD26CDT14",
+        "subject": "Kỹ thuật điện tử",
+        "className": "CD26CDT1",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
         ],
         "color": "orange",
         "id": "bctech064-24"
@@ -19528,13 +19719,12 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
-        "room": "1X6.102(X.MĐ)",
+        "room": "P.ONLINE",
         "weeks": [
-          4,
-          5,
-          6
+          12
         ],
         "color": "emerald",
         "id": "bctech065-6"
@@ -19548,12 +19738,13 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "1X6.102(X.MĐ)",
         "weeks": [
-          12
+          4,
+          5,
+          6
         ],
         "color": "emerald",
         "id": "bctech065-7"
@@ -19633,13 +19824,12 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15
+          16
         ],
         "color": "emerald",
         "id": "bctech065-10"
@@ -19653,12 +19843,13 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          13,
+          14,
+          15
         ],
         "color": "emerald",
         "id": "bctech065-11"
@@ -19930,43 +20121,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech066-11"
       },
       {
-        "code": "TC17DTC03",
-        "subject": "Kỹ thuật gia công và kết nối ống đồng",
-        "className": "CD26KTML",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16,
-          17,
-          18
-        ],
-        "color": "violet",
-        "id": "bctech066-12"
-      },
-      {
-        "code": "TC17DTC03",
-        "subject": "Kỹ thuật gia công và kết nối ống đồng",
-        "className": "CD26KTML",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "violet",
-        "id": "bctech066-13"
-      },
-      {
         "code": "TC26MC08",
         "subject": "Đo lường điện lạnh",
         "className": "T26KTML3",
@@ -19992,6 +20146,43 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "orange",
+        "id": "bctech066-12"
+      },
+      {
+        "code": "TC17DTC03",
+        "subject": "Kỹ thuật gia công và kết nối ống đồng",
+        "className": "CD26KTML",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "bctech066-13"
+      },
+      {
+        "code": "TC17DTC03",
+        "subject": "Kỹ thuật gia công và kết nối ống đồng",
+        "className": "CD26KTML",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16,
+          17,
+          18
+        ],
+        "color": "violet",
         "id": "bctech066-14"
       },
       {
@@ -20159,7 +20350,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -20184,6 +20374,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
@@ -20248,6 +20439,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech069-2"
       },
       {
+        "code": "CDLTKTML09_2\n026",
+        "subject": "Máy điện",
+        "className": "CD26KTML-LT",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X6.102(X.MĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "bctech069-3"
+      },
+      {
         "code": "TC25KTML15",
         "subject": "Trang bị điện lạnh cơ bản",
         "className": "T25KTML2",
@@ -20275,7 +20484,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "bctech069-3"
+        "id": "bctech069-4"
       },
       {
         "code": "TC25KTML15",
@@ -20305,7 +20514,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "bctech069-4"
+        "id": "bctech069-5"
       },
       {
         "code": "CDLTKTML09_2\n026",
@@ -20321,7 +20530,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X6.102(X.MĐ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -20329,7 +20537,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech069-5"
+        "id": "bctech069-6"
       },
       {
         "code": "CDLTKTML09_2\n026",
@@ -20345,7 +20553,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech069-6"
+        "id": "bctech069-7"
       },
       {
         "code": "TC25KTML15",
@@ -20363,7 +20571,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "bctech069-7"
+        "id": "bctech069-8"
       },
       {
         "code": "TC25KTML15",
@@ -20382,7 +20590,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "bctech069-8"
+        "id": "bctech069-9"
       },
       {
         "code": "TC25KTML15",
@@ -20400,7 +20608,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "bctech069-9"
+        "id": "bctech069-10"
       }
     ]
   },
@@ -20551,13 +20759,12 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15
+          16
         ],
         "color": "orange",
         "id": "bctech071-4"
@@ -20571,12 +20778,13 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          13,
+          14,
+          15
         ],
         "color": "orange",
         "id": "bctech071-5"
@@ -20733,12 +20941,13 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          14,
+          15,
+          16
         ],
         "color": "emerald",
         "id": "bctech071-11"
@@ -20752,13 +20961,12 @@ const ALL_TEACHERS_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          14,
-          15,
-          16
+          17
         ],
         "color": "emerald",
         "id": "bctech071-12"
@@ -21327,24 +21535,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech073-4"
       },
       {
-        "code": "CDLTDCN11_20\n26",
-        "subject": "PLC cơ bản",
-        "className": "CD26DCN3-LT",
-        "dow": 2,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2X1.301(TĐH1)",
-        "weeks": [
-          20
-        ],
-        "color": "emerald",
-        "id": "bctech073-5"
-      },
-      {
         "code": "TC25CDT20",
         "subject": "Lắp đặt và bảo trì hệ thống khí nén-thủy lực",
         "className": "T25CDT2",
@@ -21364,6 +21554,24 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "color": "violet",
+        "id": "bctech073-5"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "className": "CD26DCN3-LT",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.301(TĐH1)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
         "id": "bctech073-6"
       },
       {
@@ -21702,6 +21910,25 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech074-2"
       },
       {
+        "code": "CDLTDCN09_20\n26",
+        "subject": "Máy điện 1",
+        "className": "CD26DCN3-LT",
+        "dow": 2,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.202(MD)",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "emerald",
+        "id": "bctech074-3"
+      },
+      {
         "code": "TC25DCN15",
         "subject": "Máy điện 1",
         "className": "T25DCN3 ...",
@@ -21722,24 +21949,6 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           17
-        ],
-        "color": "emerald",
-        "id": "bctech074-3"
-      },
-      {
-        "code": "CDLTDCN09_20\n26",
-        "subject": "Máy điện 1",
-        "className": "CD26DCN3-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2X1.202(MD)",
-        "weeks": [
-          20
         ],
         "color": "emerald",
         "id": "bctech074-4"
@@ -21796,6 +22005,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech074-6"
       },
       {
+        "code": "CDLTDCN09_20\n26",
+        "subject": "Máy điện 1",
+        "className": "CD26DCN3-LT",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.202(MD)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "bctech074-7"
+      },
+      {
         "code": "TC25DCN15",
         "subject": "Máy điện 1",
         "className": "T25DCN3 ...",
@@ -21825,7 +22052,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech074-7"
+        "id": "bctech074-8"
       },
       {
         "code": "TC25DCN15",
@@ -21844,7 +22071,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech074-8"
+        "id": "bctech074-9"
       },
       {
         "code": "CDLTDCN09_20\n26",
@@ -21860,8 +22087,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "2X1.202(MD)",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
@@ -21871,7 +22096,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "bctech074-9"
+        "id": "bctech074-10"
       },
       {
         "code": "CD26DCN15",
@@ -21890,7 +22115,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech074-10"
+        "id": "bctech074-11"
       },
       {
         "code": "CD26DCN15",
@@ -21910,7 +22135,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech074-11"
+        "id": "bctech074-12"
       }
     ]
   },
@@ -22382,6 +22607,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1X7.203(X.TBĐ)",
         "weeks": [
+          19,
           20
         ],
         "color": "teal",
@@ -22454,6 +22680,24 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CDLTDCN10_20\n26",
         "subject": "Trang bị điện 1",
+        "className": "CD26DCN2-LT",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.203(X.TBĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "teal",
+        "id": "bctech077-12"
+      },
+      {
+        "code": "CDLTDCN10_20\n26",
+        "subject": "Trang bị điện 1",
         "className": "CD26DCN1-LT",
         "dow": 7,
         "periods": [
@@ -22466,7 +22710,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -22476,7 +22719,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech077-12"
+        "id": "bctech077-13"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -22493,7 +22736,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -22503,25 +22745,6 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech077-13"
-      },
-      {
-        "code": "TC26DCN14",
-        "subject": "Kỹ thuật lắp đặt điện 1",
-        "className": "T26DCN2",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
         "id": "bctech077-14"
       },
       {
@@ -22545,22 +22768,22 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech077-15"
       },
       {
-        "code": "TC25DCN16",
-        "subject": "Trang bị điện 1",
-        "className": "T25DCN1",
+        "code": "TC26DCN14",
+        "subject": "Kỹ thuật lắp đặt điện 1",
+        "className": "T26DCN2",
         "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
+          1,
+          2,
+          3,
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          18
         ],
-        "color": "teal",
+        "color": "orange",
         "id": "bctech077-16"
       },
       {
@@ -22589,6 +22812,25 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "teal",
         "id": "bctech077-17"
+      },
+      {
+        "code": "TC25DCN16",
+        "subject": "Trang bị điện 1",
+        "className": "T25DCN1",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "bctech077-18"
       }
     ]
   },
@@ -22599,46 +22841,6 @@ const ALL_TEACHERS_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
-      {
-        "code": "T26DKTD10",
-        "subject": "Vẽ điện",
-        "className": "CD26DKTD",
-        "dow": 2,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X6.201(X.TĐH)",
-        "weeks": [
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "color": "blue",
-        "id": "bctech078-1"
-      },
-      {
-        "code": "T26DKTD10",
-        "subject": "Vẽ điện",
-        "className": "CD26DKTD",
-        "dow": 2,
-        "periods": [
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          17,
-          18
-        ],
-        "color": "blue",
-        "id": "bctech078-2"
-      },
       {
         "code": "TC25CDT21",
         "subject": "PLC cơ bản",
@@ -22655,7 +22857,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech078-3"
+        "id": "bctech078-1"
       },
       {
         "code": "TC26DCN11",
@@ -22679,7 +22881,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech078-4"
+        "id": "bctech078-2"
       },
       {
         "code": "TC26DCN11",
@@ -22695,7 +22897,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech078-5"
+        "id": "bctech078-3"
       },
       {
         "code": "TC25CDT21",
@@ -22713,25 +22915,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech078-6"
-      },
-      {
-        "code": "CDLTDCN11_20\n26",
-        "subject": "PLC cơ bản",
-        "className": "CD26DCN1-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X6.201(X.TĐH)",
-        "weeks": [
-          20
-        ],
-        "color": "emerald",
-        "id": "bctech078-7"
+        "id": "bctech078-4"
       },
       {
         "code": "CD25DCN17",
@@ -22766,7 +22950,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-8"
+        "id": "bctech078-5"
       },
       {
         "code": "TC25CDT21",
@@ -22784,7 +22968,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-9"
+        "id": "bctech078-6"
       },
       {
         "code": "TC25CDT21",
@@ -22813,7 +22997,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-10"
+        "id": "bctech078-7"
       },
       {
         "code": "CD26DCN12",
@@ -22840,7 +23024,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech078-11"
+        "id": "bctech078-8"
       },
       {
         "code": "CD26DCN12",
@@ -22857,7 +23041,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-12"
+        "id": "bctech078-9"
       },
       {
         "code": "CD25DCN17",
@@ -22875,7 +23059,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-13"
+        "id": "bctech078-10"
       },
       {
         "code": "CD26DCN12",
@@ -22891,7 +23075,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-14"
+        "id": "bctech078-11"
       },
       {
         "code": "TC26DCN12",
@@ -22918,7 +23102,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech078-15"
+        "id": "bctech078-12"
       },
       {
         "code": "TC26DCN12",
@@ -22935,7 +23119,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-16"
+        "id": "bctech078-13"
       },
       {
         "code": "CD25DCN17",
@@ -22955,7 +23139,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-17"
+        "id": "bctech078-14"
       },
       {
         "code": "TC26DCN12",
@@ -22971,7 +23155,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-18"
+        "id": "bctech078-15"
       },
       {
         "code": "TC25CDT21",
@@ -22993,7 +23177,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-19"
+        "id": "bctech078-16"
       },
       {
         "code": "TC25CDT21",
@@ -23011,7 +23195,26 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-20"
+        "id": "bctech078-17"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "className": "CD26DCN1-LT",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "emerald",
+        "id": "bctech078-18"
       },
       {
         "code": "TC26DCN12",
@@ -23038,7 +23241,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech078-21"
+        "id": "bctech078-19"
       },
       {
         "code": "TC26DCN12",
@@ -23055,7 +23258,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-22"
+        "id": "bctech078-20"
       },
       {
         "code": "CD25DCN17",
@@ -23071,7 +23274,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-23"
+        "id": "bctech078-21"
       },
       {
         "code": "TC26DCN12",
@@ -23087,7 +23290,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "bctech078-24"
+        "id": "bctech078-22"
       },
       {
         "code": "CDLTDCN11_20\n26",
@@ -23104,7 +23307,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -23114,7 +23316,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "bctech078-25"
+        "id": "bctech078-23"
       },
       {
         "code": "TC25CDT21",
@@ -23132,7 +23334,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-26"
+        "id": "bctech078-24"
       },
       {
         "code": "TC25CDT21",
@@ -23148,7 +23350,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech078-27"
+        "id": "bctech078-25"
       }
     ]
   },
@@ -23292,22 +23494,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech079-6"
       },
       {
-        "code": "CD26DKTD15",
-        "subject": "Điện cơ bản",
-        "className": "CD26CDT1",
-        "dow": 3,
-        "periods": [
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "bctech079-7"
-      },
-      {
         "code": "TC26DCN14",
         "subject": "Kỹ thuật lắp đặt điện 1",
         "className": "T26DCN1",
@@ -23337,7 +23523,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech079-8"
+        "id": "bctech079-7"
       },
       {
         "code": "CD26DCN11",
@@ -23361,7 +23547,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "bctech079-9"
+        "id": "bctech079-8"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -23379,7 +23565,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech079-10"
+        "id": "bctech079-9"
       },
       {
         "code": "TC26DCN14",
@@ -23410,7 +23596,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech079-11"
+        "id": "bctech079-10"
       },
       {
         "code": "CD25DCN21",
@@ -23441,7 +23627,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "rose",
-        "id": "bctech079-12"
+        "id": "bctech079-11"
       },
       {
         "code": "CD25DCN21",
@@ -23457,7 +23643,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "rose",
-        "id": "bctech079-13"
+        "id": "bctech079-12"
       },
       {
         "code": "CD25DCN21",
@@ -23473,7 +23659,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "rose",
-        "id": "bctech079-14"
+        "id": "bctech079-13"
       },
       {
         "code": "T26DKTD15",
@@ -23497,7 +23683,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech079-15"
+        "id": "bctech079-14"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -23515,7 +23701,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech079-16"
+        "id": "bctech079-15"
       },
       {
         "code": "TC26DCN14",
@@ -23534,7 +23720,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech079-17"
+        "id": "bctech079-16"
       },
       {
         "code": "TC26DCN14",
@@ -23554,7 +23740,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "bctech079-18"
+        "id": "bctech079-17"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -23581,7 +23767,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech079-19"
+        "id": "bctech079-18"
       },
       {
         "code": "CD26DCN11",
@@ -23597,7 +23783,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "bctech079-20"
+        "id": "bctech079-19"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -23624,7 +23810,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech079-21"
+        "id": "bctech079-20"
       }
     ]
   },
@@ -23988,14 +24174,13 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "1X7.103(X.ĐL)",
         "weeks": [
-          11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "teal",
         "id": "bctech080-16"
@@ -24160,7 +24345,8 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "orange",
         "id": "bctech080-24"
@@ -24868,6 +25054,40 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech083-9"
       },
       {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "className": "CD26DCN2",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18,
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech083-10"
+      },
+      {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "className": "CD26DCN2",
+        "dow": 6,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech083-11"
+      },
+      {
         "code": "TC25DCN15",
         "subject": "Máy điện 1",
         "className": "T25DCN2",
@@ -24897,7 +25117,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech083-10"
+        "id": "bctech083-12"
       },
       {
         "code": "TC25DCN15",
@@ -24922,7 +25142,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech083-11"
+        "id": "bctech083-13"
       },
       {
         "code": "CD26DCN15",
@@ -24941,7 +25161,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech083-12"
+        "id": "bctech083-14"
       },
       {
         "code": "TC25DCN15",
@@ -24958,40 +25178,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.ONLINE",
         "weeks": [
           16
-        ],
-        "color": "emerald",
-        "id": "bctech083-13"
-      },
-      {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "className": "CD26DCN2",
-        "dow": 7,
-        "periods": [
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech083-14"
-      },
-      {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "className": "CD26DCN2",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18,
-          19
         ],
         "color": "emerald",
         "id": "bctech083-15"
@@ -25102,6 +25288,39 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech084-1"
       },
       {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "className": "T26CDT2 ...",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech084-2"
+      },
+      {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "className": "T26CDT2 ...",
+        "dow": 2,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech084-3"
+      },
+      {
         "code": "T26DKTD08",
         "subject": "An toàn điện*",
         "className": "CD26DKTD",
@@ -25115,7 +25334,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech084-2"
+        "id": "bctech084-4"
       },
       {
         "code": "CDLTCDT10_20\n26",
@@ -25138,7 +25357,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "blue",
-        "id": "bctech084-3"
+        "id": "bctech084-5"
       },
       {
         "code": "TC26DCN09",
@@ -25162,7 +25381,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech084-4"
+        "id": "bctech084-6"
       },
       {
         "code": "TC26DCN09",
@@ -25178,7 +25397,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech084-5"
+        "id": "bctech084-7"
       },
       {
         "code": "TC25CDT16",
@@ -25209,7 +25428,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "bctech084-6"
+        "id": "bctech084-8"
       },
       {
         "code": "TC25CDT16",
@@ -25225,7 +25444,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech084-7"
+        "id": "bctech084-9"
       },
       {
         "code": "TC25CDT16",
@@ -25241,7 +25460,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech084-8"
+        "id": "bctech084-10"
       },
       {
         "code": "TC26CDT09",
@@ -25265,7 +25484,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "bctech084-9"
+        "id": "bctech084-11"
       },
       {
         "code": "TC26CDT09",
@@ -25281,7 +25500,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "bctech084-10"
+        "id": "bctech084-12"
       },
       {
         "code": "TC26CDT11",
@@ -25304,7 +25523,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech084-11"
+        "id": "bctech084-13"
       },
       {
         "code": "TC26CDT11",
@@ -25315,39 +25534,6 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech084-12"
-      },
-      {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "className": "T26CDT2 ...",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "2.HTC2",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech084-13"
-      },
-      {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "className": "T26CDT2 ...",
-        "dow": 6,
-        "periods": [
-          5
-        ],
-        "room": "2X2.102(PCNC)",
         "weeks": [
           19
         ],
@@ -25460,6 +25646,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
@@ -25612,6 +25799,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech085-8"
       },
       {
+        "code": "CDLTDCN08_20\n26",
+        "subject": "Kỹ thuật lắp đặt điện 1",
+        "className": "CD26DCN3-LT",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.101(LĐĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech085-9"
+      },
+      {
         "code": "CD25DCN26",
         "subject": "Truyền Động Điện",
         "className": "CD25DCN1 ...",
@@ -25636,7 +25841,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "bctech085-9"
+        "id": "bctech085-10"
       },
       {
         "code": "CD25DCN26",
@@ -25653,7 +25858,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "orange",
-        "id": "bctech085-10"
+        "id": "bctech085-11"
       },
       {
         "code": "CD25DCN26",
@@ -25669,7 +25874,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "orange",
-        "id": "bctech085-11"
+        "id": "bctech085-12"
       },
       {
         "code": "TC26DCN14",
@@ -25688,7 +25893,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "bctech085-12"
+        "id": "bctech085-13"
       },
       {
         "code": "TC26DCN14",
@@ -25708,7 +25913,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "orange",
-        "id": "bctech085-13"
+        "id": "bctech085-14"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -25725,7 +25930,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -25735,7 +25939,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech085-14"
+        "id": "bctech085-15"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -25752,7 +25956,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -25762,7 +25965,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "bctech085-15"
+        "id": "bctech085-16"
       }
     ]
   },
@@ -25954,7 +26157,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "2X1.102(ĐT)",
         "weeks": [
-          11
+          12
         ],
         "color": "emerald",
         "id": "bctech086-8"
@@ -25970,7 +26173,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.ONLINE",
         "weeks": [
-          11
+          12
         ],
         "color": "emerald",
         "id": "bctech086-9"
@@ -26376,21 +26579,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech087-13"
       },
       {
-        "code": "CD26KTML11",
-        "subject": "Cơ sở kỹ thuật nhiệt - lạnh và điều hoà không khí",
-        "className": "CD26KTML",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "bctech087-14"
-      },
-      {
         "code": "TC25KTML18",
         "subject": "Hệ thống điều hoà không khí dân dụng",
         "className": "T25KTML1",
@@ -26411,7 +26599,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "bctech087-15"
+        "id": "bctech087-14"
       },
       {
         "code": "TC25KTML18",
@@ -26427,7 +26615,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech087-16"
+        "id": "bctech087-15"
       },
       {
         "code": "TC25KTML18",
@@ -26443,7 +26631,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech087-17"
+        "id": "bctech087-16"
       },
       {
         "code": "TC25KTML18",
@@ -26467,25 +26655,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "bctech087-18"
-      },
-      {
-        "code": "CDLTKTML08_2\n026",
-        "subject": "Điện tử ứng dụng trong hệ thống lạnh",
-        "className": "CD26KTML-LT",
-        "dow": 6,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X7.204(X.ĐL)",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
-        "id": "bctech087-19"
+        "id": "bctech087-17"
       },
       {
         "code": "TC26KTML11",
@@ -26504,7 +26674,22 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech087-20"
+        "id": "bctech087-18"
+      },
+      {
+        "code": "CD26KTML11",
+        "subject": "Cơ sở kỹ thuật nhiệt - lạnh và điều hoà không khí",
+        "className": "CD26KTML",
+        "dow": 7,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "bctech087-19"
       },
       {
         "code": "CD25KTML24",
@@ -26529,7 +26714,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "bctech087-21"
+        "id": "bctech087-20"
       },
       {
         "code": "TC17DTC03",
@@ -26550,6 +26735,24 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
+        "id": "bctech087-21"
+      },
+      {
+        "code": "CDLTKTML08_2\n026",
+        "subject": "Điện tử ứng dụng trong hệ thống lạnh",
+        "className": "CD26KTML-LT",
+        "dow": 8,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.204(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
         "id": "bctech087-22"
       }
     ]
@@ -26957,10 +27160,10 @@ const ALL_TEACHERS_DATABASE =
         "className": "CD26CDT2",
         "dow": 7,
         "periods": [
-          1,
-          2,
-          3,
-          4
+          6,
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -26976,10 +27179,10 @@ const ALL_TEACHERS_DATABASE =
         "code": "CD26CDT14",
         "subject": "Kỹ thuật điện tử",
         "className": "CD26CDT2",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7
+          1,
+          2
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -27059,15 +27262,9 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1X7.101(X.ĐL)",
+        "room": "P.ONLINE",
         "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
+          18
         ],
         "color": "blue",
         "id": "bctech090-2"
@@ -27083,9 +27280,15 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "1X7.101(X.ĐL)",
         "weeks": [
-          18
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
         ],
         "color": "blue",
         "id": "bctech090-3"
@@ -27233,12 +27436,14 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          6
+          2,
+          3,
+          4,
+          5
         ],
         "color": "emerald",
         "id": "bctech090-9"
@@ -27252,14 +27457,12 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          2,
-          3,
-          4,
-          5
+          6
         ],
         "color": "emerald",
         "id": "bctech090-10"
@@ -27587,24 +27790,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech204-6"
       },
       {
-        "code": "CDLTKTML07_2\n026",
-        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
-        "className": "CD26KTML-LT",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X7.101(X.ĐL)",
-        "weeks": [
-          20
-        ],
-        "color": "rose",
-        "id": "bctech204-7"
-      },
-      {
         "code": "TC26KTML11",
         "subject": "Cơ sở kỹ thuật nhiệt - lạnh và điều hoà không khí",
         "className": "T26KTML3",
@@ -27625,7 +27810,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech204-8"
+        "id": "bctech204-7"
       },
       {
         "code": "TC15QTM24",
@@ -27649,7 +27834,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech204-9"
+        "id": "bctech204-8"
       },
       {
         "code": "TC26KTML11",
@@ -27668,7 +27853,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech204-10"
+        "id": "bctech204-9"
       },
       {
         "code": "TC15QTM24",
@@ -27684,7 +27869,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "bctech204-11"
+        "id": "bctech204-10"
       },
       {
         "code": "TC15QTM24",
@@ -27701,7 +27886,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "bctech204-12"
+        "id": "bctech204-11"
       },
       {
         "code": "CD26KTML10",
@@ -27724,7 +27909,7 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "rose",
-        "id": "bctech204-13"
+        "id": "bctech204-12"
       },
       {
         "code": "TC15QTM24",
@@ -27748,7 +27933,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech204-14"
+        "id": "bctech204-13"
       },
       {
         "code": "CD26KTML10",
@@ -27767,7 +27952,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "rose",
-        "id": "bctech204-15"
+        "id": "bctech204-14"
       },
       {
         "code": "TC15QTM24",
@@ -27783,7 +27968,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech204-16"
+        "id": "bctech204-15"
       },
       {
         "code": "TC15QTM24",
@@ -27800,7 +27985,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech204-17"
+        "id": "bctech204-16"
       },
       {
         "code": "TC26KTML10",
@@ -27823,7 +28008,7 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "rose",
-        "id": "bctech204-18"
+        "id": "bctech204-17"
       },
       {
         "code": "TC26KTML10",
@@ -27842,7 +28027,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "rose",
-        "id": "bctech204-19"
+        "id": "bctech204-18"
       },
       {
         "code": "TC25KTML26",
@@ -27865,25 +28050,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech204-20"
-      },
-      {
-        "code": "CDLTKTML07_2\n026",
-        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
-        "className": "CD26KTML-LT",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X7.101(X.ĐL)",
-        "weeks": [
-          20
-        ],
-        "color": "rose",
-        "id": "bctech204-21"
+        "id": "bctech204-19"
       },
       {
         "code": "TC25KTML20",
@@ -27916,7 +28083,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech204-22"
+        "id": "bctech204-20"
       },
       {
         "code": "TC15QTM24",
@@ -27932,7 +28099,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech204-23"
+        "id": "bctech204-21"
+      },
+      {
+        "code": "CDLTKTML07_2\n026",
+        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
+        "className": "CD26KTML-LT",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X7.101(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "bctech204-22"
       },
       {
         "code": "TC15QTM24",
@@ -27949,7 +28134,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech204-24"
+        "id": "bctech204-23"
       },
       {
         "code": "TC26KTML10",
@@ -27964,7 +28149,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "rose",
-        "id": "bctech204-25"
+        "id": "bctech204-24"
       },
       {
         "code": "CD25KTML22",
@@ -27989,6 +28174,24 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "violet",
+        "id": "bctech204-25"
+      },
+      {
+        "code": "CDLTKTML07_2\n026",
+        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
+        "className": "CD26KTML-LT",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1X7.101(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
         "id": "bctech204-26"
       },
       {
@@ -28029,7 +28232,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X7.101(X.ĐL)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -28040,6 +28242,24 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "rose",
         "id": "bctech204-28"
+      },
+      {
+        "code": "CDLTKTML07_2\n026",
+        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
+        "className": "CD26KTML-LT",
+        "dow": 7,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.101(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "bctech204-29"
       },
       {
         "code": "TC15QTM24",
@@ -28059,7 +28279,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech204-29"
+        "id": "bctech204-30"
       },
       {
         "code": "TC15QTM24",
@@ -28079,7 +28299,7 @@ const ALL_TEACHERS_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "bctech204-30"
+        "id": "bctech204-31"
       },
       {
         "code": "TC25KTML26",
@@ -28098,7 +28318,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech204-31"
+        "id": "bctech204-32"
       },
       {
         "code": "TC25KTML26",
@@ -28119,7 +28339,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech204-32"
+        "id": "bctech204-33"
       }
     ]
   },
@@ -28136,10 +28356,10 @@ const ALL_TEACHERS_DATABASE =
         "className": "CD26CBMA-LT",
         "dow": 2,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          1,
+          2,
+          3,
+          4
         ],
         "room": "2A.101(NVNH)",
         "weeks": [
@@ -28157,21 +28377,29 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech092-1"
       },
       {
-        "code": "CDLTCBMA9",
-        "subject": "Tổng quan về du lịch và khách sạn",
+        "code": "CDLTCBMA15",
+        "subject": "Nghiệp vụ nhà hàng",
         "className": "CD26CBMA-LT",
         "dow": 2,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          6,
+          7,
+          8,
+          9
         ],
-        "room": "2A.201",
+        "room": "2A.101(NVNH)",
         "weeks": [
-          20
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
         ],
-        "color": "blue",
+        "color": "orange",
         "id": "bctech092-2"
       },
       {
@@ -28206,6 +28434,86 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech092-3"
       },
       {
+        "code": "CDLTCBMA15",
+        "subject": "Nghiệp vụ nhà hàng",
+        "className": "CD26CBMA-LT",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech092-4"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "className": "CD26CBMA-LT",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech092-5"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "className": "CD26CBMA-LT",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "bctech092-6"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "className": "CD26CBMA-LT",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "blue",
+        "id": "bctech092-7"
+      },
+      {
         "code": "T26NHKS07",
         "subject": "Tổng quan về du lịch và khách sạn (*)",
         "className": "T26NHKS ...",
@@ -28231,7 +28539,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "rose",
-        "id": "bctech092-4"
+        "id": "bctech092-8"
       },
       {
         "code": "T26NHKS18",
@@ -28258,50 +28566,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech092-5"
-      },
-      {
-        "code": "CDLTCBMA15",
-        "subject": "Nghiệp vụ nhà hàng",
-        "className": "CD26CBMA-LT",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.101(NVNH)",
-        "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "color": "orange",
-        "id": "bctech092-6"
-      },
-      {
-        "code": "CDLTCBMA15",
-        "subject": "Nghiệp vụ nhà hàng",
-        "className": "CD26CBMA-LT",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "2A.101(NVNH)",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech092-7"
+        "id": "bctech092-9"
       },
       {
         "code": "T26NHKS18",
@@ -28319,7 +28584,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech092-8"
+        "id": "bctech092-10"
       },
       {
         "code": "TC25CBMA28",
@@ -28347,7 +28612,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech092-9"
+        "id": "bctech092-11"
       },
       {
         "code": "TC25CBMA28",
@@ -28362,34 +28627,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "bctech092-10"
-      },
-      {
-        "code": "CDLTCBMA9",
-        "subject": "Tổng quan về du lịch và khách sạn",
-        "className": "CD26CBMA-LT",
-        "dow": 8,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.201",
-        "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "blue",
-        "id": "bctech092-11"
+        "id": "bctech092-12"
       }
     ]
   },
@@ -29002,6 +29240,22 @@ const ALL_TEACHERS_DATABASE =
         "dow": 6,
         "periods": [
           6,
+          7
+        ],
+        "room": "DN",
+        "weeks": [
+          15
+        ],
+        "color": "orange",
+        "id": "bctech094-30"
+      },
+      {
+        "code": "CD24CBMA26",
+        "subject": "Chế biến các món ăn đãi tiệc",
+        "className": "CD25CBMA",
+        "dow": 6,
+        "periods": [
+          6,
           7,
           8,
           9
@@ -29019,22 +29273,6 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "orange",
-        "id": "bctech094-30"
-      },
-      {
-        "code": "CD24CBMA26",
-        "subject": "Chế biến các món ăn đãi tiệc",
-        "className": "CD25CBMA",
-        "dow": 6,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "DN",
-        "weeks": [
-          15
         ],
         "color": "orange",
         "id": "bctech094-31"
@@ -29097,11 +29335,14 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "2B.101(CBMA)",
         "weeks": [
-          19
+          15,
+          16,
+          18
         ],
         "color": "teal",
         "id": "bctech094-34"
@@ -29114,14 +29355,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "2B.101(CBMA)",
+        "room": "P.ONLINE",
         "weeks": [
-          15,
-          16,
-          18
+          19
         ],
         "color": "teal",
         "id": "bctech094-35"
@@ -29837,11 +30075,12 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          15
+          16
         ],
         "color": "teal",
         "id": "bctech096-16"
@@ -29855,12 +30094,11 @@ const ALL_TEACHERS_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          16
+          15
         ],
         "color": "teal",
         "id": "bctech096-17"
@@ -29891,13 +30129,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
-        "room": "2B.301(CBTP)",
+        "room": "P.ONLINE",
         "weeks": [
-          15
+          16
         ],
         "color": "teal",
         "id": "bctech096-19"
@@ -29909,11 +30145,13 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "2B.301(CBTP)",
         "weeks": [
-          16
+          15
         ],
         "color": "teal",
         "id": "bctech096-20"
@@ -30286,6 +30524,33 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech098-4"
       },
       {
+        "code": "CDLTCBMA7",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
+        "className": "CD26CBMA-LT",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.401(TNVS)",
+        "weeks": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "bctech098-5"
+      },
+      {
         "code": "TC26CBMA12",
         "subject": "Thương phẩm & an toàn thực phẩm",
         "className": "T26CBMA1",
@@ -30301,7 +30566,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "bctech098-5"
+        "id": "bctech098-6"
       },
       {
         "code": "TC26CBMA12",
@@ -30319,7 +30584,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech098-6"
+        "id": "bctech098-7"
       },
       {
         "code": "TC25CBTP16",
@@ -30354,7 +30619,26 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "bctech098-7"
+        "id": "bctech098-8"
+      },
+      {
+        "code": "CDLTCBMA7",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
+        "className": "CD26CBMA-LT",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2B.401(TNVS)",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "bctech098-9"
       },
       {
         "code": "TC26CBMA12",
@@ -30384,7 +30668,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech098-8"
+        "id": "bctech098-10"
       },
       {
         "code": "TC26CBMA12",
@@ -30400,7 +30684,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "bctech098-9"
+        "id": "bctech098-11"
       },
       {
         "code": "TC26CBMA12",
@@ -30416,7 +30700,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "bctech098-10"
+        "id": "bctech098-12"
       },
       {
         "code": "TC26CBMA12",
@@ -30445,7 +30729,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech098-11"
+        "id": "bctech098-13"
       },
       {
         "code": "TC26CBMA12",
@@ -30461,7 +30745,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech098-12"
+        "id": "bctech098-14"
       },
       {
         "code": "TC26CBMA12",
@@ -30477,34 +30761,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech098-13"
-      },
-      {
-        "code": "CDLTCBMA7",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
-        "className": "CD26CBMA-LT",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2A.303",
-        "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "orange",
-        "id": "bctech098-14"
+        "id": "bctech098-15"
       },
       {
         "code": "CDLTCBMA8",
@@ -30525,7 +30782,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "bctech098-15"
+        "id": "bctech098-16"
       },
       {
         "code": "TC25CBTP16",
@@ -30546,25 +30803,6 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "rose",
-        "id": "bctech098-16"
-      },
-      {
-        "code": "CDLTCBMA7",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
-        "className": "CD26CBMA-LT",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "2A.303",
-        "weeks": [
-          20
-        ],
-        "color": "orange",
         "id": "bctech098-17"
       },
       {
@@ -30595,11 +30833,14 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          14
+          10,
+          12,
+          13
         ],
         "color": "rose",
         "id": "bctech098-19"
@@ -30612,14 +30853,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          10,
-          12,
-          13
+          14
         ],
         "color": "rose",
         "id": "bctech098-20"
@@ -31085,6 +31323,23 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           6,
           7,
+          8
+        ],
+        "room": "DN",
+        "weeks": [
+          15
+        ],
+        "color": "blue",
+        "id": "bctech099-21"
+      },
+      {
+        "code": "CD25CBMA25",
+        "subject": "Chế biến các món ăn chay",
+        "className": "CD25CBMA",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
           8,
           9
         ],
@@ -31101,23 +31356,6 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "blue",
-        "id": "bctech099-21"
-      },
-      {
-        "code": "CD25CBMA25",
-        "subject": "Chế biến các món ăn chay",
-        "className": "CD25CBMA",
-        "dow": 4,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "DN",
-        "weeks": [
-          15
         ],
         "color": "blue",
         "id": "bctech099-22"
@@ -31372,23 +31610,6 @@ const ALL_TEACHERS_DATABASE =
         "className": "CD26CBMA",
         "dow": 6,
         "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          13
-        ],
-        "color": "teal",
-        "id": "bctech099-35"
-      },
-      {
-        "code": "CD26CBMA17",
-        "subject": "Chế biến món ăn Việt 1",
-        "className": "CD26CBMA",
-        "dow": 6,
-        "periods": [
           6,
           7,
           8,
@@ -31407,7 +31628,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "bctech099-36"
+        "id": "bctech099-35"
       },
       {
         "code": "CD24CBMA34",
@@ -31425,7 +31646,7 @@ const ALL_TEACHERS_DATABASE =
           1
         ],
         "color": "emerald",
-        "id": "bctech099-37"
+        "id": "bctech099-36"
       },
       {
         "code": "CD25CBMA22",
@@ -31444,6 +31665,23 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "emerald",
+        "id": "bctech099-37"
+      },
+      {
+        "code": "CD26CBMA17",
+        "subject": "Chế biến món ăn Việt 1",
+        "className": "CD26CBMA",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13
+        ],
+        "color": "teal",
         "id": "bctech099-38"
       },
       {
@@ -31583,13 +31821,11 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "P.ONLINE",
         "weeks": [
-          1
+          2
         ],
         "color": "emerald",
         "id": "bctech099-46"
@@ -31601,11 +31837,13 @@ const ALL_TEACHERS_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          2
+          1
         ],
         "color": "emerald",
         "id": "bctech099-47"
@@ -31670,11 +31908,15 @@ const ALL_TEACHERS_DATABASE =
           13,
           14
         ],
-        "room": "P.ONLINE",
+        "room": "P.G.MEET",
         "weeks": [
+          11,
+          12,
           13,
           14,
-          15
+          15,
+          16,
+          17
         ],
         "color": "orange",
         "id": "bctech100-3"
@@ -31683,29 +31925,7 @@ const ALL_TEACHERS_DATABASE =
         "code": "CD26DKTD11",
         "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
         "className": "CD26CTCK2",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2A.204",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15
-        ],
-        "color": "orange",
-        "id": "bctech100-4"
-      },
-      {
-        "code": "CD26DKTD11",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài\nnguyên",
-        "className": "CD26CTCK2",
-        "dow": 7,
+        "dow": 3,
         "periods": [
           6,
           7,
@@ -31713,13 +31933,14 @@ const ALL_TEACHERS_DATABASE =
           9,
           10
         ],
-        "room": "2A.204",
+        "room": "P.ONLINE",
         "weeks": [
-          16,
-          18
+          13,
+          14,
+          15
         ],
         "color": "orange",
-        "id": "bctech100-5"
+        "id": "bctech100-4"
       }
     ]
   },
@@ -31833,6 +32054,22 @@ const ALL_TEACHERS_DATABASE =
         "dow": 3,
         "periods": [
           1,
+          2
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "orange",
+        "id": "bctech102-5"
+      },
+      {
+        "code": "TC26TKDH11",
+        "subject": "Mỹ thuật căn bản",
+        "className": "T26TKDH",
+        "dow": 3,
+        "periods": [
+          1,
           2,
           3,
           4
@@ -31845,22 +32082,6 @@ const ALL_TEACHERS_DATABASE =
           8,
           9,
           10
-        ],
-        "color": "orange",
-        "id": "bctech102-5"
-      },
-      {
-        "code": "TC26TKDH11",
-        "subject": "Mỹ thuật căn bản",
-        "className": "T26TKDH",
-        "dow": 3,
-        "periods": [
-          1,
-          2
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
         ],
         "color": "orange",
         "id": "bctech102-6"
@@ -31996,6 +32217,21 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH04",
         "subject": "Vật lý",
+        "className": "T26VH13",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech104-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
         "className": "T26VH14",
         "dow": 2,
         "periods": [
@@ -32017,7 +32253,22 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech104-4"
+        "id": "bctech104-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH14",
+        "dow": 2,
+        "periods": [
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech104-6"
       },
       {
         "code": "T25VH04.2",
@@ -32037,7 +32288,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "bctech104-5"
+        "id": "bctech104-7"
       },
       {
         "code": "T25VH04.2",
@@ -32066,7 +32317,22 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "bctech104-6"
+        "id": "bctech104-8"
+      },
+      {
+        "code": "T25VH04.2",
+        "subject": "Vật lý..",
+        "className": "T26VH15",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "bctech104-9"
       },
       {
         "code": "T25VH04",
@@ -32084,7 +32350,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech104-7"
+        "id": "bctech104-10"
       },
       {
         "code": "T26VH04",
@@ -32111,7 +32377,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech104-8"
+        "id": "bctech104-11"
       },
       {
         "code": "T25VH04.2",
@@ -32130,7 +32396,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "bctech104-9"
+        "id": "bctech104-12"
       },
       {
         "code": "T26VH04",
@@ -32156,7 +32422,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech104-10"
+        "id": "bctech104-13"
       },
       {
         "code": "T25VH04.2",
@@ -32174,7 +32440,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "bctech104-11"
+        "id": "bctech104-14"
       },
       {
         "code": "T25VH04",
@@ -32200,7 +32466,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech104-12"
+        "id": "bctech104-15"
       },
       {
         "code": "T25VH04",
@@ -32218,7 +32484,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech104-13"
+        "id": "bctech104-16"
       },
       {
         "code": "T25VH04",
@@ -32243,7 +32509,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech104-14"
+        "id": "bctech104-17"
       },
       {
         "code": "T26VH04",
@@ -32270,7 +32536,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech104-15"
+        "id": "bctech104-18"
       },
       {
         "code": "T26VH04",
@@ -32296,7 +32562,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech104-16"
+        "id": "bctech104-19"
       },
       {
         "code": "T25VH04",
@@ -32321,7 +32587,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech104-17"
+        "id": "bctech104-20"
       },
       {
         "code": "T25VH04",
@@ -32347,7 +32613,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech104-18"
+        "id": "bctech104-21"
       },
       {
         "code": "T26VH04",
@@ -32374,7 +32640,37 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech104-19"
+        "id": "bctech104-22"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH02",
+        "dow": 7,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech104-23"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH04",
+        "dow": 7,
+        "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech104-24"
       },
       {
         "code": "T26VH04",
@@ -32400,7 +32696,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech104-20"
+        "id": "bctech104-25"
       }
     ]
   },
@@ -32543,7 +32839,7 @@ const ALL_TEACHERS_DATABASE =
           12,
           13
         ],
-        "room": "1X5.101(PMAY)",
+        "room": "P.ONLINE",
         "weeks": [
           6,
           7,
@@ -32654,6 +32950,23 @@ const ALL_TEACHERS_DATABASE =
     "maxWeeks": 20,
     "schedule": [
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "className": "CD26DCN2 ...",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech106-1"
+      },
+      {
         "code": "CDLTMH01",
         "subject": "Giáo dục chính trị",
         "className": "CD26CNOT1-LT ...",
@@ -32667,24 +32980,8 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           18,
-          19
-        ],
-        "color": "orange",
-        "id": "bctech106-1"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "className": "CD26DCN2 ...",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
+          19,
+          20
         ],
         "color": "orange",
         "id": "bctech106-2"
@@ -32702,6 +32999,7 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          18,
           19
         ],
         "color": "orange",
@@ -32775,7 +33073,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -32834,7 +33131,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -32854,11 +33150,12 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           1,
           2,
-          3
+          3,
+          4
         ],
         "room": "P.G.MEET",
         "weeks": [
-          19
+          18
         ],
         "color": "orange",
         "id": "bctech106-9"
@@ -32871,12 +33168,11 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           1,
           2,
-          3,
-          4
+          3
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18
+          19
         ],
         "color": "orange",
         "id": "bctech106-10"
@@ -32965,43 +33261,6 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech107-4"
       },
       {
-        "code": "CDLTMH02",
-        "subject": "Pháp luật",
-        "className": "CD26CDT-LT ...",
-        "dow": 4,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          11,
-          12,
-          13
-        ],
-        "color": "blue",
-        "id": "bctech107-5"
-      },
-      {
-        "code": "CDLTMH02",
-        "subject": "Pháp luật",
-        "className": "CD26CDT-LT ...",
-        "dow": 4,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          14
-        ],
-        "color": "blue",
-        "id": "bctech107-6"
-      },
-      {
         "code": "TC26MC04",
         "subject": "Pháp luật",
         "className": "T26KTML1 ...",
@@ -33020,7 +33279,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech107-7"
+        "id": "bctech107-5"
       },
       {
         "code": "TC26MC04",
@@ -33041,7 +33300,188 @@ const ALL_TEACHERS_DATABASE =
           7
         ],
         "color": "blue",
-        "id": "bctech107-8"
+        "id": "bctech107-6"
+      }
+    ]
+  },
+  "BCTECH108": {
+    "code": "BCTECH108",
+    "name": "Ngô Văn Kiếp",
+    "dept": "Môn chung (MCH) - LTCB - VH",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DKTD",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.209",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-1"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DKTD",
+        "dow": 2,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-2"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26KTML ...",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-3"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26KTML ...",
+        "dow": 5,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-4"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26HAN ...",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-5"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26HAN ...",
+        "dow": 7,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-6"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CTCK1 ...",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-7"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CTCK1 ...",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech108-8"
       }
     ]
   },
@@ -33055,7 +33495,7 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT1",
+        "className": "CD25CNOT1 ...",
         "dow": 2,
         "periods": [
           1,
@@ -33116,7 +33556,7 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT1",
+        "className": "CD25CNOT1 ...",
         "dow": 3,
         "periods": [
           1,
@@ -33124,7 +33564,7 @@ const ALL_TEACHERS_DATABASE =
           3,
           4
         ],
-        "room": "1A.208",
+        "room": "1A.210",
         "weeks": [
           16,
           17,
@@ -33311,7 +33751,7 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT1",
+        "className": "CD25CNOT1 ...",
         "dow": 8,
         "periods": [
           6,
@@ -33949,25 +34389,7 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.210",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech112-4"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
+        "className": "CD25CGKL",
         "dow": 3,
         "periods": [
           6,
@@ -33975,18 +34397,22 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.210",
+        "room": "1B.203",
         "weeks": [
-          18,
-          19
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
         ],
         "color": "orange",
-        "id": "bctech112-5"
+        "id": "bctech112-4"
       },
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
+        "className": "CD25CGKL",
         "dow": 4,
         "periods": [
           6,
@@ -34008,16 +34434,15 @@ const ALL_TEACHERS_DATABASE =
           15,
           16,
           17,
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "bctech112-6"
+        "id": "bctech112-5"
       },
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
+        "className": "CD25CGKL",
         "dow": 4,
         "periods": [
           11,
@@ -34039,7 +34464,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech112-7"
+        "id": "bctech112-6"
       },
       {
         "code": "TC25DCN08",
@@ -34062,7 +34487,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "bctech112-8"
+        "id": "bctech112-7"
       },
       {
         "code": "TC25DCN08",
@@ -34079,7 +34504,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech112-9"
+        "id": "bctech112-8"
       },
       {
         "code": "TC25DCN08",
@@ -34091,6 +34516,24 @@ const ALL_TEACHERS_DATABASE =
           5
         ],
         "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "bctech112-9"
+      },
+      {
+        "code": "CD25MC01",
+        "subject": "Tiếng Anh",
+        "className": "CD25CGKL",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.208",
         "weeks": [
           18
         ],
@@ -34158,43 +34601,6 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.210",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "bctech112-13"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "className": "CD25CNOT2 ...",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.210",
-        "weeks": [
-          18,
-          19
-        ],
-        "color": "orange",
-        "id": "bctech112-14"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
         "className": "CD25DCN1 ...",
         "dow": 6,
         "periods": [
@@ -34210,7 +34616,7 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "orange",
-        "id": "bctech112-15"
+        "id": "bctech112-13"
       },
       {
         "code": "TC25CBTP24",
@@ -34242,7 +34648,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "bctech112-16"
+        "id": "bctech112-14"
       },
       {
         "code": "CD25MC01",
@@ -34269,7 +34675,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "bctech112-17"
+        "id": "bctech112-15"
       }
     ]
   },
@@ -34425,9 +34831,9 @@ const ALL_TEACHERS_DATABASE =
         "className": "CD26CNOT2 ...",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3
         ],
         "room": "P.G.MEET",
         "weeks": [
@@ -34507,6 +34913,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech114-4"
       },
       {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "className": "CD26CDT-LT ...",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "bctech114-5"
+      },
+      {
         "code": "CD26MC03",
         "subject": "Giáo dục chính trị",
         "className": "CD26CDT2 ...",
@@ -34521,7 +34945,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech114-5"
+        "id": "bctech114-6"
       },
       {
         "code": "CDLTMH01",
@@ -34536,11 +34960,10 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "bctech114-6"
+        "id": "bctech114-7"
       },
       {
         "code": "CD26MC03",
@@ -34573,7 +34996,44 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech114-7"
+        "id": "bctech114-8"
+      },
+      {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "className": "CD26CDT2 ...",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          16,
+          18
+        ],
+        "color": "orange",
+        "id": "bctech114-9"
+      },
+      {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "className": "CD26CBMA-LT ...",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "bctech114-10"
       },
       {
         "code": "CDLTMH01",
@@ -34589,36 +35049,17 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "bctech114-8"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "className": "CD26CDT2 ...",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          16,
-          18
-        ],
-        "color": "orange",
-        "id": "bctech114-9"
+        "id": "bctech114-11"
       },
       {
         "code": "CD26MC03",
@@ -34637,7 +35078,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech114-10"
+        "id": "bctech114-12"
       },
       {
         "code": "CDLTMH01",
@@ -34655,7 +35096,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech114-11"
+        "id": "bctech114-13"
       },
       {
         "code": "CD26MC03",
@@ -34687,7 +35128,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "bctech114-12"
+        "id": "bctech114-14"
       },
       {
         "code": "CDLTMH01",
@@ -34704,7 +35145,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -34714,7 +35154,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "bctech114-13"
+        "id": "bctech114-15"
       }
     ]
   },
@@ -34725,6 +35165,43 @@ const ALL_TEACHERS_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "CDLTMH02",
+        "subject": "Pháp luật",
+        "className": "CD26CDT-LT ...",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          11,
+          13,
+          14
+        ],
+        "color": "blue",
+        "id": "bctech115-1"
+      },
+      {
+        "code": "CDLTMH02",
+        "subject": "Pháp luật",
+        "className": "CD26CDT-LT ...",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          15
+        ],
+        "color": "blue",
+        "id": "bctech115-2"
+      },
       {
         "code": "TC26MC04",
         "subject": "Pháp luật",
@@ -34742,7 +35219,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech115-1"
+        "id": "bctech115-3"
       },
       {
         "code": "CDLTMH02",
@@ -34759,10 +35236,10 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12
+          13
         ],
         "color": "blue",
-        "id": "bctech115-2"
+        "id": "bctech115-4"
       },
       {
         "code": "CDLTMH02",
@@ -34776,10 +35253,10 @@ const ALL_TEACHERS_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          13
+          14
         ],
         "color": "blue",
-        "id": "bctech115-3"
+        "id": "bctech115-5"
       },
       {
         "code": "TC26MC04",
@@ -34799,7 +35276,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech115-4"
+        "id": "bctech115-6"
       },
       {
         "code": "TC26MC04",
@@ -34820,7 +35297,7 @@ const ALL_TEACHERS_DATABASE =
           7
         ],
         "color": "blue",
-        "id": "bctech115-5"
+        "id": "bctech115-7"
       }
     ]
   },
@@ -36335,12 +36812,12 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18,
+          19
         ],
         "color": "orange",
         "id": "bctech119-19"
@@ -36349,14 +36826,14 @@ const ALL_TEACHERS_DATABASE =
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "className": "CD26HAN-LT ...",
-        "dow": 6,
+        "dow": 7,
         "periods": [
-          13,
-          14
+          8,
+          9
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18
+          20
         ],
         "color": "orange",
         "id": "bctech119-20"
@@ -36466,6 +36943,169 @@ const ALL_TEACHERS_DATABASE =
     "maxWeeks": 20,
     "schedule": [
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CDT1 ...",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-1"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CDT1 ...",
+        "dow": 3,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-2"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN1 ...",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-3"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN1 ...",
+        "dow": 3,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-4"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN1 ...",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1C.202",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-5"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN1 ...",
+        "dow": 5,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-6"
+      },
+      {
+        "code": "TC26KTML12",
+        "subject": "Cơ sở kỹ thuật điện",
+        "className": "T26KTML3 ...",
+        "dow": 6,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "rose",
+        "id": "bctech181-7"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CDT1 ...",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-8"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CDT1 ...",
+        "dow": 6,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-9"
+      },
+      {
         "code": "TC26KTML12",
         "subject": "Cơ sở kỹ thuật điện",
         "className": "T26KTML3 ...",
@@ -36486,7 +37126,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "rose",
-        "id": "bctech181-1"
+        "id": "bctech181-10"
       },
       {
         "code": "TC26KTML12",
@@ -36505,22 +37145,50 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "rose",
-        "id": "bctech181-2"
+        "id": "bctech181-11"
       },
       {
-        "code": "TC26KTML12",
-        "subject": "Cơ sở kỹ thuật điện",
-        "className": "T26KTML3 ...",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26ANH ...",
         "dow": 7,
         "periods": [
-          6
+          6,
+          7,
+          8
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech181-12"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26ANH ...",
+        "dow": 7,
+        "periods": [
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
         ],
-        "color": "rose",
-        "id": "bctech181-3"
+        "color": "orange",
+        "id": "bctech181-13"
       }
     ]
   },
@@ -36633,6 +37301,36 @@ const ALL_TEACHERS_DATABASE =
         "className": "T26VH13",
         "dow": 2,
         "periods": [
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech122-5"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH14",
+        "dow": 2,
+        "periods": [
+          8
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "bctech122-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH13",
+        "dow": 2,
+        "periods": [
           9,
           10
         ],
@@ -36651,7 +37349,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-5"
+        "id": "bctech122-7"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH10",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech122-8"
       },
       {
         "code": "T26VH03",
@@ -36678,7 +37391,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-6"
+        "id": "bctech122-9"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH09",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech122-10"
       },
       {
         "code": "T26VH03",
@@ -36704,7 +37432,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-7"
+        "id": "bctech122-11"
       },
       {
         "code": "T25VH03",
@@ -36735,7 +37463,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "bctech122-8"
+        "id": "bctech122-12"
       },
       {
         "code": "T25VH03",
@@ -36763,7 +37491,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "bctech122-9"
+        "id": "bctech122-13"
       },
       {
         "code": "T25VH03",
@@ -36788,7 +37516,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech122-10"
+        "id": "bctech122-14"
       },
       {
         "code": "T26VH03",
@@ -36815,7 +37543,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-11"
+        "id": "bctech122-15"
       },
       {
         "code": "T26VH03",
@@ -36841,7 +37569,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "bctech122-12"
+        "id": "bctech122-16"
       },
       {
         "code": "T25VH03",
@@ -36867,7 +37595,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech122-13"
+        "id": "bctech122-17"
       },
       {
         "code": "T25VH03",
@@ -36885,7 +37613,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "bctech122-14"
+        "id": "bctech122-18"
       },
       {
         "code": "T25VH03",
@@ -36910,7 +37638,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech122-15"
+        "id": "bctech122-19"
       },
       {
         "code": "T26VH03",
@@ -36937,7 +37665,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-16"
+        "id": "bctech122-20"
       },
       {
         "code": "T26VH03",
@@ -36963,7 +37691,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech122-17"
+        "id": "bctech122-21"
       },
       {
         "code": "T25VH03",
@@ -36991,7 +37719,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "bctech122-18"
+        "id": "bctech122-22"
       },
       {
         "code": "T25VH03",
@@ -37016,7 +37744,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech122-19"
+        "id": "bctech122-23"
       }
     ]
   },
@@ -37668,6 +38396,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech127-1"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH07",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech127-2"
+      },
+      {
         "code": "T25VH02",
         "subject": "Ngữ văn",
         "className": "T25VH03 ...",
@@ -37697,7 +38443,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech127-2"
+        "id": "bctech127-3"
       },
       {
         "code": "T25VH02",
@@ -37713,7 +38459,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech127-3"
+        "id": "bctech127-4"
       },
       {
         "code": "T26VH02",
@@ -37726,36 +38472,6 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "room": "1A.109",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "bctech127-4"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH02",
-        "dow": 2,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "1A.108",
         "weeks": [
           5,
           6,
@@ -37777,6 +38493,36 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech127-5"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH02",
+        "dow": 2,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "1A.108",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech127-6"
+      },
+      {
         "code": "T25VH02",
         "subject": "Ngữ văn",
         "className": "T25VH03 ...",
@@ -37806,7 +38552,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech127-6"
+        "id": "bctech127-7"
       },
       {
         "code": "T25VH02",
@@ -37838,7 +38584,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech127-7"
+        "id": "bctech127-8"
       },
       {
         "code": "T25VH02",
@@ -37854,7 +38600,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech127-8"
+        "id": "bctech127-9"
       },
       {
         "code": "T26VH02",
@@ -37885,7 +38631,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-9"
+        "id": "bctech127-10"
       },
       {
         "code": "T26VH02",
@@ -37915,38 +38661,6 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-10"
-      },
-      {
-        "code": "T25VH02",
-        "subject": "Ngữ văn",
-        "className": "T25VH07 ...",
-        "dow": 4,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "1A.108",
-        "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17
-        ],
-        "color": "violet",
         "id": "bctech127-11"
       },
       {
@@ -37956,6 +38670,38 @@ const ALL_TEACHERS_DATABASE =
         "dow": 4,
         "periods": [
           1,
+          2,
+          3
+        ],
+        "room": "1A.108",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "color": "violet",
+        "id": "bctech127-12"
+      },
+      {
+        "code": "T25VH02",
+        "subject": "Ngữ văn",
+        "className": "T25VH07 ...",
+        "dow": 4,
+        "periods": [
+          1,
           2
         ],
         "room": "1A.108",
@@ -37963,7 +38709,25 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech127-12"
+        "id": "bctech127-13"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH08",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech127-14"
       },
       {
         "code": "T25VH02",
@@ -37979,7 +38743,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech127-13"
+        "id": "bctech127-15"
       },
       {
         "code": "T25VH02",
@@ -38010,7 +38774,25 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech127-14"
+        "id": "bctech127-16"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH02",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech127-17"
       },
       {
         "code": "T25VH02",
@@ -38023,69 +38805,6 @@ const ALL_TEACHERS_DATABASE =
           3
         ],
         "room": "1A.107",
-        "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17
-        ],
-        "color": "violet",
-        "id": "bctech127-15"
-      },
-      {
-        "code": "T25VH02",
-        "subject": "Ngữ văn",
-        "className": "T25VH06 ...",
-        "dow": 5,
-        "periods": [
-          1,
-          2
-        ],
-        "room": "1A.107",
-        "weeks": [
-          18
-        ],
-        "color": "violet",
-        "id": "bctech127-16"
-      },
-      {
-        "code": "T25VH02",
-        "subject": "Ngữ văn",
-        "className": "T25VH07 ...",
-        "dow": 5,
-        "periods": [
-          3,
-          4
-        ],
-        "room": "1A.108",
-        "weeks": [
-          18
-        ],
-        "color": "violet",
-        "id": "bctech127-17"
-      },
-      {
-        "code": "T25VH02",
-        "subject": "Ngữ văn",
-        "className": "T25VH07 ...",
-        "dow": 5,
-        "periods": [
-          4,
-          5
-        ],
-        "room": "1A.108",
         "weeks": [
           1,
           2,
@@ -38108,6 +38827,87 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech127-18"
       },
       {
+        "code": "T25VH02",
+        "subject": "Ngữ văn",
+        "className": "T25VH06 ...",
+        "dow": 5,
+        "periods": [
+          1,
+          2
+        ],
+        "room": "1A.107",
+        "weeks": [
+          18
+        ],
+        "color": "violet",
+        "id": "bctech127-19"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH04",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech127-20"
+      },
+      {
+        "code": "T25VH02",
+        "subject": "Ngữ văn",
+        "className": "T25VH07 ...",
+        "dow": 5,
+        "periods": [
+          3,
+          4
+        ],
+        "room": "1A.108",
+        "weeks": [
+          18
+        ],
+        "color": "violet",
+        "id": "bctech127-21"
+      },
+      {
+        "code": "T25VH02",
+        "subject": "Ngữ văn",
+        "className": "T25VH07 ...",
+        "dow": 5,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "1A.108",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "color": "violet",
+        "id": "bctech127-22"
+      },
+      {
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "className": "T26VH07",
@@ -38137,7 +38937,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-19"
+        "id": "bctech127-23"
       },
       {
         "code": "T26VH02",
@@ -38168,7 +38968,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-20"
+        "id": "bctech127-24"
       },
       {
         "code": "T26VH02",
@@ -38186,7 +38986,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech127-21"
+        "id": "bctech127-25"
       },
       {
         "code": "T26VH02",
@@ -38216,7 +39016,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-22"
+        "id": "bctech127-26"
       },
       {
         "code": "T26VH02",
@@ -38245,7 +39045,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-23"
+        "id": "bctech127-27"
       },
       {
         "code": "T25VH03",
@@ -38271,7 +39071,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "bctech127-24"
+        "id": "bctech127-28"
       },
       {
         "code": "T26VH02",
@@ -38288,7 +39088,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-25"
+        "id": "bctech127-29"
       },
       {
         "code": "T25VH03",
@@ -38315,7 +39115,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "bctech127-26"
+        "id": "bctech127-30"
       },
       {
         "code": "T26VH02",
@@ -38331,7 +39131,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-27"
+        "id": "bctech127-31"
       },
       {
         "code": "T26VH02",
@@ -38348,7 +39148,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-28"
+        "id": "bctech127-32"
       },
       {
         "code": "T26VH02",
@@ -38365,7 +39165,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech127-29"
+        "id": "bctech127-33"
       },
       {
         "code": "T26VH02",
@@ -38381,7 +39181,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech127-30"
+        "id": "bctech127-34"
       },
       {
         "code": "T25VH03",
@@ -38396,7 +39196,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "bctech127-31"
+        "id": "bctech127-35"
       }
     ]
   },
@@ -38407,6 +39207,24 @@ const ALL_TEACHERS_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH13",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech128-1"
+      },
       {
         "code": "T25VH01",
         "subject": "Toán",
@@ -38437,7 +39255,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-1"
+        "id": "bctech128-2"
       },
       {
         "code": "T25VH01",
@@ -38469,7 +39287,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-2"
+        "id": "bctech128-3"
       },
       {
         "code": "T25VH01",
@@ -38485,7 +39303,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-3"
+        "id": "bctech128-4"
       },
       {
         "code": "T25VH01",
@@ -38517,7 +39335,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-4"
+        "id": "bctech128-5"
       },
       {
         "code": "T25VH01",
@@ -38533,7 +39351,25 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-5"
+        "id": "bctech128-6"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH14",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech128-7"
       },
       {
         "code": "T25VH01",
@@ -38549,7 +39385,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-6"
+        "id": "bctech128-8"
       },
       {
         "code": "T25VH01",
@@ -38580,7 +39416,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-7"
+        "id": "bctech128-9"
       },
       {
         "code": "T25VH01",
@@ -38612,7 +39448,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-8"
+        "id": "bctech128-10"
       },
       {
         "code": "T25VH01",
@@ -38644,7 +39480,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-9"
+        "id": "bctech128-11"
       },
       {
         "code": "T25VH01",
@@ -38660,7 +39496,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-10"
+        "id": "bctech128-12"
       },
       {
         "code": "T25VH01",
@@ -38692,7 +39528,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-11"
+        "id": "bctech128-13"
       },
       {
         "code": "T25VH01",
@@ -38708,7 +39544,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-12"
+        "id": "bctech128-14"
       },
       {
         "code": "T25VH01",
@@ -38724,7 +39560,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech128-13"
+        "id": "bctech128-15"
       },
       {
         "code": "T25VH01",
@@ -38755,7 +39591,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech128-14"
+        "id": "bctech128-16"
       },
       {
         "code": "T26VH01",
@@ -38773,7 +39609,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech128-15"
+        "id": "bctech128-17"
       },
       {
         "code": "T26VH01",
@@ -38790,7 +39626,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech128-16"
+        "id": "bctech128-18"
       },
       {
         "code": "T26VH01",
@@ -38814,67 +39650,6 @@ const ALL_TEACHERS_DATABASE =
           14,
           15,
           16,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech128-17"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH14",
-        "dow": 6,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "2A.302",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech128-18"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH14",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.302",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
           18,
           19,
           20
@@ -38885,6 +39660,67 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
+        "className": "T26VH14",
+        "dow": 6,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech128-20"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH14",
+        "dow": 7,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech128-21"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
         "className": "T26VH13",
         "dow": 7,
         "periods": [
@@ -38912,7 +39748,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech128-20"
+        "id": "bctech128-22"
       }
     ]
   },
@@ -39004,6 +39840,21 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech129-3"
       },
       {
+        "code": "T25VH04.1",
+        "subject": "Vật lý.",
+        "className": "T26VH07",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech129-4"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "className": "T26VH06",
@@ -39027,7 +39878,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech129-4"
+        "id": "bctech129-5"
       },
       {
         "code": "T25VH04",
@@ -39055,7 +39906,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech129-5"
+        "id": "bctech129-6"
       },
       {
         "code": "T25VH04",
@@ -39080,7 +39931,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech129-6"
+        "id": "bctech129-7"
       },
       {
         "code": "T26VH04",
@@ -39107,7 +39958,37 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech129-7"
+        "id": "bctech129-8"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH06",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech129-9"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH05",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech129-10"
       },
       {
         "code": "T26VH04",
@@ -39133,7 +40014,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech129-8"
+        "id": "bctech129-11"
       },
       {
         "code": "T26VH04",
@@ -39160,24 +40041,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech129-9"
+        "id": "bctech129-12"
       },
       {
         "code": "T26VH04",
         "subject": "Vật lý",
-        "className": "T26VH01",
+        "className": "T26VH03",
         "dow": 4,
         "periods": [
-          8,
-          9,
-          10
+          6
         ],
-        "room": "1A.107",
+        "room": "1A.110",
         "weeks": [
           17
         ],
         "color": "emerald",
-        "id": "bctech129-10"
+        "id": "bctech129-13"
       },
       {
         "code": "T26VH04",
@@ -39200,11 +40079,10 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
-        "id": "bctech129-11"
+        "id": "bctech129-14"
       },
       {
         "code": "T25VH04",
@@ -39232,7 +40110,25 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech129-12"
+        "id": "bctech129-15"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH01",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.110",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech129-16"
       },
       {
         "code": "T25VH04.1",
@@ -39258,7 +40154,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "bctech129-13"
+        "id": "bctech129-17"
       },
       {
         "code": "T25VH04.1",
@@ -39285,7 +40181,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech129-14"
+        "id": "bctech129-18"
       },
       {
         "code": "T25VH04",
@@ -39313,7 +40209,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech129-15"
+        "id": "bctech129-19"
       },
       {
         "code": "T25VH04",
@@ -39338,7 +40234,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech129-16"
+        "id": "bctech129-20"
       },
       {
         "code": "T26VH04",
@@ -39361,11 +40257,10 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
-        "id": "bctech129-17"
+        "id": "bctech129-21"
       },
       {
         "code": "T26VH04",
@@ -39391,7 +40286,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech129-18"
+        "id": "bctech129-22"
       },
       {
         "code": "T25VH04",
@@ -39410,7 +40305,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech129-19"
+        "id": "bctech129-23"
       },
       {
         "code": "T25VH04",
@@ -39430,7 +40325,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "bctech129-20"
+        "id": "bctech129-24"
       }
     ]
   },
@@ -39762,6 +40657,21 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech131-1"
       },
       {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "className": "T26VH08",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech131-2"
+      },
+      {
         "code": "T25VH05.1",
         "subject": "Hóa học.",
         "className": "T26VH16",
@@ -39785,7 +40695,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech131-2"
+        "id": "bctech131-3"
       },
       {
         "code": "T26VH05",
@@ -39812,7 +40722,37 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech131-3"
+        "id": "bctech131-4"
+      },
+      {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "className": "T26VH17",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech131-5"
+      },
+      {
+        "code": "T25VH05.1",
+        "subject": "Hóa học.",
+        "className": "T26VH16",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech131-6"
       },
       {
         "code": "T26VH05",
@@ -39839,7 +40779,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech131-4"
+        "id": "bctech131-7"
       },
       {
         "code": "T26VH05",
@@ -39865,7 +40805,7 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech131-5"
+        "id": "bctech131-8"
       },
       {
         "code": "T26VH05",
@@ -39891,7 +40831,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech131-6"
+        "id": "bctech131-9"
       },
       {
         "code": "T25VH05",
@@ -39919,7 +40859,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "bctech131-7"
+        "id": "bctech131-10"
       },
       {
         "code": "T25VH05",
@@ -39944,7 +40884,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech131-8"
+        "id": "bctech131-11"
       },
       {
         "code": "T25VH05",
@@ -39960,7 +40900,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "bctech131-9"
+        "id": "bctech131-12"
       },
       {
         "code": "T25VH05",
@@ -39986,7 +40926,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech131-10"
+        "id": "bctech131-13"
       },
       {
         "code": "T25VH05",
@@ -40011,7 +40951,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "bctech131-11"
+        "id": "bctech131-14"
       },
       {
         "code": "T25VH05",
@@ -40029,7 +40969,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "bctech131-12"
+        "id": "bctech131-15"
       }
     ]
   },
@@ -40050,7 +40990,7 @@ const ALL_TEACHERS_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.203",
         "weeks": [
           5,
           6,
@@ -40123,6 +41063,36 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH04",
         "subject": "Vật lý",
+        "className": "T26VH09",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech132-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH10",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "bctech132-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
         "className": "T26VH10",
         "dow": 3,
         "periods": [
@@ -40144,7 +41114,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech132-4"
+        "id": "bctech132-6"
       },
       {
         "code": "T25VH04",
@@ -40170,7 +41140,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "emerald",
-        "id": "bctech132-5"
+        "id": "bctech132-7"
       },
       {
         "code": "T25VH04",
@@ -40197,7 +41167,7 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "emerald",
-        "id": "bctech132-6"
+        "id": "bctech132-8"
       },
       {
         "code": "T26VH04",
@@ -40224,7 +41194,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech132-7"
+        "id": "bctech132-9"
       },
       {
         "code": "T26VH04",
@@ -40250,7 +41220,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech132-8"
+        "id": "bctech132-10"
       },
       {
         "code": "T26VH04",
@@ -40277,7 +41247,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech132-9"
+        "id": "bctech132-11"
       },
       {
         "code": "T26VH04",
@@ -40303,7 +41273,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "bctech132-10"
+        "id": "bctech132-12"
       },
       {
         "code": "T25VH04",
@@ -40334,7 +41304,37 @@ const ALL_TEACHERS_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "bctech132-11"
+        "id": "bctech132-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH12",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.205",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech132-14"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "className": "T26VH11",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "bctech132-15"
       },
       {
         "code": "T25VH04",
@@ -40349,7 +41349,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "bctech132-12"
+        "id": "bctech132-16"
       }
     ]
   },
@@ -40777,6 +41777,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech136-11"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH10",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech136-12"
+      },
+      {
         "code": "T25VH02",
         "subject": "Ngữ văn",
         "className": "T25VH10 ...",
@@ -40790,7 +41808,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-12"
+        "id": "bctech136-13"
       },
       {
         "code": "T25VH02",
@@ -40821,7 +41839,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-13"
+        "id": "bctech136-14"
       },
       {
         "code": "T25VH02",
@@ -40853,7 +41871,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-14"
+        "id": "bctech136-15"
       },
       {
         "code": "T25VH02",
@@ -40885,7 +41903,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-15"
+        "id": "bctech136-16"
       },
       {
         "code": "T25VH02",
@@ -40901,7 +41919,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-16"
+        "id": "bctech136-17"
       },
       {
         "code": "T25VH02",
@@ -40933,7 +41951,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-17"
+        "id": "bctech136-18"
       },
       {
         "code": "T25VH02",
@@ -40949,7 +41967,25 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-18"
+        "id": "bctech136-19"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH09",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech136-20"
       },
       {
         "code": "T25VH02",
@@ -40965,7 +42001,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-19"
+        "id": "bctech136-21"
       },
       {
         "code": "T25VH02",
@@ -40996,7 +42032,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-20"
+        "id": "bctech136-22"
       },
       {
         "code": "T25VH02",
@@ -41028,7 +42064,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-21"
+        "id": "bctech136-23"
       },
       {
         "code": "T25VH02",
@@ -41044,7 +42080,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-22"
+        "id": "bctech136-24"
       },
       {
         "code": "T25VH02",
@@ -41060,7 +42096,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech136-23"
+        "id": "bctech136-25"
       },
       {
         "code": "T25VH02",
@@ -41091,7 +42127,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech136-24"
+        "id": "bctech136-26"
       },
       {
         "code": "T26VH02",
@@ -41122,7 +42158,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-25"
+        "id": "bctech136-27"
       },
       {
         "code": "T26VH02",
@@ -41152,7 +42188,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-26"
+        "id": "bctech136-28"
       },
       {
         "code": "T26VH02",
@@ -41169,7 +42205,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-27"
+        "id": "bctech136-29"
       },
       {
         "code": "T26VH02",
@@ -41185,7 +42221,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-28"
+        "id": "bctech136-30"
       },
       {
         "code": "T26VH02",
@@ -41202,7 +42238,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-29"
+        "id": "bctech136-31"
       },
       {
         "code": "T26VH02",
@@ -41218,7 +42254,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech136-30"
+        "id": "bctech136-32"
       }
     ]
   },
@@ -41229,6 +42265,42 @@ const ALL_TEACHERS_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH05",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech137-1"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH06",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech137-2"
+      },
       {
         "code": "T26VH01",
         "subject": "Toán",
@@ -41247,68 +42319,6 @@ const ALL_TEACHERS_DATABASE =
           9,
           10,
           11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech137-1"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH05",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech137-2"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH05",
-        "dow": 5,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
           12,
           13,
           14,
@@ -41325,6 +42335,68 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
+        "className": "T26VH05",
+        "dow": 4,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech137-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH05",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech137-5"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
         "className": "T26VH06",
         "dow": 5,
         "periods": [
@@ -41351,7 +42423,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech137-4"
+        "id": "bctech137-6"
       },
       {
         "code": "T26VH01",
@@ -41368,7 +42440,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech137-5"
+        "id": "bctech137-7"
       },
       {
         "code": "T26VH01",
@@ -41384,7 +42456,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech137-6"
+        "id": "bctech137-8"
       }
     ]
   },
@@ -41444,6 +42516,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech140-2"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH01",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech140-3"
+      },
+      {
         "code": "T25VH01",
         "subject": "Toán",
         "className": "T25VH04 ...",
@@ -41473,7 +42563,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech140-3"
+        "id": "bctech140-4"
       },
       {
         "code": "T25VH01",
@@ -41489,7 +42579,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech140-4"
+        "id": "bctech140-5"
       },
       {
         "code": "T25VH01",
@@ -41505,7 +42595,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-5"
+        "id": "bctech140-6"
       },
       {
         "code": "T26VH01",
@@ -41518,36 +42608,6 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "room": "1A.107",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech140-6"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH03",
-        "dow": 2,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "1A.110",
         "weeks": [
           5,
           6,
@@ -41569,6 +42629,36 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech140-7"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH03",
+        "dow": 2,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "1A.110",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech140-8"
+      },
+      {
         "code": "T25VH01",
         "subject": "Toán",
         "className": "T25VH04 ...",
@@ -41598,7 +42688,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-8"
+        "id": "bctech140-9"
       },
       {
         "code": "T25VH01",
@@ -41614,7 +42704,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech140-9"
+        "id": "bctech140-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH03",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech140-11"
       },
       {
         "code": "T25VH01",
@@ -41646,7 +42754,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech140-10"
+        "id": "bctech140-12"
       },
       {
         "code": "T25VH01",
@@ -41662,7 +42770,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech140-11"
+        "id": "bctech140-13"
       },
       {
         "code": "T25VH01",
@@ -41678,7 +42786,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-12"
+        "id": "bctech140-14"
       },
       {
         "code": "T26VH01",
@@ -41709,7 +42817,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-13"
+        "id": "bctech140-15"
       },
       {
         "code": "T26VH01",
@@ -41739,7 +42847,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-14"
+        "id": "bctech140-16"
       },
       {
         "code": "T26VH01",
@@ -41769,7 +42877,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-15"
+        "id": "bctech140-17"
       },
       {
         "code": "T26VH01",
@@ -41800,7 +42908,25 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-16"
+        "id": "bctech140-18"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH08",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech140-19"
       },
       {
         "code": "T26VH01",
@@ -41832,7 +42958,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-17"
+        "id": "bctech140-20"
       },
       {
         "code": "T25VH01",
@@ -41864,7 +42990,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-18"
+        "id": "bctech140-21"
       },
       {
         "code": "T26VH01",
@@ -41881,7 +43007,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-19"
+        "id": "bctech140-22"
       },
       {
         "code": "T25VH01",
@@ -41912,7 +43038,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-20"
+        "id": "bctech140-23"
       },
       {
         "code": "T26VH01",
@@ -41928,7 +43054,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-21"
+        "id": "bctech140-24"
       },
       {
         "code": "T26VH01",
@@ -41957,7 +43083,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-22"
+        "id": "bctech140-25"
       },
       {
         "code": "T25VH01",
@@ -41989,7 +43115,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-23"
+        "id": "bctech140-26"
       },
       {
         "code": "T26VH01",
@@ -42006,7 +43132,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-24"
+        "id": "bctech140-27"
       },
       {
         "code": "T25VH01",
@@ -42037,7 +43163,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech140-25"
+        "id": "bctech140-28"
       },
       {
         "code": "T26VH01",
@@ -42053,7 +43179,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech140-26"
+        "id": "bctech140-29"
       },
       {
         "code": "T26VH01",
@@ -42070,7 +43196,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech140-27"
+        "id": "bctech140-30"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH07",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech140-31"
       },
       {
         "code": "T26VH01",
@@ -42088,7 +43232,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech140-28"
+        "id": "bctech140-32"
       }
     ]
   },
@@ -42543,6 +43687,42 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH01",
         "subject": "Toán",
         "className": "T26VH02",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech143-19"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH04",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech143-20"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH02",
         "dow": 7,
         "periods": [
           6,
@@ -42554,7 +43734,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech143-19"
+        "id": "bctech143-21"
       },
       {
         "code": "T26VH01",
@@ -42570,7 +43750,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech143-20"
+        "id": "bctech143-22"
       }
     ]
   },
@@ -42611,6 +43791,21 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
+        "className": "T26VH16",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech144-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
         "className": "T26VH17",
         "dow": 3,
         "periods": [
@@ -42632,7 +43827,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech144-2"
+        "id": "bctech144-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH17",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech144-4"
       },
       {
         "code": "T26VH03",
@@ -42659,7 +43869,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech144-3"
+        "id": "bctech144-5"
       },
       {
         "code": "T26VH03",
@@ -42685,7 +43895,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech144-4"
+        "id": "bctech144-6"
       },
       {
         "code": "T26VH03",
@@ -42712,7 +43922,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech144-5"
+        "id": "bctech144-7"
       },
       {
         "code": "T26VH03",
@@ -42731,7 +43941,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech144-6"
+        "id": "bctech144-8"
       },
       {
         "code": "T26VH03",
@@ -42751,7 +43961,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech144-7"
+        "id": "bctech144-9"
       },
       {
         "code": "T26VH03",
@@ -42763,59 +43973,6 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "room": "2A.203",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "teal",
-        "id": "bctech144-8"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "className": "T26VH16",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "2A.305",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "teal",
-        "id": "bctech144-9"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "className": "T26VH16",
-        "dow": 6,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "2A.305",
         "weeks": [
           5,
           6,
@@ -42835,6 +43992,59 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
+        "className": "T26VH16",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.305",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "bctech144-11"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH16",
+        "dow": 6,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.305",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "bctech144-12"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
         "className": "T26VH11",
         "dow": 7,
         "periods": [
@@ -42857,7 +44067,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech144-11"
+        "id": "bctech144-13"
       },
       {
         "code": "T26VH03",
@@ -42873,7 +44083,52 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech144-12"
+        "id": "bctech144-14"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH12",
+        "dow": 7,
+        "periods": [
+          8
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech144-15"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH11",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "bctech144-16"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH15",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.304",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "bctech144-17"
       }
     ]
   },
@@ -42914,6 +44169,36 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
+        "className": "T26VH07",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech180-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH08",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech180-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
         "className": "T26VH08",
         "dow": 2,
         "periods": [
@@ -42935,7 +44220,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech180-2"
+        "id": "bctech180-4"
       },
       {
         "code": "T26VH03",
@@ -42962,7 +44247,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech180-3"
+        "id": "bctech180-5"
       },
       {
         "code": "T26VH03",
@@ -42988,7 +44273,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech180-4"
+        "id": "bctech180-6"
       },
       {
         "code": "T26VH03",
@@ -43001,59 +44286,6 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "room": "1A.108",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "teal",
-        "id": "bctech180-5"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "className": "T26VH04",
-        "dow": 4,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "1A.109",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "teal",
-        "id": "bctech180-6"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "className": "T26VH04",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "1A.109",
         "weeks": [
           5,
           6,
@@ -43074,6 +44306,89 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH03",
         "subject": "Lịch sử",
         "className": "T26VH02",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech180-8"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH04",
+        "dow": 4,
+        "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech180-9"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH04",
+        "dow": 4,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "1A.109",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "bctech180-10"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH04",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.109",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "bctech180-11"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH02",
         "dow": 7,
         "periods": [
           9,
@@ -43094,7 +44409,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech180-8"
+        "id": "bctech180-12"
       }
     ]
   },
@@ -43154,6 +44469,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech185-2"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH16",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech185-3"
+      },
+      {
         "code": "T25VH01",
         "subject": "Toán",
         "className": "T25VH09 ...",
@@ -43167,7 +44500,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech185-3"
+        "id": "bctech185-4"
       },
       {
         "code": "T25VH01",
@@ -43198,7 +44531,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech185-4"
+        "id": "bctech185-5"
       },
       {
         "code": "T26VH01",
@@ -43210,7 +44543,7 @@ const ALL_TEACHERS_DATABASE =
           7,
           8
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -43230,7 +44563,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-5"
+        "id": "bctech185-6"
       },
       {
         "code": "T26VH01",
@@ -43260,7 +44593,25 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-6"
+        "id": "bctech185-7"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH17",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech185-8"
       },
       {
         "code": "T26VH01",
@@ -43278,7 +44629,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "bctech185-7"
+        "id": "bctech185-9"
       },
       {
         "code": "T26VH01",
@@ -43294,7 +44645,25 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-8"
+        "id": "bctech185-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH15",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech185-11"
       },
       {
         "code": "T26VH01",
@@ -43325,7 +44694,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-9"
+        "id": "bctech185-12"
       },
       {
         "code": "T25VH01",
@@ -43357,7 +44726,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech185-10"
+        "id": "bctech185-13"
       },
       {
         "code": "T25VH01",
@@ -43373,7 +44742,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech185-11"
+        "id": "bctech185-14"
       },
       {
         "code": "T25VH01",
@@ -43389,7 +44758,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech185-12"
+        "id": "bctech185-15"
       },
       {
         "code": "T25VH01",
@@ -43420,7 +44789,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "teal",
-        "id": "bctech185-13"
+        "id": "bctech185-16"
       },
       {
         "code": "T26VH01",
@@ -43452,7 +44821,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-14"
+        "id": "bctech185-17"
       },
       {
         "code": "T26VH01",
@@ -43483,7 +44852,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-15"
+        "id": "bctech185-18"
       },
       {
         "code": "T26VH01",
@@ -43513,7 +44882,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech185-16"
+        "id": "bctech185-19"
       }
     ]
   },
@@ -43713,6 +45082,36 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
+        "className": "T26VH05",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech191-8"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "className": "T26VH06",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "bctech191-9"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
         "className": "T26VH06",
         "dow": 3,
         "periods": [
@@ -43734,7 +45133,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech191-8"
+        "id": "bctech191-10"
       },
       {
         "code": "T25VH03",
@@ -43760,7 +45159,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech191-9"
+        "id": "bctech191-11"
       },
       {
         "code": "T25VH03",
@@ -43785,7 +45184,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech191-10"
+        "id": "bctech191-12"
       },
       {
         "code": "T26VH03",
@@ -43813,23 +45212,22 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech191-11"
+        "id": "bctech191-13"
       },
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
-        "className": "T26VH01",
+        "className": "T26VH03",
         "dow": 4,
         "periods": [
-          6,
           7
         ],
-        "room": "1A.107",
+        "room": "1A.110",
         "weeks": [
           17
         ],
         "color": "teal",
-        "id": "bctech191-12"
+        "id": "bctech191-14"
       },
       {
         "code": "T26VH03",
@@ -43855,7 +45253,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech191-13"
+        "id": "bctech191-15"
       },
       {
         "code": "T25VH03",
@@ -43887,7 +45285,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "bctech191-14"
+        "id": "bctech191-16"
       },
       {
         "code": "T25VH03",
@@ -43914,7 +45312,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "bctech191-15"
+        "id": "bctech191-17"
       },
       {
         "code": "T25VH03",
@@ -43942,7 +45340,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "bctech191-16"
+        "id": "bctech191-18"
       },
       {
         "code": "T25VH03",
@@ -43968,7 +45366,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech191-17"
+        "id": "bctech191-19"
       },
       {
         "code": "T25VH03",
@@ -43986,7 +45384,7 @@ const ALL_TEACHERS_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "bctech191-18"
+        "id": "bctech191-20"
       },
       {
         "code": "T25VH03",
@@ -44012,7 +45410,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech191-19"
+        "id": "bctech191-21"
       },
       {
         "code": "T25VH03",
@@ -44030,7 +45428,7 @@ const ALL_TEACHERS_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "bctech191-20"
+        "id": "bctech191-22"
       },
       {
         "code": "T25VH03",
@@ -44055,7 +45453,7 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "color": "teal",
-        "id": "bctech191-21"
+        "id": "bctech191-23"
       },
       {
         "code": "T26VH03",
@@ -44082,7 +45480,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech191-22"
+        "id": "bctech191-24"
       },
       {
         "code": "T26VH03",
@@ -44104,11 +45502,10 @@ const ALL_TEACHERS_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "teal",
-        "id": "bctech191-23"
+        "id": "bctech191-25"
       },
       {
         "code": "T25VH03",
@@ -44131,7 +45528,7 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "teal",
-        "id": "bctech191-24"
+        "id": "bctech191-26"
       },
       {
         "code": "T25VH03",
@@ -44154,7 +45551,7 @@ const ALL_TEACHERS_DATABASE =
           8
         ],
         "color": "teal",
-        "id": "bctech191-25"
+        "id": "bctech191-27"
       },
       {
         "code": "T25VH03",
@@ -44173,7 +45570,7 @@ const ALL_TEACHERS_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "bctech191-26"
+        "id": "bctech191-28"
       }
     ]
   },
@@ -44187,29 +45584,16 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
-        "className": "T26VH10",
+        "className": "T26VH11",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "2A.202",
+        "room": "2A.203",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
           20
         ],
         "color": "teal",
@@ -44218,13 +45602,14 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
-        "className": "T26VH09",
+        "className": "T26VH10",
         "dow": 2,
         "periods": [
-          9,
-          10
+          6,
+          7,
+          8
         ],
-        "room": "2A.201",
+        "room": "2A.202",
         "weeks": [
           5,
           6,
@@ -44248,14 +45633,13 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
-        "className": "T26VH11",
-        "dow": 3,
+        "className": "T26VH09",
+        "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          9,
+          10
         ],
-        "room": "2A.203",
+        "room": "2A.201",
         "weeks": [
           5,
           6,
@@ -44279,6 +45663,55 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH01",
         "subject": "Toán",
+        "className": "T26VH09",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH11",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.203",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-5"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
         "className": "T26VH12",
         "dow": 3,
         "periods": [
@@ -44304,7 +45737,25 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-4"
+        "id": "bctech192-6"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH12",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-7"
       },
       {
         "code": "T26VH01",
@@ -44325,97 +45776,6 @@ const ALL_TEACHERS_DATABASE =
           9,
           10,
           11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech192-5"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH11",
-        "dow": 4,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "2A.203",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech192-6"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH09",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "2A.201",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "bctech192-7"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "className": "T26VH10",
-        "dow": 5,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "2A.202",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
           13,
           14,
           15,
@@ -44432,6 +45792,115 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH01",
         "subject": "Toán",
         "className": "T26VH11",
+        "dow": 4,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.203",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-9"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH09",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.201",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH10",
+        "dow": 5,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.202",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH10",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "bctech192-12"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "className": "T26VH11",
         "dow": 6,
         "periods": [
           6,
@@ -44443,7 +45912,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-9"
+        "id": "bctech192-13"
       },
       {
         "code": "T26VH01",
@@ -44460,7 +45929,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-10"
+        "id": "bctech192-14"
       },
       {
         "code": "T26VH01",
@@ -44476,7 +45945,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-11"
+        "id": "bctech192-15"
       },
       {
         "code": "T26VH01",
@@ -44492,7 +45961,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-12"
+        "id": "bctech192-16"
       },
       {
         "code": "T26VH01",
@@ -44509,7 +45978,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-13"
+        "id": "bctech192-17"
       },
       {
         "code": "T26VH01",
@@ -44525,7 +45994,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-14"
+        "id": "bctech192-18"
       },
       {
         "code": "T26VH01",
@@ -44542,7 +46011,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-15"
+        "id": "bctech192-19"
       },
       {
         "code": "T26VH01",
@@ -44558,7 +46027,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "bctech192-16"
+        "id": "bctech192-20"
       }
     ]
   },
@@ -44634,6 +46103,24 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech194-3"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH06",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-4"
+      },
+      {
         "code": "T25VH02",
         "subject": "Ngữ văn",
         "className": "T25CNOT2 ...",
@@ -44647,7 +46134,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech194-4"
+        "id": "bctech194-5"
       },
       {
         "code": "T26VH02",
@@ -44678,7 +46165,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-5"
+        "id": "bctech194-6"
       },
       {
         "code": "T26VH02",
@@ -44708,7 +46195,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-6"
+        "id": "bctech194-7"
       },
       {
         "code": "T25VH02",
@@ -44724,7 +46211,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech194-7"
+        "id": "bctech194-8"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH01",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-9"
       },
       {
         "code": "T25VH02",
@@ -44740,7 +46245,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech194-8"
+        "id": "bctech194-10"
       },
       {
         "code": "T25VH02",
@@ -44756,7 +46261,7 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech194-9"
+        "id": "bctech194-11"
       },
       {
         "code": "T25VH02",
@@ -44787,7 +46292,7 @@ const ALL_TEACHERS_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "bctech194-10"
+        "id": "bctech194-12"
       },
       {
         "code": "T26VH02",
@@ -44818,7 +46323,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-11"
+        "id": "bctech194-13"
       },
       {
         "code": "T26VH02",
@@ -44848,95 +46353,21 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-12"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH05",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "bctech194-13"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH06",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
         "id": "bctech194-14"
       },
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
-        "className": "T26VH06",
-        "dow": 5,
+        "className": "T26VH03",
+        "dow": 4,
         "periods": [
-          6,
-          7
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "1A.210",
+        "room": "1A.110",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
           19,
           20
         ],
@@ -44947,11 +46378,10 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "className": "T26VH05",
-        "dow": 5,
+        "dow": 4,
         "periods": [
-          8,
-          9,
-          10
+          6,
+          7
         ],
         "room": "1A.211",
         "weeks": [
@@ -44961,6 +46391,7 @@ const ALL_TEACHERS_DATABASE =
           8,
           9,
           10,
+          11,
           12,
           13,
           14,
@@ -44973,6 +46404,99 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "violet",
         "id": "bctech194-16"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH06",
+        "dow": 4,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-17"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH06",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-18"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH05",
+        "dow": 5,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-19"
       },
       {
         "code": "T25VH02",
@@ -45004,7 +46528,25 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech194-17"
+        "id": "bctech194-20"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH05",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech194-21"
       },
       {
         "code": "T25VH02",
@@ -45035,7 +46577,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech194-18"
+        "id": "bctech194-22"
       },
       {
         "code": "T26VH02",
@@ -45052,7 +46594,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-19"
+        "id": "bctech194-23"
       },
       {
         "code": "T26VH02",
@@ -45068,7 +46610,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-20"
+        "id": "bctech194-24"
       },
       {
         "code": "T25VH02",
@@ -45100,7 +46642,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech194-21"
+        "id": "bctech194-25"
       },
       {
         "code": "T26VH02",
@@ -45117,7 +46659,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-22"
+        "id": "bctech194-26"
       },
       {
         "code": "T25VH02",
@@ -45148,7 +46690,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "bctech194-23"
+        "id": "bctech194-27"
       },
       {
         "code": "T26VH02",
@@ -45164,7 +46706,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-24"
+        "id": "bctech194-28"
       },
       {
         "code": "T26VH02",
@@ -45181,7 +46723,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-25"
+        "id": "bctech194-29"
       },
       {
         "code": "T26VH02",
@@ -45197,7 +46739,102 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech194-26"
+        "id": "bctech194-30"
+      }
+    ]
+  },
+  "BCTECH196": {
+    "code": "BCTECH196",
+    "name": "Thu Ngà-Xuân Khoát .",
+    "dept": "Văn hóa (VH) - LTCB - VH",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CNOT2",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.202",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech196-1"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26CNOT2",
+        "dow": 3,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech196-2"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN4 ...",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech196-3"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "className": "CD26DCN4 ...",
+        "dow": 6,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "bctech196-4"
       }
     ]
   },
@@ -45211,14 +46848,15 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
-        "className": "T26VH11",
+        "className": "T26VH14",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "2A.203",
+        "room": "2A.302",
         "weeks": [
           20
         ],
@@ -45228,6 +46866,23 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
+        "className": "T26VH11",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.203",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-2"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
         "className": "T26VH12",
         "dow": 2,
         "periods": [
@@ -45235,12 +46890,12 @@ const ALL_TEACHERS_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.204",
         "weeks": [
           20
         ],
         "color": "violet",
-        "id": "bctech199-2"
+        "id": "bctech199-3"
       },
       {
         "code": "T26VH02",
@@ -45252,22 +46907,6 @@ const ALL_TEACHERS_DATABASE =
           10
         ],
         "room": "2A.203",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "bctech199-3"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH12",
-        "dow": 2,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "2A.205",
         "weeks": [
           20
         ],
@@ -45278,28 +46917,13 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "className": "T26VH12",
-        "dow": 3,
+        "dow": 2,
         "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "2A.205",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
           9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
+          10
+        ],
+        "room": "2A.204",
+        "weeks": [
           20
         ],
         "color": "violet",
@@ -45311,25 +46935,13 @@ const ALL_TEACHERS_DATABASE =
         "className": "T26VH11",
         "dow": 3,
         "periods": [
-          9,
-          10
+          1,
+          2,
+          3,
+          4
         ],
         "room": "2A.203",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
           20
         ],
         "color": "violet",
@@ -45338,14 +46950,14 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
-        "className": "T26VH11",
-        "dow": 4,
+        "className": "T26VH12",
+        "dow": 3,
         "periods": [
           6,
           7,
           8
         ],
-        "room": "2A.203",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -45369,13 +46981,13 @@ const ALL_TEACHERS_DATABASE =
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
-        "className": "T26VH12",
-        "dow": 4,
+        "className": "T26VH11",
+        "dow": 3,
         "periods": [
           9,
           10
         ],
-        "room": "2A.205",
+        "room": "2A.203",
         "weeks": [
           5,
           6,
@@ -45400,6 +47012,103 @@ const ALL_TEACHERS_DATABASE =
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "className": "T26VH13",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH11",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.203",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-10"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH12",
+        "dow": 4,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.205",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-11"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH12",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-12"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH13",
         "dow": 5,
         "periods": [
           6,
@@ -45412,7 +47121,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech199-9"
+        "id": "bctech199-13"
       },
       {
         "code": "T26VH02",
@@ -45429,129 +47138,129 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech199-10"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH14",
-        "dow": 6,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.302",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "bctech199-11"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH13",
-        "dow": 6,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "bctech199-12"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH13",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "bctech199-13"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "className": "T26VH14",
-        "dow": 7,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "2A.302",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
         "id": "bctech199-14"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH14",
+        "dow": 6,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-15"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH13",
+        "dow": 6,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-16"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH13",
+        "dow": 7,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-17"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH14",
+        "dow": 7,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "bctech199-18"
       }
     ]
   },
@@ -45568,6 +47277,24 @@ const ALL_TEACHERS_DATABASE =
         "className": "T26VH17",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech202-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH17",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -45591,7 +47318,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-1"
+        "id": "bctech202-2"
       },
       {
         "code": "T26VH02",
@@ -45602,7 +47329,7 @@ const ALL_TEACHERS_DATABASE =
           9,
           10
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -45622,7 +47349,25 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-2"
+        "id": "bctech202-3"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH15",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech202-4"
       },
       {
         "code": "T26VH02",
@@ -45639,7 +47384,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-3"
+        "id": "bctech202-5"
       },
       {
         "code": "T26VH02",
@@ -45656,7 +47401,25 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "bctech202-4"
+        "id": "bctech202-6"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "className": "T26VH16",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.303",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "bctech202-7"
       },
       {
         "code": "T26VH02",
@@ -45688,7 +47451,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-5"
+        "id": "bctech202-8"
       },
       {
         "code": "T26VH02",
@@ -45720,7 +47483,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-6"
+        "id": "bctech202-9"
       },
       {
         "code": "T26VH02",
@@ -45751,7 +47514,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-7"
+        "id": "bctech202-10"
       },
       {
         "code": "T26VH02",
@@ -45780,7 +47543,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "bctech202-8"
+        "id": "bctech202-11"
       }
     ]
   },
@@ -45803,9 +47566,8 @@ const ALL_TEACHERS_DATABASE =
           9,
           10
         ],
-        "room": "P.G.MEET",
+        "room": "2.HTC2",
         "weeks": [
-          9,
           10,
           11,
           13,
@@ -45817,6 +47579,25 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "orange",
         "id": "bctech171-1"
+      },
+      {
+        "code": "CD26DCN10",
+        "subject": "Mạch Điện",
+        "className": "CD26DCN3 ...",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          9
+        ],
+        "color": "orange",
+        "id": "bctech171-2"
       }
     ]
   },
@@ -45938,7 +47719,7 @@ const ALL_TEACHERS_DATABASE =
           3,
           4
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -45961,7 +47742,7 @@ const ALL_TEACHERS_DATABASE =
           4,
           5
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           15
         ],
@@ -45979,7 +47760,7 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -46173,6 +47954,22 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech048-1"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26KTML-LT",
+        "dow": 3,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "1A.307(LAB3)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "bctech048-2"
+      },
+      {
         "code": "CD26CNTT10",
         "subject": "Lập trình cơ bản",
         "className": "CD26CNTT",
@@ -46184,30 +47981,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "P.ONLINE",
         "weeks": [
           18
-        ],
-        "color": "blue",
-        "id": "bctech048-2"
-      },
-      {
-        "code": "CD26CNTT10",
-        "subject": "Lập trình cơ bản",
-        "className": "CD26CNTT",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.307(LAB3)",
-        "weeks": [
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
         ],
         "color": "blue",
         "id": "bctech048-3"
@@ -46232,6 +48005,30 @@ const ALL_TEACHERS_DATABASE =
         "id": "bctech048-4"
       },
       {
+        "code": "CD26CNTT10",
+        "subject": "Lập trình cơ bản",
+        "className": "CD26CNTT",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.307(LAB3)",
+        "weeks": [
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "blue",
+        "id": "bctech048-5"
+      },
+      {
         "code": "CDLTCNTT07_2\n026",
         "subject": "Lập trình cơ bản",
         "className": "CD26CNTT-LT",
@@ -46245,16 +48042,16 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.204.T",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
-        "id": "bctech048-5"
+        "id": "bctech048-6"
       },
       {
         "code": "CDLTCNTT07_2\n026",
@@ -46270,7 +48067,6 @@ const ALL_TEACHERS_DATABASE =
         "room": "1X8.204.T",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -46279,70 +48075,47 @@ const ALL_TEACHERS_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "bctech048-6"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26KTML-LT",
-        "dow": 7,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.307(LAB3)",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18
-        ],
-        "color": "emerald",
         "id": "bctech048-7"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "className": "CD26KTML-LT",
-        "dow": 7,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.307(LAB3)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "bctech048-8"
       },
       {
         "code": "CDLTCNTT07_2\n026",
         "subject": "Lập trình cơ bản",
         "className": "CD26CNTT-LT",
-        "dow": 8,
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "bctech048-8"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "className": "CD26KTML-LT",
+        "dow": 7,
         "periods": [
           11,
           12,
           13,
           14
         ],
-        "room": "1X8.204.T",
+        "room": "1A.307(LAB3)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "blue",
+        "color": "emerald",
         "id": "bctech048-9"
       },
       {
@@ -46353,10 +48126,18 @@ const ALL_TEACHERS_DATABASE =
         "periods": [
           11,
           12,
-          13
+          13,
+          14
         ],
         "room": "1X8.204.T",
         "weeks": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
           19
         ],
         "color": "blue",
@@ -46399,12 +48180,12 @@ const ALL_TEACHERS_DATABASE =
         "code": "CDLTDCN11_20\n26",
         "subject": "PLC cơ bản",
         "className": "CD26DCN2-LT",
-        "dow": 4,
+        "dow": 5,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          1,
+          2,
+          3,
+          4
         ],
         "room": "1X6.201(X.TĐH)",
         "weeks": [
@@ -46419,8 +48200,8 @@ const ALL_TEACHERS_DATABASE =
         "className": "CD26DCN1",
         "dow": 5,
         "periods": [
-          1,
-          2
+          6,
+          7
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -46428,6 +48209,43 @@ const ALL_TEACHERS_DATABASE =
         ],
         "color": "blue",
         "id": "bctech081-3"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "className": "CD26DCN2-LT",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
+        "id": "bctech081-4"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "className": "CD26DCN2-LT",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
+        "id": "bctech081-5"
       },
       {
         "code": "CDLTDCN11_20\n26",
@@ -46444,8 +48262,6 @@ const ALL_TEACHERS_DATABASE =
         "weeks": [
           10,
           11,
-          12,
-          13,
           14,
           15,
           16,
@@ -46454,7 +48270,7 @@ const ALL_TEACHERS_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "bctech081-4"
+        "id": "bctech081-6"
       },
       {
         "code": "CDLTCDT11_20\n26",
@@ -46467,16 +48283,16 @@ const ALL_TEACHERS_DATABASE =
           8,
           9
         ],
-        "room": "1X8.201(X.TĐH)",
+        "room": "1X6.203(X.TĐH)",
         "weeks": [
+          10,
           11,
-          12,
-          13,
           14,
-          15
+          15,
+          16
         ],
         "color": "blue",
-        "id": "bctech081-5"
+        "id": "bctech081-7"
       },
       {
         "code": "CDLTCDT11_20\n26",
@@ -46490,13 +48306,13 @@ const ALL_TEACHERS_DATABASE =
           9,
           10
         ],
-        "room": "1X8.201(X.TĐH)",
+        "room": "1X6.203(X.TĐH)",
         "weeks": [
-          16,
-          18
+          18,
+          19
         ],
         "color": "blue",
-        "id": "bctech081-6"
+        "id": "bctech081-8"
       }
     ]
   },
@@ -46507,6 +48323,27 @@ const ALL_TEACHERS_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "className": "CD26LOG",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "blue",
+        "id": "bctech173-1"
+      },
       {
         "code": "CD26LGT13",
         "subject": "Marketing dịch vụ",
@@ -46527,46 +48364,7 @@ const ALL_TEACHERS_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "bctech173-1"
-      },
-      {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "className": "CD26LOG",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2A.401(HT)",
-        "weeks": [
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "blue",
         "id": "bctech173-2"
-      },
-      {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "className": "CD26LOG",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "blue",
-        "id": "bctech173-3"
       },
       {
         "code": "TC26LGT11",
@@ -46592,7 +48390,7 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "rose",
-        "id": "bctech173-4"
+        "id": "bctech173-3"
       },
       {
         "code": "TC26LGT11",
@@ -46610,7 +48408,44 @@ const ALL_TEACHERS_DATABASE =
           11
         ],
         "color": "rose",
+        "id": "bctech173-4"
+      },
+      {
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "className": "CD26LOG",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
         "id": "bctech173-5"
+      },
+      {
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "className": "CD26LOG",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "bctech173-6"
       },
       {
         "code": "TC26LGT11",
@@ -46629,25 +48464,6 @@ const ALL_TEACHERS_DATABASE =
           12
         ],
         "color": "rose",
-        "id": "bctech173-6"
-      },
-      {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "className": "CD26LOG",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "blue",
         "id": "bctech173-7"
       }
     ]

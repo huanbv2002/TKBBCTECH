@@ -1,6 +1,6361 @@
 /* Cơ sở dữ liệu TKB toàn trường - Trường CĐ Kỹ Thuật Công Nghệ BR-VT */
 const ALL_CLASSES_DATABASE = 
 {
+  "CD24CBMA1": {
+    "code": "CD24CBMA1",
+    "name": "Lớp CD24CBMA1",
+    "major": "Chế biến món ăn Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CBMA1)",
+    "dept": "Du lịch",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-1"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-2"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-3"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.101(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-4"
+      },
+      {
+        "code": "SHL",
+        "subject": "Sinh hoạt lớp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          10
+        ],
+        "room": "DN",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "rose",
+        "id": "cd24cbma1-5"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-6"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-7"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-8"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-9"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-10"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-11"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-12"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-13"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-14"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-15"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-16"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.201(CBMA)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-17"
+      },
+      {
+        "code": "CD24CBMA33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cbma1-18"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.102(X.B)",
+        "weeks": [
+          1
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-19"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-20"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-21"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-22"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-23"
+      },
+      {
+        "code": "CD24CBMA34",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Thị Thúy",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          1
+        ],
+        "color": "emerald",
+        "id": "cd24cbma1-24"
+      }
+    ]
+  },
+  "CD24CDT1": {
+    "code": "CD24CDT1",
+    "name": "Lớp CD24CDT1",
+    "major": "Cơ điện tử Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CDT1)",
+    "dept": "Điện",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-1"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-2"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-3"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-4"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-5"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-6"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-7"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-8"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-9"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt1-10"
+      }
+    ]
+  },
+  "CD24CDT2": {
+    "code": "CD24CDT2",
+    "name": "Lớp CD24CDT2",
+    "major": "Cơ điện tử Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CDT2)",
+    "dept": "Điện",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-1"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-2"
+      },
+      {
+        "code": "CD24CDT23",
+        "subject": "Bảo trì hệ thống truyền động cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "color": "violet",
+        "id": "cd24cdt2-3"
+      },
+      {
+        "code": "CD24CDT32",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Trường Lam",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "color": "emerald",
+        "id": "cd24cdt2-4"
+      },
+      {
+        "code": "CD24CDT23",
+        "subject": "Bảo trì hệ thống truyền động cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "color": "violet",
+        "id": "cd24cdt2-5"
+      },
+      {
+        "code": "CD24CDT32",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Trường Lam",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "color": "emerald",
+        "id": "cd24cdt2-6"
+      },
+      {
+        "code": "SHL",
+        "subject": "Sinh hoạt lớp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          10
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "rose",
+        "id": "cd24cdt2-7"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-8"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-9"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-10"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-11"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-12"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-13"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-14"
+      },
+      {
+        "code": "CD24CDT31",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cdt2-15"
+      },
+      {
+        "code": "CD24CDT23",
+        "subject": "Bảo trì hệ thống truyền động cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          7
+        ],
+        "color": "violet",
+        "id": "cd24cdt2-16"
+      },
+      {
+        "code": "CD24CDT23",
+        "subject": "Bảo trì hệ thống truyền động cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          8
+        ],
+        "color": "violet",
+        "id": "cd24cdt2-17"
+      },
+      {
+        "code": "CD24CDT32",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          16,
+          17
+        ],
+        "color": "emerald",
+        "id": "cd24cdt2-18"
+      },
+      {
+        "code": "CD24CDT32",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          1,
+          2
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "cd24cdt2-19"
+      },
+      {
+        "code": "CD24CDT23",
+        "subject": "Bảo trì hệ thống truyền động cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          7
+        ],
+        "color": "violet",
+        "id": "cd24cdt2-20"
+      },
+      {
+        "code": "CD24CDT32",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trần Trường Lam",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN_RENZE",
+        "weeks": [
+          16,
+          17
+        ],
+        "color": "emerald",
+        "id": "cd24cdt2-21"
+      }
+    ]
+  },
+  "CD24CGKL1": {
+    "code": "CD24CGKL1",
+    "name": "Lớp CD24CGKL1",
+    "major": "Cắt gọt kim loại Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CGKL1)",
+    "dept": "Cơ khí chế tạo",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-1"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-2"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-3"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-4"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-5"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-6"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-7"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-8"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-9"
+      },
+      {
+        "code": "CD24CGKL33",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24cgkl1-10"
+      }
+    ]
+  },
+  "CD24CNOT1": {
+    "code": "CD24CNOT1",
+    "name": "Lớp CD24CNOT1",
+    "major": "Công nghệ ô tô Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CNOT1)",
+    "dept": "Cơ khí",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-1"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-2"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-3"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-4"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-5"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-6"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-7"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-8"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-9"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot1-10"
+      }
+    ]
+  },
+  "CD24CNOT3": {
+    "code": "CD24CNOT3",
+    "name": "Lớp CD24CNOT3",
+    "major": "Công nghệ ô tô Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CNOT3)",
+    "dept": "Cơ khí",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-1"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-2"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-3"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-4"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-5"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-6"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-7"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-8"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-9"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot3-10"
+      }
+    ]
+  },
+  "CD24CNOT4": {
+    "code": "CD24CNOT4",
+    "name": "Lớp CD24CNOT4",
+    "major": "Công nghệ ô tô Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CNOT4)",
+    "dept": "Cơ khí",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-1"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-2"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-3"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-4"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-5"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-6"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-7"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-8"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-9"
+      },
+      {
+        "code": "CD24CNOT32",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cnot4-10"
+      }
+    ]
+  },
+  "CD24CNTT1": {
+    "code": "CD24CNTT1",
+    "name": "Lớp CD24CNTT1",
+    "major": "Công nghệ thông tin Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CNTT1)",
+    "dept": "Công nghệ thông tin",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-1"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-2"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-3"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-4"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.303(LAB4)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-5"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-6"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-7"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-8"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-9"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-10"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-11"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-12"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-13"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.303(LAB4)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-14"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-15"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-16"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-17"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-18"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-19"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-20"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-21"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-22"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-23"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt1-24"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-25"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt1-26"
+      }
+    ]
+  },
+  "CD24CNTT2": {
+    "code": "CD24CNTT2",
+    "name": "Lớp CD24CNTT2",
+    "major": "Công nghệ thông tin Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CNTT2)",
+    "dept": "Công nghệ thông tin",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-1"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-2"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-3"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-4"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.303(LAB4)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-5"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-6"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-7"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-8"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-9"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-10"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-11"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-12"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-13"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.303(LAB4)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-14"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-15"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-16"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-17"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-18"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-19"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1,
+          2
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-20"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-21"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-22"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          1
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-23"
+      },
+      {
+        "code": "CD24CNTT25",
+        "subject": "Đồ án tốt nghiệp",
+        "teacher": "Trịnh Quang Quất",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          3
+        ],
+        "color": "emerald",
+        "id": "cd24cntt2-24"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-25"
+      },
+      {
+        "code": "CD24CNTT26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24cntt2-26"
+      }
+    ]
+  },
+  "CD24CTCK1": {
+    "code": "CD24CTCK1",
+    "name": "Lớp CD24CTCK1",
+    "major": "Chế tạo Cơ khí Hệ: Cao đẳng - Khóa học 2024-2027 (CD24CTCK1)",
+    "dept": "Cơ khí",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-1"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-2"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-3"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-4"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-5"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-6"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-7"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-8"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-9"
+      },
+      {
+        "code": "CD24CTCK28",
+        "subject": "Thực tập sản xuất",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd24ctck1-10"
+      }
+    ]
+  },
+  "CD24DCN1": {
+    "code": "CD24DCN1",
+    "name": "Lớp CD24DCN1",
+    "major": "Điện công nghiệp Hệ: Cao đẳng - Khóa học 2024-2027 (CD24DCN1)",
+    "dept": "Điện",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-1"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-2"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-3"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-4"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-5"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-6"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-7"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-8"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-9"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn1-10"
+      }
+    ]
+  },
+  "CD24DCN2": {
+    "code": "CD24DCN2",
+    "name": "Lớp CD24DCN2",
+    "major": "Điện công nghiệp Hệ: Cao đẳng - Khóa học 2024-2027 (CD24DCN2)",
+    "dept": "Điện",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-1"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-2"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-3"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-4"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-5"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-6"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-7"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-8"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-9"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn2-10"
+      }
+    ]
+  },
+  "CD24DCN3": {
+    "code": "CD24DCN3",
+    "name": "Lớp CD24DCN3",
+    "major": "Điện công nghiệp Hệ: Cao đẳng - Khóa học 2024-2027 (CD24DCN3)",
+    "dept": "Điện",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-1"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-2"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-3"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-4"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-5"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-6"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-7"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-8"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-9"
+      },
+      {
+        "code": "CD24DCN30",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24dcn3-10"
+      }
+    ]
+  },
+  "CD24KTML1": {
+    "code": "CD24KTML1",
+    "name": "Lớp CD24KTML1",
+    "major": "KTML&ĐHKK Hệ: Cao đẳng - Khóa học 2024-2027 (CD24KTML1)",
+    "dept": "Điện lạnh",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-1"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-2"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-3"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-4"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-5"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-6"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-7"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-8"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-9"
+      },
+      {
+        "code": "CD24KTML28",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24ktml1-10"
+      }
+    ]
+  },
+  "CD24TKDH1": {
+    "code": "CD24TKDH1",
+    "name": "Lớp CD24TKDH1",
+    "major": "Thiết kế đồ họa Hệ: Cao đẳng - Khóa học 2024-2027 (CD24TKDH1)",
+    "dept": "Công nghệ thông tin",
+    "startDate": "2026-09-07",
+    "maxWeeks": 20,
+    "schedule": [
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-1"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-2"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-3"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-4"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-5"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-6"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-7"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-8"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-9"
+      },
+      {
+        "code": "CD24TKDH26",
+        "subject": "Thực tập tốt nghiệp",
+        "teacher": "",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "DN",
+        "weeks": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "orange",
+        "id": "cd24tkdh1-10"
+      }
+    ]
+  },
   "CD25CBMA": {
     "code": "CD25CBMA",
     "name": "Lớp CD25CBMA",
@@ -344,6 +6699,23 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
+          8
+        ],
+        "room": "DN",
+        "weeks": [
+          15
+        ],
+        "color": "blue",
+        "id": "cd25cbma-18"
+      },
+      {
+        "code": "CD25CBMA25",
+        "subject": "Chế biến các món ăn chay",
+        "teacher": "Trần Thị Thúy",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
           8,
           9
         ],
@@ -360,23 +6732,6 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "blue",
-        "id": "cd25cbma-18"
-      },
-      {
-        "code": "CD25CBMA25",
-        "subject": "Chế biến các món ăn chay",
-        "teacher": "Trần Thị Thúy",
-        "dow": 4,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "DN",
-        "weeks": [
-          15
         ],
         "color": "blue",
         "id": "cd25cbma-19"
@@ -677,6 +7032,22 @@ const ALL_CLASSES_DATABASE =
         "dow": 6,
         "periods": [
           6,
+          7
+        ],
+        "room": "DN",
+        "weeks": [
+          15
+        ],
+        "color": "orange",
+        "id": "cd25cbma-35"
+      },
+      {
+        "code": "CD24CBMA26",
+        "subject": "Chế biến các món ăn đãi tiệc",
+        "teacher": "Trần Ngọc Minh",
+        "dow": 6,
+        "periods": [
+          6,
           7,
           8,
           9
@@ -694,22 +7065,6 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "orange",
-        "id": "cd25cbma-35"
-      },
-      {
-        "code": "CD24CBMA26",
-        "subject": "Chế biến các món ăn đãi tiệc",
-        "teacher": "Trần Ngọc Minh",
-        "dow": 6,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "DN",
-        "weeks": [
-          15
         ],
         "color": "orange",
         "id": "cd25cbma-36"
@@ -1815,22 +8170,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "cd25cdt2-13"
-      },
-      {
-        "code": "CD25CDT29",
-        "subject": "Tin học nâng cao",
-        "teacher": "Hoàng Thanh Bình",
-        "dow": 5,
-        "periods": [
-          6,
           7,
           8,
           9
@@ -1844,6 +8183,22 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "cd25cdt2-13"
+      },
+      {
+        "code": "CD25CDT29",
+        "subject": "Tin học nâng cao",
+        "teacher": "Hoàng Thanh Bình",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "cd25cdt2-14"
@@ -2240,24 +8595,6 @@ const ALL_CLASSES_DATABASE =
         "id": "cd25cgkl-5"
       },
       {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.210",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cgkl-6"
-      },
-      {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
@@ -2288,7 +8625,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd25cgkl-7"
+        "id": "cd25cgkl-6"
       },
       {
         "code": "CD25CGKL18",
@@ -2314,7 +8651,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd25cgkl-8"
+        "id": "cd25cgkl-7"
       },
       {
         "code": "CD25MC01",
@@ -2327,13 +8664,17 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.210",
+        "room": "1B.203",
         "weeks": [
-          18,
-          19
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
         ],
         "color": "orange",
-        "id": "cd25cgkl-9"
+        "id": "cd25cgkl-8"
       },
       {
         "code": "CD25CGKL18",
@@ -2352,48 +8693,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "cd25cgkl-10"
-      },
-      {
-        "code": "CD25CGKL15",
-        "subject": "Gia công nguội cơ bản",
-        "teacher": "Nguyễn Chí Thức",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "violet",
-        "id": "cd25cgkl-11"
-      },
-      {
-        "code": "CD25CGKL15",
-        "subject": "Gia công nguội cơ bản",
-        "teacher": "Nguyễn Chí Thức",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          17
-        ],
-        "color": "violet",
-        "id": "cd25cgkl-12"
+        "id": "cd25cgkl-9"
       },
       {
         "code": "CD25CGKL20",
@@ -2410,7 +8710,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd25cgkl-13"
+        "id": "cd25cgkl-10"
       },
       {
         "code": "CD25MC01",
@@ -2437,11 +8737,10 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           17,
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "cd25cgkl-14"
+        "id": "cd25cgkl-11"
       },
       {
         "code": "CD25MC01",
@@ -2468,7 +8767,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd25cgkl-15"
+        "id": "cd25cgkl-12"
       },
       {
         "code": "TC25CGKL09",
@@ -2489,7 +8788,7 @@ const ALL_CLASSES_DATABASE =
           4
         ],
         "color": "teal",
-        "id": "cd25cgkl-16"
+        "id": "cd25cgkl-13"
       },
       {
         "code": "CD25CGKL23",
@@ -2517,7 +8816,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "cd25cgkl-17"
+        "id": "cd25cgkl-14"
       },
       {
         "code": "CD25CGKL20",
@@ -2535,7 +8834,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd25cgkl-18"
+        "id": "cd25cgkl-15"
       },
       {
         "code": "CD25CGKL23",
@@ -2550,7 +8849,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "cd25cgkl-19"
+        "id": "cd25cgkl-16"
       },
       {
         "code": "CD25CGKL24",
@@ -2577,7 +8876,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd25cgkl-20"
+        "id": "cd25cgkl-17"
       },
       {
         "code": "TC25CGKL09",
@@ -2597,7 +8896,7 @@ const ALL_CLASSES_DATABASE =
           3
         ],
         "color": "teal",
-        "id": "cd25cgkl-21"
+        "id": "cd25cgkl-18"
       },
       {
         "code": "CD25CGKL24",
@@ -2614,7 +8913,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "cd25cgkl-22"
+        "id": "cd25cgkl-19"
       },
       {
         "code": "TC25CGKL09",
@@ -2633,7 +8932,25 @@ const ALL_CLASSES_DATABASE =
           4
         ],
         "color": "teal",
-        "id": "cd25cgkl-23"
+        "id": "cd25cgkl-20"
+      },
+      {
+        "code": "CD25MC01",
+        "subject": "Tiếng Anh",
+        "teacher": "Trần Thị Kim Thảo",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.208",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "cd25cgkl-21"
       },
       {
         "code": "CD25CGKL24",
@@ -2649,6 +8966,57 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
+        "id": "cd25cgkl-22"
+      },
+      {
+        "code": "CD25CGKL25",
+        "subject": "Gia công trên máy tiện 2",
+        "teacher": "Nguyễn Hàm Hòa",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X5.102(TIEN)",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "color": "teal",
+        "id": "cd25cgkl-23"
+      },
+      {
+        "code": "CD25CGKL25",
+        "subject": "Gia công trên máy tiện 2",
+        "teacher": "Nguyễn Hàm Hòa",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1X5.102(TIEN)",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "color": "teal",
         "id": "cd25cgkl-24"
       },
       {
@@ -2657,104 +9025,16 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn Hàm Hòa",
         "dow": 6,
         "periods": [
-          1,
-          2,
-          3,
-          4
+          6,
+          7,
+          8
         ],
         "room": "1X5.102(TIEN)",
         "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
           9
         ],
         "color": "teal",
         "id": "cd25cgkl-25"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.210",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cgkl-26"
-      },
-      {
-        "code": "CD25CGKL25",
-        "subject": "Gia công trên máy tiện 2",
-        "teacher": "Nguyễn Hàm Hòa",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1X5.102(TIEN)",
-        "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8
-        ],
-        "color": "teal",
-        "id": "cd25cgkl-27"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.210",
-        "weeks": [
-          18,
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cgkl-28"
-      },
-      {
-        "code": "CD25CGKL25",
-        "subject": "Gia công trên máy tiện 2",
-        "teacher": "Nguyễn Hàm Hòa",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "1X5.102(TIEN)",
-        "weeks": [
-          9
-        ],
-        "color": "teal",
-        "id": "cd25cgkl-29"
       },
       {
         "code": "TC25CGKL09",
@@ -2774,7 +9054,7 @@ const ALL_CLASSES_DATABASE =
           3
         ],
         "color": "teal",
-        "id": "cd25cgkl-30"
+        "id": "cd25cgkl-26"
       },
       {
         "code": "CD25CDT29",
@@ -2800,7 +9080,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd25cgkl-31"
+        "id": "cd25cgkl-27"
       },
       {
         "code": "CD25CDT29",
@@ -2813,7 +9093,7 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "P.G.MEET",
+        "room": "1X8.204.N",
         "weeks": [
           1,
           2,
@@ -2832,7 +9112,26 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd25cgkl-32"
+        "id": "cd25cgkl-28"
+      },
+      {
+        "code": "CD25CGKL15",
+        "subject": "Gia công nguội cơ bản",
+        "teacher": "Nguyễn Chí Thức",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          17
+        ],
+        "color": "violet",
+        "id": "cd25cgkl-29"
       },
       {
         "code": "CD25CGKL27",
@@ -2848,7 +9147,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd25cgkl-33"
+        "id": "cd25cgkl-30"
       },
       {
         "code": "CD25CGKL27",
@@ -2868,7 +9167,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd25cgkl-34"
+        "id": "cd25cgkl-31"
       },
       {
         "code": "CD25CGKL25",
@@ -2886,7 +9185,29 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "teal",
-        "id": "cd25cgkl-35"
+        "id": "cd25cgkl-32"
+      },
+      {
+        "code": "CD25CGKL15",
+        "subject": "Gia công nguội cơ bản",
+        "teacher": "Nguyễn Chí Thức",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "violet",
+        "id": "cd25cgkl-33"
       },
       {
         "code": "CD25CGKL18",
@@ -2904,7 +9225,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "cd25cgkl-36"
+        "id": "cd25cgkl-34"
       }
     ]
   },
@@ -2951,6 +9272,39 @@ const ALL_CLASSES_DATABASE =
         "id": "cd25cnot1-1"
       },
       {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "teacher": "Võ Đình Tâm",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "cd25cnot1-2"
+      },
+      {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "teacher": "Võ Đình Tâm",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "cd25cnot1-3"
+      },
+      {
         "code": "CD25CNOT19",
         "subject": "Sửa chữa - bảo dưỡng hệ thống nhiên liệu trên động cơ",
         "teacher": "Vũ Quang Thoại",
@@ -2982,7 +9336,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd25cnot1-2"
+        "id": "cd25cnot1-4"
       },
       {
         "code": "CD25CNOT22",
@@ -2998,26 +9352,24 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd25cnot1-3"
+        "id": "cd25cnot1-5"
       },
       {
-        "code": "CD25CNOT22",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
+        "code": "CD25CNOT25",
+        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
         "teacher": "Lê Hồng Bích",
         "dow": 2,
         "periods": [
           11,
           12,
-          13,
-          14
+          13
         ],
         "room": "P.ONLINE",
         "weeks": [
-          15,
           16
         ],
-        "color": "orange",
-        "id": "cd25cnot1-4"
+        "color": "teal",
+        "id": "cd25cnot1-6"
       },
       {
         "code": "CD25CNOT21",
@@ -3043,24 +9395,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd25cnot1-5"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "teacher": "Võ Đình Tâm",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "1X.ĐIOTO1",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
-        "id": "cd25cnot1-6"
+        "id": "cd25cnot1-7"
       },
       {
         "code": "CD25CNOT21",
@@ -3079,7 +9414,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "cd25cnot1-7"
+        "id": "cd25cnot1-8"
       },
       {
         "code": "CD25MC01",
@@ -3092,29 +9427,13 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "1A.208",
+        "room": "1A.210",
         "weeks": [
           16,
           17,
           18
         ],
         "color": "orange",
-        "id": "cd25cnot1-8"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "teacher": "Võ Đình Tâm",
-        "dow": 3,
-        "periods": [
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
         "id": "cd25cnot1-9"
       },
       {
@@ -3588,20 +9907,22 @@ const ALL_CLASSES_DATABASE =
         "id": "cd25cnot1-28"
       },
       {
-        "code": "CD25CNOT25",
-        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
+        "code": "CD25CNOT22",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
         "teacher": "Lê Hồng Bích",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          11,
-          12,
-          13
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "P.ONLINE",
+        "room": "DN",
         "weeks": [
+          15,
           16
         ],
-        "color": "teal",
+        "color": "orange",
         "id": "cd25cnot1-29"
       },
       {
@@ -3642,6 +9963,73 @@ const ALL_CLASSES_DATABASE =
     "maxWeeks": 19,
     "schedule": [
       {
+        "code": "CD25MC01",
+        "subject": "Tiếng Anh",
+        "teacher": "Trương Lệ Minh",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.210",
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "color": "orange",
+        "id": "cd25cnot2-1"
+      },
+      {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "teacher": "Võ Đình Tâm",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "cd25cnot2-2"
+      },
+      {
+        "code": "CD25CNOT35",
+        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
+        "teacher": "Võ Đình Tâm",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "1X.ĐIOTO1",
+        "weeks": [
+          12
+        ],
+        "color": "blue",
+        "id": "cd25cnot2-3"
+      },
+      {
         "code": "CD25CNOT19",
         "subject": "Sửa chữa - bảo dưỡng hệ thống nhiên liệu trên động cơ",
         "teacher": "Vũ Quang Thoại",
@@ -3673,7 +10061,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd25cnot2-1"
+        "id": "cd25cnot2-4"
       },
       {
         "code": "CD25CNOT22",
@@ -3689,26 +10077,24 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd25cnot2-2"
+        "id": "cd25cnot2-5"
       },
       {
-        "code": "CD25CNOT22",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
+        "code": "CD25CNOT25",
+        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
         "teacher": "Lê Hồng Bích",
         "dow": 2,
         "periods": [
           11,
           12,
-          13,
-          14
+          13
         ],
         "room": "P.ONLINE",
         "weeks": [
-          15,
           16
         ],
-        "color": "orange",
-        "id": "cd25cnot2-3"
+        "color": "teal",
+        "id": "cd25cnot2-6"
       },
       {
         "code": "CD25CNOT21",
@@ -3734,24 +10120,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd25cnot2-4"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "teacher": "Võ Đình Tâm",
-        "dow": 3,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "1X.ĐIOTO1",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
-        "id": "cd25cnot2-5"
+        "id": "cd25cnot2-7"
       },
       {
         "code": "CD25CNOT21",
@@ -3770,12 +10139,12 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "cd25cnot2-6"
+        "id": "cd25cnot2-8"
       },
       {
         "code": "CD25MC01",
         "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
+        "teacher": "Trương Lệ Minh",
         "dow": 3,
         "periods": [
           1,
@@ -3785,42 +10154,9 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.210",
         "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cnot2-7"
-      },
-      {
-        "code": "CD25CNOT35",
-        "subject": "Kỹ thuật đồng sơn xe ô tô (TC)",
-        "teacher": "Võ Đình Tâm",
-        "dow": 3,
-        "periods": [
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          12
-        ],
-        "color": "blue",
-        "id": "cd25cnot2-8"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.210",
-        "weeks": [
-          18,
-          19
+          16,
+          17,
+          18
         ],
         "color": "orange",
         "id": "cd25cnot2-9"
@@ -3913,64 +10249,6 @@ const ALL_CLASSES_DATABASE =
         "id": "cd25cnot2-12"
       },
       {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 4,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.208",
-        "weeks": [
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cnot2-13"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 4,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "color": "orange",
-        "id": "cd25cnot2-14"
-      },
-      {
         "code": "CD25CNOT22",
         "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
         "teacher": "Lê Hồng Bích",
@@ -4000,7 +10278,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "cd25cnot2-15"
+        "id": "cd25cnot2-13"
       },
       {
         "code": "CD25CNOT22",
@@ -4019,7 +10297,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd25cnot2-16"
+        "id": "cd25cnot2-14"
       },
       {
         "code": "CD25CNOT25",
@@ -4051,7 +10329,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "cd25cnot2-17"
+        "id": "cd25cnot2-15"
       },
       {
         "code": "SHL",
@@ -4084,7 +10362,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd25cnot2-18"
+        "id": "cd25cnot2-16"
       },
       {
         "code": "CD25CNOT23",
@@ -4102,7 +10380,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "cd25cnot2-19"
+        "id": "cd25cnot2-17"
       },
       {
         "code": "CD25CNOT23",
@@ -4135,25 +10413,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd25cnot2-20"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1A.210",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cnot2-21"
+        "id": "cd25cnot2-18"
       },
       {
         "code": "CD25CNOT28",
@@ -4184,26 +10444,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd25cnot2-22"
-      },
-      {
-        "code": "CD25MC01",
-        "subject": "Tiếng Anh",
-        "teacher": "Trần Thị Kim Thảo",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1A.210",
-        "weeks": [
-          18,
-          19
-        ],
-        "color": "orange",
-        "id": "cd25cnot2-23"
+        "id": "cd25cnot2-19"
       },
       {
         "code": "CD25CNOT28",
@@ -4220,7 +10461,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "cd25cnot2-24"
+        "id": "cd25cnot2-20"
       },
       {
         "code": "CD25CNOT28",
@@ -4235,7 +10476,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "cd25cnot2-25"
+        "id": "cd25cnot2-21"
       },
       {
         "code": "CD25CNOT25",
@@ -4255,7 +10496,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "cd25cnot2-26"
+        "id": "cd25cnot2-22"
       },
       {
         "code": "CD25CNOT21",
@@ -4273,7 +10514,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "cd25cnot2-27"
+        "id": "cd25cnot2-23"
       },
       {
         "code": "CD25CNOT23",
@@ -4306,7 +10547,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd25cnot2-28"
+        "id": "cd25cnot2-24"
       },
       {
         "code": "CD25CNOT23",
@@ -4327,7 +10568,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd25cnot2-29"
+        "id": "cd25cnot2-25"
       },
       {
         "code": "CD25CNOT35",
@@ -4354,7 +10595,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "blue",
-        "id": "cd25cnot2-30"
+        "id": "cd25cnot2-26"
       },
       {
         "code": "CD25CNOT19",
@@ -4372,7 +10613,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd25cnot2-31"
+        "id": "cd25cnot2-27"
       },
       {
         "code": "CD25CNOT23",
@@ -4388,24 +10629,53 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "cd25cnot2-32"
+        "id": "cd25cnot2-28"
       },
       {
-        "code": "CD25CNOT25",
-        "subject": "Sửa chữa - bảo dưỡng hộp số tự động ô tô",
+        "code": "CD25CNOT22",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống điều khiển trên xe ô tô",
         "teacher": "Lê Hồng Bích",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          11,
-          12,
-          13
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "DN",
+        "weeks": [
+          15,
+          16
+        ],
+        "color": "orange",
+        "id": "cd25cnot2-29"
+      },
+      {
+        "code": "CD25MC01",
+        "subject": "Tiếng Anh",
+        "teacher": "Trương Lệ Minh",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
         ],
-        "color": "teal",
-        "id": "cd25cnot2-33"
+        "color": "orange",
+        "id": "cd25cnot2-30"
       }
     ]
   },
@@ -4803,22 +11073,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 5,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "cd25cnot3-15"
-      },
-      {
-        "code": "CD25CDT29",
-        "subject": "Tin học nâng cao",
-        "teacher": "Vũ Thị Tho",
-        "dow": 5,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -4832,6 +11086,22 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "cd25cnot3-15"
+      },
+      {
+        "code": "CD25CDT29",
+        "subject": "Tin học nâng cao",
+        "teacher": "Vũ Thị Tho",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "cd25cnot3-16"
@@ -5042,14 +11312,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
         "room": "P.ONLINE",
         "weeks": [
-          12,
-          13,
-          14
+          15
         ],
         "color": "teal",
         "id": "cd25cnot3-26"
@@ -5062,11 +11329,14 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          15
+          12,
+          13,
+          14
         ],
         "color": "teal",
         "id": "cd25cnot3-27"
@@ -5113,14 +11383,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3,
-          4
+          3
         ],
         "room": "P.ONLINE",
         "weeks": [
-          8,
-          9,
-          10
+          11
         ],
         "color": "blue",
         "id": "cd25cnot3-30"
@@ -5133,11 +11400,14 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          11
+          8,
+          9,
+          10
         ],
         "color": "blue",
         "id": "cd25cnot3-31"
@@ -5562,22 +11832,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 5,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "cd25cnot4-15"
-      },
-      {
-        "code": "CD25CDT29",
-        "subject": "Tin học nâng cao",
-        "teacher": "Vũ Thị Tho",
-        "dow": 5,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -5591,6 +11845,22 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "cd25cnot4-15"
+      },
+      {
+        "code": "CD25CDT29",
+        "subject": "Tin học nâng cao",
+        "teacher": "Vũ Thị Tho",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "cd25cnot4-16"
@@ -5801,14 +12071,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
         "room": "P.ONLINE",
         "weeks": [
-          12,
-          13,
-          14
+          15
         ],
         "color": "teal",
         "id": "cd25cnot4-26"
@@ -5821,11 +12088,14 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          15
+          12,
+          13,
+          14
         ],
         "color": "teal",
         "id": "cd25cnot4-27"
@@ -5872,14 +12142,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3,
-          4
+          3
         ],
         "room": "P.ONLINE",
         "weeks": [
-          8,
-          9,
-          10
+          11
         ],
         "color": "blue",
         "id": "cd25cnot4-30"
@@ -5892,11 +12159,14 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          11
+          8,
+          9,
+          10
         ],
         "color": "blue",
         "id": "cd25cnot4-31"
@@ -8519,7 +14789,7 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "P.G.MEET",
+        "room": "1X8.204.N",
         "weeks": [
           1,
           2,
@@ -9633,7 +15903,7 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2X1.102(ĐT)",
         "weeks": [
-          11
+          12
         ],
         "color": "emerald",
         "id": "cd25dcn3-23"
@@ -9649,7 +15919,7 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.ONLINE",
         "weeks": [
-          11
+          12
         ],
         "color": "emerald",
         "id": "cd25dcn3-24"
@@ -11362,16 +17632,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "P.ONLINE",
         "weeks": [
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "emerald",
         "id": "cd25tkdh-18"
@@ -11383,11 +17648,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          14,
+          15,
+          16,
+          17
         ],
         "color": "emerald",
         "id": "cd25tkdh-19"
@@ -11483,6 +17753,23 @@ const ALL_CLASSES_DATABASE =
     "maxWeeks": 20,
     "schedule": [
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26anh-1"
+      },
+      {
         "code": "CD26ANH08",
         "subject": "Ngữ âm thực hành (*) (Pronunciation)",
         "teacher": "Trần Thị Kim Thảo",
@@ -11512,23 +17799,6 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "cd26anh-1"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
-        "dow": 2,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
         "id": "cd26anh-2"
       },
       {
@@ -11798,6 +18068,49 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "cd26anh-13"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26anh-14"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26anh-15"
       }
     ]
   },
@@ -12000,6 +18313,25 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cbma-8"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          16,
+          18
+        ],
+        "color": "orange",
+        "id": "cd26cbma-9"
+      },
+      {
         "code": "CD26CBMA16",
         "subject": "Kỹ thuật cắt tỉa rau quả",
         "teacher": "Trần Ngọc Minh",
@@ -12018,7 +18350,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "cd26cbma-9"
+        "id": "cd26cbma-10"
       },
       {
         "code": "CD26CBMA17",
@@ -12044,43 +18376,50 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "cd26cbma-10"
+        "id": "cd26cbma-11"
       },
       {
-        "code": "CD26CBMA17",
-        "subject": "Chế biến món ăn Việt 1",
-        "teacher": "Trần Thị Thúy",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
         "dow": 6,
         "periods": [
           1,
           2,
           3
         ],
-        "room": "P.ONLINE",
+        "room": "2A.401(HT)",
         "weeks": [
-          13
-        ],
-        "color": "teal",
-        "id": "cd26cbma-11"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
+          13,
+          14,
+          15,
           16,
-          18
+          18,
+          19
         ],
         "color": "orange",
         "id": "cd26cbma-12"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
+        "dow": 6,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cbma-13"
       },
       {
         "code": "CD26CBMA17",
@@ -12106,7 +18445,24 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "teal",
-        "id": "cd26cbma-13"
+        "id": "cd26cbma-14"
+      },
+      {
+        "code": "CD26CBMA17",
+        "subject": "Chế biến món ăn Việt 1",
+        "teacher": "Trần Thị Thúy",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13
+        ],
+        "color": "teal",
+        "id": "cd26cbma-15"
       },
       {
         "code": "SHL",
@@ -12138,7 +18494,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26cbma-14"
+        "id": "cd26cbma-16"
       }
     ]
   },
@@ -12156,10 +18512,10 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn Thị Lương",
         "dow": 2,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          1,
+          2,
+          3,
+          4
         ],
         "room": "2A.101(NVNH)",
         "weeks": [
@@ -12177,69 +18533,40 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cbmalt-1"
       },
       {
-        "code": "CDLTCBMA9",
-        "subject": "Tổng quan về du lịch và khách sạn",
+        "code": "CDLTCBMA15",
+        "subject": "Nghiệp vụ nhà hàng",
         "teacher": "Nguyễn Thị Lương",
         "dow": 2,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          6,
+          7,
+          8,
+          9
         ],
-        "room": "2A.201",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
-        "id": "cd26cbmalt-2"
-      },
-      {
-        "code": "CDLTMH02",
-        "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "P.G.MEET",
+        "room": "2A.101(NVNH)",
         "weeks": [
           10,
           11,
-          13
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
         ],
-        "color": "blue",
-        "id": "cd26cbmalt-3"
-      },
-      {
-        "code": "CDLTMH02",
-        "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          14
-        ],
-        "color": "blue",
-        "id": "cd26cbmalt-4"
+        "color": "orange",
+        "id": "cd26cbmalt-2"
       },
       {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
-        "dow": 4,
+        "dow": 2,
         "periods": [
-          11
+          10
         ],
-        "room": "P.G.MEET",
+        "room": "2A.101(NVNH)",
         "weeks": [
           9,
           10,
@@ -12254,50 +18581,188 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26cbmalt-5"
+        "id": "cd26cbmalt-3"
       },
       {
         "code": "CDLTCBMA15",
         "subject": "Nghiệp vụ nhà hàng",
         "teacher": "Nguyễn Thị Lương",
-        "dow": 5,
+        "dow": 3,
         "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.101(NVNH)",
-        "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "color": "orange",
-        "id": "cd26cbmalt-6"
-      },
-      {
-        "code": "CDLTCBMA15",
-        "subject": "Nghiệp vụ nhà hàng",
-        "teacher": "Nguyễn Thị Lương",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13
+          1,
+          2,
+          3
         ],
         "room": "2A.101(NVNH)",
         "weeks": [
           19
         ],
         "color": "orange",
+        "id": "cd26cbmalt-4"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "teacher": "Nguyễn Thị Lương",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cbmalt-5"
+      },
+      {
+        "code": "CDLTCBMA7",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Phan Văn Mẫn",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.401(TNVS)",
+        "weeks": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "cd26cbmalt-6"
+      },
+      {
+        "code": "CDLTMH02",
+        "subject": "Pháp luật",
+        "teacher": "Lê Trung Châu",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          10,
+          11,
+          13
+        ],
+        "color": "blue",
         "id": "cd26cbmalt-7"
+      },
+      {
+        "code": "CDLTMH02",
+        "subject": "Pháp luật",
+        "teacher": "Lê Trung Châu",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          14
+        ],
+        "color": "blue",
+        "id": "cd26cbmalt-8"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "teacher": "Nguyễn Thị Lương",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "cd26cbmalt-9"
+      },
+      {
+        "code": "CDLTCBMA9",
+        "subject": "Tổng quan về du lịch và khách sạn",
+        "teacher": "Nguyễn Thị Lương",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.101(NVNH)",
+        "weeks": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "blue",
+        "id": "cd26cbmalt-10"
+      },
+      {
+        "code": "CDLTCBMA7",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Phan Văn Mẫn",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2B.401(TNVS)",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "cd26cbmalt-11"
+      },
+      {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26cbmalt-12"
       },
       {
         "code": "CDLTMH06",
@@ -12313,15 +18778,15 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18,
+          19
         ],
         "color": "orange",
-        "id": "cd26cbmalt-8"
+        "id": "cd26cbmalt-13"
       },
       {
         "code": "CDLTMH01",
@@ -12339,23 +18804,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26cbmalt-9"
-      },
-      {
-        "code": "CDLTMH06",
-        "subject": "Tiếng anh",
-        "teacher": "Nguyễn Thị Lan",
-        "dow": 6,
-        "periods": [
-          13,
-          14
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "cd26cbmalt-10"
+        "id": "cd26cbmalt-14"
       },
       {
         "code": "CDLTMH05",
@@ -12372,14 +18821,14 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18
         ],
         "color": "emerald",
-        "id": "cd26cbmalt-11"
+        "id": "cd26cbmalt-15"
       },
       {
         "code": "CDLTMH05",
@@ -12392,37 +18841,26 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2B.303(LAB4)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
-        "id": "cd26cbmalt-12"
+        "id": "cd26cbmalt-16"
       },
       {
-        "code": "CDLTCBMA7",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Phan Văn Mẫn",
+        "code": "CDLTMH06",
+        "subject": "Tiếng anh",
+        "teacher": "Nguyễn Thị Lan",
         "dow": 7,
         "periods": [
-          6,
-          7,
           8,
           9
         ],
-        "room": "2A.303",
+        "room": "P.G.MEET",
         "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
           20
         ],
-        "color": "violet",
-        "id": "cd26cbmalt-13"
+        "color": "orange",
+        "id": "cd26cbmalt-17"
       },
       {
         "code": "CDLTMH01",
@@ -12439,7 +18877,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -12449,7 +18886,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26cbmalt-14"
+        "id": "cd26cbmalt-18"
       },
       {
         "code": "CDLTCBMA8",
@@ -12470,26 +18907,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26cbmalt-15"
-      },
-      {
-        "code": "CDLTCBMA7",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Phan Văn Mẫn",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "2A.303",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "cd26cbmalt-16"
+        "id": "cd26cbmalt-19"
       },
       {
         "code": "CDLTCBMA8",
@@ -12509,7 +18927,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26cbmalt-17"
+        "id": "cd26cbmalt-20"
       },
       {
         "code": "CDLTCBMA8",
@@ -12525,34 +18943,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26cbmalt-18"
-      },
-      {
-        "code": "CDLTCBMA9",
-        "subject": "Tổng quan về du lịch và khách sạn",
-        "teacher": "Nguyễn Thị Lương",
-        "dow": 8,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.201",
-        "weeks": [
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "blue",
-        "id": "cd26cbmalt-19"
+        "id": "cd26cbmalt-21"
       }
     ]
   },
@@ -12612,6 +19003,24 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cdtlt-2"
       },
       {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26cdtlt-3"
+      },
+      {
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "teacher": "Nguyễn Thị ái Nhi",
@@ -12625,12 +19034,70 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdtlt-3"
+        "id": "cd26cdtlt-4"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Nguyễn Văn Long",
+        "dow": 3,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "DN",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cdtlt-5"
+      },
+      {
+        "code": "CDLTCDT08_20\n26",
+        "subject": "Thiết kế cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2X1.302(TĐH2)",
+        "weeks": [
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "emerald",
+        "id": "cd26cdtlt-6"
+      },
+      {
+        "code": "CDLTCDT08_20\n26",
+        "subject": "Thiết kế cơ khí",
+        "teacher": "Trần Trường Lam",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2X1.302(TĐH2)",
+        "weeks": [
+          17,
+          18
+        ],
+        "color": "emerald",
+        "id": "cd26cdtlt-7"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -12641,11 +19108,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
-          13
+          13,
+          14
         ],
         "color": "blue",
-        "id": "cd26cdtlt-4"
+        "id": "cd26cdtlt-8"
       },
       {
         "code": "CDLTMH01",
@@ -12660,16 +19127,15 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "cd26cdtlt-5"
+        "id": "cd26cdtlt-9"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -12678,10 +19144,10 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          14
+          15
         ],
         "color": "blue",
-        "id": "cd26cdtlt-6"
+        "id": "cd26cdtlt-10"
       },
       {
         "code": "CDLTMH01",
@@ -12697,17 +19163,17 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "cd26cdtlt-7"
+        "id": "cd26cdtlt-11"
       },
       {
         "code": "CDLTCDT09_20\n26",
@@ -12730,49 +19196,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdtlt-8"
-      },
-      {
-        "code": "CDLTCDT08_20\n26",
-        "subject": "Thiết kế cơ khí",
-        "teacher": "Trần Trường Lam",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.201(X.TĐH)",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15
-        ],
-        "color": "emerald",
-        "id": "cd26cdtlt-9"
-      },
-      {
-        "code": "CDLTCDT08_20\n26",
-        "subject": "Thiết kế cơ khí",
-        "teacher": "Trần Trường Lam",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "1X8.201(X.TĐH)",
-        "weeks": [
-          16,
-          18
-        ],
-        "color": "emerald",
-        "id": "cd26cdtlt-10"
+        "id": "cd26cdtlt-12"
       },
       {
         "code": "CDLTCDT11_20\n26",
@@ -12785,16 +19209,16 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1X8.201(X.TĐH)",
+        "room": "1X6.203(X.TĐH)",
         "weeks": [
+          10,
           11,
-          12,
-          13,
           14,
-          15
+          15,
+          16
         ],
         "color": "blue",
-        "id": "cd26cdtlt-11"
+        "id": "cd26cdtlt-13"
       },
       {
         "code": "CDLTCDT11_20\n26",
@@ -12808,13 +19232,13 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "1X8.201(X.TĐH)",
+        "room": "1X6.203(X.TĐH)",
         "weeks": [
-          16,
-          18
+          18,
+          19
         ],
         "color": "blue",
-        "id": "cd26cdtlt-12"
+        "id": "cd26cdtlt-14"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -12831,7 +19255,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -12841,7 +19264,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26cdtlt-13"
+        "id": "cd26cdtlt-15"
       },
       {
         "code": "CDLTCDT10_20\n26",
@@ -12867,7 +19290,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26cdtlt-14"
+        "id": "cd26cdtlt-16"
       },
       {
         "code": "SHL",
@@ -12892,7 +19315,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26cdtlt-15"
+        "id": "cd26cdtlt-17"
       },
       {
         "code": "CDLTCDT09_20\n26",
@@ -12918,7 +19341,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26cdtlt-16"
+        "id": "cd26cdtlt-18"
       },
       {
         "code": "CDLTMH05",
@@ -12942,23 +19365,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26cdtlt-17"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Nguyễn Văn Long",
-        "dow": 8,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "2B.302(LAB3)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "cd26cdtlt-18"
+        "id": "cd26cdtlt-19"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -12973,10 +19380,11 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
-        "id": "cd26cdtlt-19"
+        "id": "cd26cdtlt-20"
       }
     ]
   },
@@ -13056,6 +19464,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cdt1-3"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-4"
+      },
+      {
         "code": "TC26CDT12",
         "subject": "Đo lường điện - điện tử",
         "teacher": "Bùi Nha Trang",
@@ -13080,7 +19505,28 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "teal",
-        "id": "cd26cdt1-4"
+        "id": "cd26cdt1-5"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-6"
       },
       {
         "code": "TC26CDT12",
@@ -13099,7 +19545,27 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "cd26cdt1-5"
+        "id": "cd26cdt1-7"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 3,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-8"
       },
       {
         "code": "CD26DKTD15",
@@ -13130,7 +19596,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26cdt1-6"
+        "id": "cd26cdt1-9"
       },
       {
         "code": "CD26DKTD15",
@@ -13146,40 +19612,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt1-7"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd26cdt1-8"
-      },
-      {
-        "code": "CD26DKTD15",
-        "subject": "Điện cơ bản",
-        "teacher": "Đoàn Trung Tắng",
-        "dow": 3,
-        "periods": [
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "cd26cdt1-9"
+        "id": "cd26cdt1-10"
       },
       {
         "code": "TC26CDT09",
@@ -13203,7 +19636,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26cdt1-10"
+        "id": "cd26cdt1-11"
       },
       {
         "code": "CD26MC03",
@@ -13222,7 +19655,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdt1-11"
+        "id": "cd26cdt1-12"
       },
       {
         "code": "TC26CDT09",
@@ -13238,7 +19671,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26cdt1-12"
+        "id": "cd26cdt1-13"
       },
       {
         "code": "TC26CDT13",
@@ -13266,7 +19699,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26cdt1-13"
+        "id": "cd26cdt1-14"
       },
       {
         "code": "CD26CDT14",
@@ -13287,7 +19720,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt1-14"
+        "id": "cd26cdt1-15"
       },
       {
         "code": "CD26MC03",
@@ -13320,7 +19753,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdt1-15"
+        "id": "cd26cdt1-16"
       },
       {
         "code": "TC26CDT10",
@@ -13347,7 +19780,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "blue",
-        "id": "cd26cdt1-16"
+        "id": "cd26cdt1-17"
       },
       {
         "code": "CD26CDT14",
@@ -13378,7 +19811,40 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt1-17"
+        "id": "cd26cdt1-18"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-19"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-20"
       },
       {
         "code": "CD26CDT15",
@@ -13394,7 +19860,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "violet",
-        "id": "cd26cdt1-18"
+        "id": "cd26cdt1-21"
       },
       {
         "code": "TC26CDT10",
@@ -13413,7 +19879,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "blue",
-        "id": "cd26cdt1-19"
+        "id": "cd26cdt1-22"
       },
       {
         "code": "TC26CDT12",
@@ -13430,7 +19896,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "cd26cdt1-20"
+        "id": "cd26cdt1-23"
       },
       {
         "code": "TC26CDT13",
@@ -13446,7 +19912,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26cdt1-21"
+        "id": "cd26cdt1-24"
       },
       {
         "code": "TC26CDT13",
@@ -13468,7 +19934,7 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "cd26cdt1-22"
+        "id": "cd26cdt1-25"
       },
       {
         "code": "CD26CDT15",
@@ -13487,23 +19953,7 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "cd26cdt1-23"
-      },
-      {
-        "code": "CD26CDT14",
-        "subject": "Kỹ thuật điện tử",
-        "teacher": "Bùi Nha Trang",
-        "dow": 8,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "cd26cdt1-24"
+        "id": "cd26cdt1-26"
       },
       {
         "code": "CD26CDT14",
@@ -13526,7 +19976,23 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26cdt1-25"
+        "id": "cd26cdt1-27"
+      },
+      {
+        "code": "CD26CDT14",
+        "subject": "Kỹ thuật điện tử",
+        "teacher": "Bùi Nha Trang",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "cd26cdt1-28"
       }
     ]
   },
@@ -13583,6 +20049,24 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cdt2-2"
       },
       {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "teacher": "Trương Thiện Quân",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cdt2-3"
+      },
+      {
         "code": "TC26CDT10",
         "subject": "Dung sai lắp ghép và đo lường kỹ thuật",
         "teacher": "Trần Trường Lam",
@@ -13596,7 +20080,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd26cdt2-3"
+        "id": "cd26cdt2-4"
+      },
+      {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "teacher": "Trương Thiện Quân",
+        "dow": 2,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cdt2-5"
       },
       {
         "code": "CD26DKTD15",
@@ -13627,7 +20126,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26cdt2-4"
+        "id": "cd26cdt2-6"
       },
       {
         "code": "CD26DKTD15",
@@ -13643,7 +20142,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt2-5"
+        "id": "cd26cdt2-7"
       },
       {
         "code": "CD26DKTD15",
@@ -13659,7 +20158,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt2-6"
+        "id": "cd26cdt2-8"
       },
       {
         "code": "CD26CDT15",
@@ -13686,7 +20185,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "violet",
-        "id": "cd26cdt2-7"
+        "id": "cd26cdt2-9"
       },
       {
         "code": "CD26MC03",
@@ -13719,7 +20218,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdt2-8"
+        "id": "cd26cdt2-10"
       },
       {
         "code": "TC26CDT13",
@@ -13751,7 +20250,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "cd26cdt2-9"
+        "id": "cd26cdt2-11"
       },
       {
         "code": "CD26MC03",
@@ -13768,7 +20267,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cdt2-10"
+        "id": "cd26cdt2-12"
       },
       {
         "code": "CD26CDT14",
@@ -13801,7 +20300,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt2-11"
+        "id": "cd26cdt2-13"
       },
       {
         "code": "SHL",
@@ -13832,7 +20331,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26cdt2-12"
+        "id": "cd26cdt2-14"
       },
       {
         "code": "TC26CDT09",
@@ -13856,7 +20355,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26cdt2-13"
+        "id": "cd26cdt2-15"
       },
       {
         "code": "TC26CDT11",
@@ -13879,7 +20378,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26cdt2-14"
+        "id": "cd26cdt2-16"
       },
       {
         "code": "TC26CDT09",
@@ -13895,7 +20394,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26cdt2-15"
+        "id": "cd26cdt2-17"
       },
       {
         "code": "TC26CDT11",
@@ -13910,7 +20409,26 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26cdt2-16"
+        "id": "cd26cdt2-18"
+      },
+      {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          16,
+          18
+        ],
+        "color": "orange",
+        "id": "cd26cdt2-19"
       },
       {
         "code": "TC26CDT12",
@@ -13938,58 +20456,6 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "cd26cdt2-17"
-      },
-      {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "teacher": "Trương Thiện Quân",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "2.HTC2",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "cd26cdt2-18"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          16,
-          18
-        ],
-        "color": "orange",
-        "id": "cd26cdt2-19"
-      },
-      {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "teacher": "Trương Thiện Quân",
-        "dow": 6,
-        "periods": [
-          5
-        ],
-        "room": "2X2.102(PCNC)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
         "id": "cd26cdt2-20"
       },
       {
@@ -14014,15 +20480,58 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cdt2-21"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt2-22"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cdt2-23"
+      },
+      {
         "code": "CD26CDT14",
         "subject": "Kỹ thuật điện tử",
         "teacher": "Nguyễn T. Thu Hương",
         "dow": 7,
         "periods": [
-          1,
-          2,
-          3,
-          4
+          6,
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -14032,23 +20541,23 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cdt2-22"
+        "id": "cd26cdt2-24"
       },
       {
         "code": "CD26CDT14",
         "subject": "Kỹ thuật điện tử",
         "teacher": "Nguyễn T. Thu Hương",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7
+          1,
+          2
         ],
         "room": "P.ONLINE",
         "weeks": [
           18
         ],
         "color": "orange",
-        "id": "cd26cdt2-23"
+        "id": "cd26cdt2-25"
       },
       {
         "code": "CD26CDT15",
@@ -14067,7 +20576,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26cdt2-24"
+        "id": "cd26cdt2-26"
       },
       {
         "code": "TC26CDT12",
@@ -14085,7 +20594,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "cd26cdt2-25"
+        "id": "cd26cdt2-27"
       },
       {
         "code": "TC26CDT13",
@@ -14103,7 +20612,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "cd26cdt2-26"
+        "id": "cd26cdt2-28"
       },
       {
         "code": "CD26CDT15",
@@ -14119,7 +20628,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26cdt2-27"
+        "id": "cd26cdt2-29"
       },
       {
         "code": "TC26CDT13",
@@ -14135,7 +20644,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "cd26cdt2-28"
+        "id": "cd26cdt2-30"
       }
     ]
   },
@@ -14209,6 +20718,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cgkl-3"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cgkl-4"
+      },
+      {
         "code": "TC26CGKL16",
         "subject": "Cơ sở công nghệ gia công kim loại",
         "teacher": "Phạm Thị Minh",
@@ -14229,7 +20755,7 @@ const ALL_CLASSES_DATABASE =
           8
         ],
         "color": "blue",
-        "id": "cd26cgkl-4"
+        "id": "cd26cgkl-5"
       },
       {
         "code": "TC25CGKL14",
@@ -14249,7 +20775,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "violet",
-        "id": "cd26cgkl-5"
+        "id": "cd26cgkl-6"
       },
       {
         "code": "TC26CGKL16",
@@ -14264,24 +20790,56 @@ const ALL_CLASSES_DATABASE =
           8
         ],
         "color": "blue",
-        "id": "cd26cgkl-6"
+        "id": "cd26cgkl-7"
       },
       {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
+        "code": "CD26CGKL13",
+        "subject": "Vẽ Autocad",
+        "teacher": "Lê Tiến Thành",
+        "dow": 3,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "cd26cgkl-8"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 3,
         "periods": [
           6,
           7,
           8
         ],
-        "room": "P.G.MEET",
+        "room": "1C.202",
         "weeks": [
           19
         ],
         "color": "orange",
-        "id": "cd26cgkl-7"
+        "id": "cd26cgkl-9"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 3,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cgkl-10"
       },
       {
         "code": "TC26CGKL12",
@@ -14312,7 +20870,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "cd26cgkl-8"
+        "id": "cd26cgkl-11"
       },
       {
         "code": "TC26CGKL12",
@@ -14328,7 +20886,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26cgkl-9"
+        "id": "cd26cgkl-12"
       },
       {
         "code": "CD26MC03",
@@ -14347,7 +20905,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cgkl-10"
+        "id": "cd26cgkl-13"
       },
       {
         "code": "TC26CGKL12",
@@ -14363,7 +20921,22 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26cgkl-11"
+        "id": "cd26cgkl-14"
+      },
+      {
+        "code": "TC25CGKL14",
+        "subject": "Kỹ thuật an toàn lao động",
+        "teacher": "Lê Tiến Thành",
+        "dow": 4,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "cd26cgkl-15"
       },
       {
         "code": "CD26CGKL13",
@@ -14392,7 +20965,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd26cgkl-12"
+        "id": "cd26cgkl-16"
       },
       {
         "code": "TC15QTM24",
@@ -14419,22 +20992,28 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "violet",
-        "id": "cd26cgkl-13"
+        "id": "cd26cgkl-17"
       },
       {
-        "code": "TC25CGKL14",
-        "subject": "Kỹ thuật an toàn lao động",
-        "teacher": "Lê Tiến Thành",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 5,
         "periods": [
-          1
+          1,
+          2,
+          3
         ],
-        "room": "P.ONLINE",
+        "room": "1C.202",
         "weeks": [
+          15,
+          16,
+          17,
+          18,
           19
         ],
-        "color": "violet",
-        "id": "cd26cgkl-14"
+        "color": "orange",
+        "id": "cd26cgkl-18"
       },
       {
         "code": "TC15QTM24",
@@ -14453,23 +21032,27 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26cgkl-15"
+        "id": "cd26cgkl-19"
       },
       {
-        "code": "CD26CGKL13",
-        "subject": "Vẽ Autocad",
-        "teacher": "Lê Tiến Thành",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 5,
         "periods": [
-          1,
-          2
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          15,
+          16,
+          17,
+          18,
+          19
         ],
-        "color": "emerald",
-        "id": "cd26cgkl-16"
+        "color": "orange",
+        "id": "cd26cgkl-20"
       },
       {
         "code": "CD26MC03",
@@ -14502,7 +21085,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cgkl-17"
+        "id": "cd26cgkl-21"
       },
       {
         "code": "TC26CGKL10",
@@ -14529,7 +21112,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cgkl-18"
+        "id": "cd26cgkl-22"
       },
       {
         "code": "TC26CGKL16",
@@ -14551,7 +21134,7 @@ const ALL_CLASSES_DATABASE =
           7
         ],
         "color": "blue",
-        "id": "cd26cgkl-19"
+        "id": "cd26cgkl-23"
       },
       {
         "code": "TC26CGKL10",
@@ -14566,7 +21149,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cgkl-20"
+        "id": "cd26cgkl-24"
       },
       {
         "code": "TC25CGKL14",
@@ -14582,7 +21165,7 @@ const ALL_CLASSES_DATABASE =
         "room": "1C.202",
         "weeks": [
           10,
-          11,
+          12,
           13,
           14,
           15,
@@ -14591,7 +21174,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "cd26cgkl-21"
+        "id": "cd26cgkl-25"
       },
       {
         "code": "TC26CGKL15",
@@ -14620,7 +21203,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "violet",
-        "id": "cd26cgkl-22"
+        "id": "cd26cgkl-26"
       },
       {
         "code": "TC26CGKL15",
@@ -14636,7 +21219,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "violet",
-        "id": "cd26cgkl-23"
+        "id": "cd26cgkl-27"
       }
     ]
   },
@@ -14765,7 +21348,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -14777,6 +21359,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "cd26cgkllt-6"
+      },
+      {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26cgkllt-7"
       },
       {
         "code": "CDLTMH05",
@@ -14793,14 +21393,13 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
           16
         ],
         "color": "emerald",
-        "id": "cd26cgkllt-7"
+        "id": "cd26cgkllt-8"
       },
       {
         "code": "CDLTCGKL15_20\n26",
@@ -14821,7 +21420,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26cgkllt-8"
+        "id": "cd26cgkllt-9"
       },
       {
         "code": "CDLTMH06",
@@ -14837,30 +21436,14 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18,
+          19
         ],
         "color": "orange",
-        "id": "cd26cgkllt-9"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Lại Văn Duy",
-        "dow": 6,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
         "id": "cd26cgkllt-10"
       },
       {
@@ -14882,20 +21465,56 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cgkllt-11"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Lại Văn Duy",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1X8.204.N",
+        "weeks": [
+          18,
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cgkllt-12"
+      },
+      {
+        "code": "CDLTCGKL15_20\n26",
+        "subject": "Gia công trên máy tiện CNC (***)",
+        "teacher": "Nguyễn Quang Thu",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X5.101(TCNC)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cgkllt-13"
+      },
+      {
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "teacher": "Nguyễn Thị Lan",
-        "dow": 6,
+        "dow": 7,
         "periods": [
-          13,
-          14
+          8,
+          9
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18
+          20
         ],
         "color": "orange",
-        "id": "cd26cgkllt-12"
+        "id": "cd26cgkllt-14"
       },
       {
         "code": "CDLTMH01",
@@ -14912,7 +21531,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -14922,7 +21540,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26cgkllt-13"
+        "id": "cd26cgkllt-15"
       },
       {
         "code": "CDLTCGKL09_20\n26",
@@ -14944,7 +21562,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "blue",
-        "id": "cd26cgkllt-14"
+        "id": "cd26cgkllt-16"
       },
       {
         "code": "CDLTCGKL10_20\n26",
@@ -14965,7 +21583,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "cd26cgkllt-15"
+        "id": "cd26cgkllt-17"
       },
       {
         "code": "CDLTCGKL09_20\n26",
@@ -14984,7 +21602,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd26cgkllt-16"
+        "id": "cd26cgkllt-18"
       },
       {
         "code": "CDLTCGKL09_20\n26",
@@ -15006,7 +21624,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "blue",
-        "id": "cd26cgkllt-17"
+        "id": "cd26cgkllt-19"
       },
       {
         "code": "CDLTCGKL10_20\n26",
@@ -15027,7 +21645,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "cd26cgkllt-18"
+        "id": "cd26cgkllt-20"
       },
       {
         "code": "CDLTCGKL10_20\n26",
@@ -15048,7 +21666,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "cd26cgkllt-19"
+        "id": "cd26cgkllt-21"
       }
     ]
   },
@@ -15145,33 +21763,41 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnot1-4"
       },
       {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Lê Đình Giang",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 3,
         "periods": [
           1,
           2,
-          3,
-          4
+          3
         ],
-        "room": "1X8.103(X.ĐCƠ)",
+        "room": "1A.401(HT)",
         "weeks": [
+          15,
+          16,
+          17,
+          18,
           19
         ],
         "color": "orange",
         "id": "cd26cnot1-5"
       },
       {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Lê Đình Giang",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 3,
         "periods": [
+          4,
           5
         ],
         "room": "P.ONLINE",
         "weeks": [
+          15,
+          16,
+          17,
+          18,
           19
         ],
         "color": "orange",
@@ -15376,11 +22002,12 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3
+          3,
+          4
         ],
         "room": "P.G.MEET",
         "weeks": [
-          19
+          18
         ],
         "color": "orange",
         "id": "cd26cnot1-16"
@@ -15393,25 +22020,90 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           1,
           2,
-          3,
-          4
+          3
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18
+          19
         ],
         "color": "orange",
         "id": "cd26cnot1-17"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot1-18"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot1-19"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Lê Đình Giang",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot1-20"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Lê Đình Giang",
+        "dow": 7,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot1-21"
+      },
+      {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
-        "dow": 6,
+        "dow": 8,
         "periods": [
-          10
+          6
         ],
-        "room": "1A.402",
+        "room": "1A.107",
         "weeks": [
           3,
           4,
@@ -15433,7 +22125,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26cnot1-18"
+        "id": "cd26cnot1-22"
       }
     ]
   },
@@ -15466,24 +22158,6 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnot1lt-1"
       },
       {
-        "code": "CDLTCNOT08",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Cao Huỳnh Minh Hiếu",
-        "dow": 2,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.108",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "cd26cnot1lt-2"
-      },
-      {
         "code": "CDLTMH01",
         "subject": "Giáo dục chính trị",
         "teacher": "Phạm T. T Bình",
@@ -15497,10 +22171,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "cd26cnot1lt-3"
+        "id": "cd26cnot1lt-2"
       },
       {
         "code": "CDLTMH02",
@@ -15517,7 +22192,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd26cnot1lt-4"
+        "id": "cd26cnot1lt-3"
       },
       {
         "code": "CDLTMH06",
@@ -15541,7 +22216,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cnot1lt-5"
+        "id": "cd26cnot1lt-4"
       },
       {
         "code": "CDLTCNOT08",
@@ -15559,7 +22234,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "cd26cnot1lt-6"
+        "id": "cd26cnot1lt-5"
       },
       {
         "code": "CDLTMH06",
@@ -15575,7 +22250,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot1lt-7"
+        "id": "cd26cnot1lt-6"
       },
       {
         "code": "CDLTCNOT08",
@@ -15591,17 +22266,17 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.107",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "violet",
-        "id": "cd26cnot1lt-8"
+        "id": "cd26cnot1lt-7"
       },
       {
         "code": "CDLTMH01",
@@ -15617,7 +22292,6 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -15627,6 +22301,24 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
+        "id": "cd26cnot1lt-8"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Cao Huỳnh Minh Hiếu",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
         "id": "cd26cnot1lt-9"
       },
       {
@@ -15642,32 +22334,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.305(LAB1)",
         "weeks": [
-          11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19,
+          20
         ],
         "color": "emerald",
         "id": "cd26cnot1lt-10"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Lê Viết Huấn",
-        "dow": 6,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.305(LAB1)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "cd26cnot1lt-11"
       },
       {
         "code": "CDLTCNOT11_2\n026",
@@ -15683,33 +22359,16 @@ const ALL_CLASSES_DATABASE =
         "room": "1X8.103(X.ĐCƠ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19,
+          20
         ],
         "color": "teal",
-        "id": "cd26cnot1lt-12"
-      },
-      {
-        "code": "CDLTCNOT11_2\n026",
-        "subject": "Bảo dưỡng - Sửa chữa hộp số tự động ô tô",
-        "teacher": "Cao Huỳnh Minh Hiếu",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X.ĐIOTO2(EV)",
-        "weeks": [
-          19
-        ],
-        "color": "teal",
-        "id": "cd26cnot1lt-13"
+        "id": "cd26cnot1lt-11"
       },
       {
         "code": "CDLTCNOT11_2\n026",
@@ -15725,15 +22384,15 @@ const ALL_CLASSES_DATABASE =
         "room": "1X8.103(X.ĐCƠ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "teal",
-        "id": "cd26cnot1lt-14"
+        "id": "cd26cnot1lt-12"
       },
       {
         "code": "CDLTOT07",
@@ -15749,7 +22408,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.107",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -15757,7 +22415,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd26cnot1lt-15"
+        "id": "cd26cnot1lt-13"
       },
       {
         "code": "CDLTOT07",
@@ -15773,7 +22431,23 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "cd26cnot1lt-16"
+        "id": "cd26cnot1lt-14"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Lê Viết Huấn",
+        "dow": 7,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cnot1lt-15"
       },
       {
         "code": "CDLTCNOT09",
@@ -15797,7 +22471,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "cd26cnot1lt-17"
+        "id": "cd26cnot1lt-16"
       },
       {
         "code": "CDLTCNOT09",
@@ -15813,7 +22487,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26cnot1lt-18"
+        "id": "cd26cnot1lt-17"
       },
       {
         "code": "CDLTCNOT10",
@@ -15829,7 +22503,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "cd26cnot1lt-19"
+        "id": "cd26cnot1lt-18"
       },
       {
         "code": "CDLTCNOT10",
@@ -15851,6 +22525,24 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           18
+        ],
+        "color": "blue",
+        "id": "cd26cnot1lt-19"
+      },
+      {
+        "code": "CDLTOT07",
+        "subject": "Cơ – ứng dụng",
+        "teacher": "Nguyễn Văn Dũng",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          19
         ],
         "color": "blue",
         "id": "cd26cnot1lt-20"
@@ -15871,9 +22563,9 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn T.Hồng Vũ",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3
         ],
         "room": "P.G.MEET",
         "weeks": [
@@ -15883,26 +22575,17 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnot2-1"
       },
       {
-        "code": "SHL",
-        "subject": "Sinh hoạt lớp",
-        "teacher": "",
-        "dow": 2,
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
+        "dow": 3,
         "periods": [
-          10
+          1,
+          2,
+          3
         ],
-        "room": "2X3.202(ĐCO)",
+        "room": "2A.202",
         "weeks": [
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
           14,
           15,
           16,
@@ -15910,7 +22593,7 @@ const ALL_CLASSES_DATABASE =
           18,
           19
         ],
-        "color": "rose",
+        "color": "orange",
         "id": "cd26cnot2-2"
       },
       {
@@ -15932,6 +22615,27 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnot2-3"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
+        "dow": 3,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot2-4"
+      },
+      {
         "code": "CD26CNOT15",
         "subject": "Cấu tạo ô tô",
         "teacher": "Nguyễn Thanh Liêm",
@@ -15955,7 +22659,53 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot2-4"
+        "id": "cd26cnot2-5"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Lê Đình Giang",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot2-6"
+      },
+      {
+        "code": "SHL",
+        "subject": "Sinh hoạt lớp",
+        "teacher": "",
+        "dow": 3,
+        "periods": [
+          10
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "rose",
+        "id": "cd26cnot2-7"
       },
       {
         "code": "CD26CNOT08",
@@ -15979,7 +22729,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "violet",
-        "id": "cd26cnot2-5"
+        "id": "cd26cnot2-8"
       },
       {
         "code": "CD26CNOT09",
@@ -16006,7 +22756,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot2-6"
+        "id": "cd26cnot2-9"
       },
       {
         "code": "CD26CNOT08",
@@ -16022,7 +22772,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "violet",
-        "id": "cd26cnot2-7"
+        "id": "cd26cnot2-10"
       },
       {
         "code": "CD26MC03",
@@ -16055,7 +22805,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot2-8"
+        "id": "cd26cnot2-11"
       },
       {
         "code": "CD26CNOT10",
@@ -16079,7 +22829,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26cnot2-9"
+        "id": "cd26cnot2-12"
       },
       {
         "code": "CD26CNOT09",
@@ -16097,38 +22847,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot2-10"
-      },
-      {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Lê Đình Giang",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd26cnot2-11"
-      },
-      {
-        "code": "CD26CNOT10",
-        "subject": "Dung sai lắp ghép và đo lường",
-        "teacher": "Chu Minh Cẩn",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          8,
-          9
-        ],
-        "color": "orange",
-        "id": "cd26cnot2-12"
+        "id": "cd26cnot2-13"
       },
       {
         "code": "CD23DCN20",
@@ -16152,7 +22871,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "rose",
-        "id": "cd26cnot2-13"
+        "id": "cd26cnot2-14"
       },
       {
         "code": "CD23DCN20",
@@ -16168,7 +22887,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "rose",
-        "id": "cd26cnot2-14"
+        "id": "cd26cnot2-15"
       },
       {
         "code": "CD26MC03",
@@ -16187,7 +22906,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot2-15"
+        "id": "cd26cnot2-16"
       },
       {
         "code": "CD26CNOT15",
@@ -16204,7 +22923,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot2-16"
+        "id": "cd26cnot2-17"
       },
       {
         "code": "CD26CNOT15",
@@ -16220,7 +22939,23 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot2-17"
+        "id": "cd26cnot2-18"
+      },
+      {
+        "code": "CD26CNOT10",
+        "subject": "Dung sai lắp ghép và đo lường",
+        "teacher": "Chu Minh Cẩn",
+        "dow": 8,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          8,
+          9
+        ],
+        "color": "orange",
+        "id": "cd26cnot2-19"
       }
     ]
   },
@@ -16253,24 +22988,6 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnot2lt-1"
       },
       {
-        "code": "CDLTCNOT08",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Cao Huỳnh Minh Hiếu",
-        "dow": 2,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.108",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "cd26cnot2lt-2"
-      },
-      {
         "code": "CDLTMH01",
         "subject": "Giáo dục chính trị",
         "teacher": "Phạm T. T Bình",
@@ -16284,10 +23001,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "cd26cnot2lt-3"
+        "id": "cd26cnot2lt-2"
       },
       {
         "code": "CDLTMH02",
@@ -16304,7 +23022,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "cd26cnot2lt-4"
+        "id": "cd26cnot2lt-3"
       },
       {
         "code": "CDLTMH06",
@@ -16328,7 +23046,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cnot2lt-5"
+        "id": "cd26cnot2lt-4"
       },
       {
         "code": "CDLTCNOT08",
@@ -16346,7 +23064,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "cd26cnot2lt-6"
+        "id": "cd26cnot2lt-5"
       },
       {
         "code": "CDLTMH06",
@@ -16362,7 +23080,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot2lt-7"
+        "id": "cd26cnot2lt-6"
       },
       {
         "code": "CDLTCNOT08",
@@ -16378,17 +23096,17 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.107",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "violet",
-        "id": "cd26cnot2lt-8"
+        "id": "cd26cnot2lt-7"
       },
       {
         "code": "CDLTMH01",
@@ -16404,7 +23122,6 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -16414,6 +23131,24 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
+        "id": "cd26cnot2lt-8"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Cao Huỳnh Minh Hiếu",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
         "id": "cd26cnot2lt-9"
       },
       {
@@ -16429,13 +23164,13 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.107",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
         "id": "cd26cnot2lt-10"
@@ -16454,13 +23189,13 @@ const ALL_CLASSES_DATABASE =
         "room": "1X8.101(X.GAM)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "teal",
         "id": "cd26cnot2lt-11"
@@ -16479,31 +23214,15 @@ const ALL_CLASSES_DATABASE =
         "room": "1X8.101(X.GAM)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "teal",
         "id": "cd26cnot2lt-12"
-      },
-      {
-        "code": "CDLTOT07",
-        "subject": "Cơ – ứng dụng",
-        "teacher": "Nguyễn Văn Dũng",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.107",
-        "weeks": [
-          19
-        ],
-        "color": "blue",
-        "id": "cd26cnot2lt-13"
       },
       {
         "code": "CDLTMH05",
@@ -16519,7 +23238,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -16527,7 +23245,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26cnot2lt-14"
+        "id": "cd26cnot2lt-13"
       },
       {
         "code": "CDLTMH05",
@@ -16543,6 +23261,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
+        "id": "cd26cnot2lt-14"
+      },
+      {
+        "code": "CDLTOT07",
+        "subject": "Cơ – ứng dụng",
+        "teacher": "Nguyễn Văn Dũng",
+        "dow": 7,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "1A.107",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
         "id": "cd26cnot2lt-15"
       },
       {
@@ -16649,6 +23383,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "rose",
         "id": "cd26cnot2lt-20"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Lê Viết Huấn",
+        "dow": 8,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cnot2lt-21"
       }
     ]
   },
@@ -16660,6 +23412,49 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Nguyễn T.Hoài Thu",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot3-1"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Nguyễn T.Hoài Thu",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot3-2"
+      },
       {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
@@ -16690,7 +23485,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26cnot3-1"
+        "id": "cd26cnot3-3"
       },
       {
         "code": "CD26CNOT15",
@@ -16708,7 +23503,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot3-2"
+        "id": "cd26cnot3-4"
       },
       {
         "code": "CD26MC03",
@@ -16725,7 +23520,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot3-3"
+        "id": "cd26cnot3-5"
       },
       {
         "code": "CD26MC03",
@@ -16745,7 +23540,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26cnot3-4"
+        "id": "cd26cnot3-6"
       },
       {
         "code": "CD26CNOT15",
@@ -16771,7 +23566,22 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot3-5"
+        "id": "cd26cnot3-7"
+      },
+      {
+        "code": "CD26CNOT09",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Lê Đình Giang",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cnot3-8"
       },
       {
         "code": "CD26CNOT08",
@@ -16795,7 +23605,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "violet",
-        "id": "cd26cnot3-6"
+        "id": "cd26cnot3-9"
       },
       {
         "code": "CD26CNOT09",
@@ -16822,7 +23632,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot3-7"
+        "id": "cd26cnot3-10"
       },
       {
         "code": "CD26CNOT08",
@@ -16838,7 +23648,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "violet",
-        "id": "cd26cnot3-8"
+        "id": "cd26cnot3-11"
       },
       {
         "code": "CD26CNOT10",
@@ -16862,7 +23672,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26cnot3-9"
+        "id": "cd26cnot3-12"
       },
       {
         "code": "CD26CNOT09",
@@ -16880,38 +23690,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot3-10"
-      },
-      {
-        "code": "CD26CNOT09",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Lê Đình Giang",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd26cnot3-11"
-      },
-      {
-        "code": "CD26CNOT10",
-        "subject": "Dung sai lắp ghép và đo lường",
-        "teacher": "Chu Minh Cẩn",
-        "dow": 5,
-        "periods": [
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          8,
-          9
-        ],
-        "color": "orange",
-        "id": "cd26cnot3-12"
+        "id": "cd26cnot3-13"
       },
       {
         "code": "CD23DCN20",
@@ -16935,7 +23714,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "cd26cnot3-13"
+        "id": "cd26cnot3-14"
       },
       {
         "code": "CD23DCN20",
@@ -16951,7 +23730,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "cd26cnot3-14"
+        "id": "cd26cnot3-15"
       },
       {
         "code": "CD26MC03",
@@ -16983,7 +23762,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnot3-15"
+        "id": "cd26cnot3-16"
       },
       {
         "code": "CD26CNOT15",
@@ -17000,7 +23779,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot3-16"
+        "id": "cd26cnot3-17"
       },
       {
         "code": "CD26CNOT15",
@@ -17016,7 +23795,23 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "violet",
-        "id": "cd26cnot3-17"
+        "id": "cd26cnot3-18"
+      },
+      {
+        "code": "CD26CNOT10",
+        "subject": "Dung sai lắp ghép và đo lường",
+        "teacher": "Chu Minh Cẩn",
+        "dow": 8,
+        "periods": [
+          6
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          8,
+          9
+        ],
+        "color": "orange",
+        "id": "cd26cnot3-19"
       }
     ]
   },
@@ -17062,7 +23857,8 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
         "id": "cd26cnot3lt-2"
@@ -17138,7 +23934,6 @@ const ALL_CLASSES_DATABASE =
         "room": "2A.202",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -17165,7 +23960,6 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -17176,24 +23970,6 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "cd26cnot3lt-7"
-      },
-      {
-        "code": "CDLTCNOT08",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Ng Hữu Liêm Chánh",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "2A.202",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "cd26cnot3lt-8"
       },
       {
         "code": "CDLTMH05",
@@ -17208,16 +23984,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2B.202(LAB1)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "emerald",
-        "id": "cd26cnot3lt-9"
+        "id": "cd26cnot3lt-8"
       },
       {
         "code": "CDLTOT07",
@@ -17233,15 +24009,15 @@ const ALL_CLASSES_DATABASE =
         "room": "2A.203",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "blue",
-        "id": "cd26cnot3lt-10"
+        "id": "cd26cnot3lt-9"
       },
       {
         "code": "CDLTOT07",
@@ -17254,30 +24030,14 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2A.203",
         "weeks": [
-          19
+          20
         ],
         "color": "blue",
-        "id": "cd26cnot3lt-11"
+        "id": "cd26cnot3lt-10"
       },
       {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Nguyễn Bá Thủy",
-        "dow": 7,
-        "periods": [
-          3,
-          4
-        ],
-        "room": "2B.202(LAB1)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "cd26cnot3lt-12"
-      },
-      {
-        "code": "CDLTCNOT09",
-        "subject": "Điện tử cơ bản",
+        "code": "CDLTCNOT10",
+        "subject": "Sửa chữa mạng truyền thông trên ô tô",
         "teacher": "Nguyễn Thanh Liêm",
         "dow": 7,
         "periods": [
@@ -17289,51 +24049,19 @@ const ALL_CLASSES_DATABASE =
         "room": "2X4.101(ĐIOT1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "rose",
-        "id": "cd26cnot3lt-13"
+        "color": "blue",
+        "id": "cd26cnot3lt-11"
       },
       {
         "code": "CDLTCNOT09",
         "subject": "Điện tử cơ bản",
-        "teacher": "Nguyễn Thanh Liêm",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2X4.101(ĐIOT1)",
-        "weeks": [
-          19
-        ],
-        "color": "rose",
-        "id": "cd26cnot3lt-14"
-      },
-      {
-        "code": "CDLTCNOT10",
-        "subject": "Sửa chữa mạng truyền thông trên ô tô",
-        "teacher": "Nguyễn Thanh Liêm",
-        "dow": 7,
-        "periods": [
-          8,
-          9
-        ],
-        "room": "2X4.101(ĐIOT1)",
-        "weeks": [
-          19
-        ],
-        "color": "blue",
-        "id": "cd26cnot3lt-15"
-      },
-      {
-        "code": "CDLTCNOT10",
-        "subject": "Sửa chữa mạng truyền thông trên ô tô",
         "teacher": "Nguyễn Thanh Liêm",
         "dow": 7,
         "periods": [
@@ -17345,15 +24073,15 @@ const ALL_CLASSES_DATABASE =
         "room": "2X4.101(ĐIOT1)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "blue",
-        "id": "cd26cnot3lt-16"
+        "color": "rose",
+        "id": "cd26cnot3lt-12"
       },
       {
         "code": "CDLTCNOT11",
@@ -17378,7 +24106,25 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "cd26cnot3lt-17"
+        "id": "cd26cnot3lt-13"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Ng Hữu Liêm Chánh",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "cd26cnot3lt-14"
       },
       {
         "code": "CDLTCNOT11",
@@ -17402,7 +24148,42 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "cd26cnot3lt-18"
+        "id": "cd26cnot3lt-15"
+      },
+      {
+        "code": "CDLTCNOT08",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Ng Hữu Liêm Chánh",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "cd26cnot3lt-16"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Nguyễn Bá Thủy",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26cnot3lt-17"
       },
       {
         "code": "SHL",
@@ -17427,7 +24208,39 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
+        "id": "cd26cnot3lt-18"
+      },
+      {
+        "code": "CDLTCNOT09",
+        "subject": "Điện tử cơ bản",
+        "teacher": "Nguyễn Thanh Liêm",
+        "dow": 8,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "2X4.101(ĐIOT1)",
+        "weeks": [
+          19
+        ],
+        "color": "rose",
         "id": "cd26cnot3lt-19"
+      },
+      {
+        "code": "CDLTCNOT10",
+        "subject": "Sửa chữa mạng truyền thông trên ô tô",
+        "teacher": "Nguyễn Thanh Liêm",
+        "dow": 8,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "2X4.101(ĐIOT1)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "cd26cnot3lt-20"
       }
     ]
   },
@@ -17494,6 +24307,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cntt-2"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cntt-3"
+      },
+      {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
@@ -17523,7 +24353,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26cntt-3"
+        "id": "cd26cntt-4"
       },
       {
         "code": "CD26CNTT09",
@@ -17544,7 +24374,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cntt-4"
+        "id": "cd26cntt-5"
       },
       {
         "code": "CD26CNTT11",
@@ -17571,7 +24401,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26cntt-5"
+        "id": "cd26cntt-6"
       },
       {
         "code": "CD26CNTT11",
@@ -17588,23 +24418,6 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26cntt-6"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
         "id": "cd26cntt-7"
       },
       {
@@ -17796,17 +24609,12 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "1A.307(LAB3)",
         "weeks": [
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
+          18
         ],
         "color": "blue",
         "id": "cd26cntt-16"
@@ -17820,15 +24628,63 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
         ],
         "color": "blue",
         "id": "cd26cntt-17"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Trần Thị Hoa",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cntt-18"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Trần Thị Hoa",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26cntt-19"
       }
     ]
   },
@@ -17888,6 +24744,24 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnttlt-2"
       },
       {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26cnttlt-3"
+      },
+      {
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "teacher": "Nguyễn Thị ái Nhi",
@@ -17901,12 +24775,12 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26cnttlt-3"
+        "id": "cd26cnttlt-4"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -17917,11 +24791,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
-          13
+          13,
+          14
         ],
         "color": "blue",
-        "id": "cd26cnttlt-4"
+        "id": "cd26cnttlt-5"
       },
       {
         "code": "CDLTMH01",
@@ -17936,16 +24810,15 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "cd26cnttlt-5"
+        "id": "cd26cnttlt-6"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -17954,27 +24827,9 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          14
+          15
         ],
         "color": "blue",
-        "id": "cd26cnttlt-6"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Phạm Đình Trịnh",
-        "dow": 4,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
         "id": "cd26cnttlt-7"
       },
       {
@@ -17994,6 +24849,42 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnttlt-8"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Phạm Đình Trịnh",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "cd26cnttlt-9"
+      },
+      {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần T.Thanh Hương",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cnttlt-10"
+      },
+      {
         "code": "CDLTMH01",
         "subject": "Giáo dục chính trị",
         "teacher": "Nguyễn T.Hồng Vũ",
@@ -18007,73 +24898,23 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
-        ],
-        "color": "orange",
-        "id": "cd26cnttlt-9"
-      },
-      {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "teacher": "Trần T.Thanh Hương",
-        "dow": 6,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
           19,
           20
         ],
-        "color": "blue",
-        "id": "cd26cnttlt-10"
-      },
-      {
-        "code": "CDLTCNTT07_2\n026",
-        "subject": "Lập trình cơ bản",
-        "teacher": "Phan Hữu Phước",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19
-        ],
-        "color": "blue",
+        "color": "orange",
         "id": "cd26cnttlt-11"
       },
       {
         "code": "CDLTCNTT08_2\n026",
         "subject": "Xử lý và phân tích dữ liệu cơ bản",
         "teacher": "Trần T.Thanh Hương",
-        "dow": 7,
+        "dow": 6,
         "periods": [
           1,
           2,
@@ -18088,6 +24929,73 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26cnttlt-12"
       },
       {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần T.Thanh Hương",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cnttlt-13"
+      },
+      {
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần T.Thanh Hương",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cnttlt-14"
+      },
+      {
+        "code": "CDLTCNTT07_2\n026",
+        "subject": "Lập trình cơ bản",
+        "teacher": "Phan Hữu Phước",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "blue",
+        "id": "cd26cnttlt-15"
+      },
+      {
         "code": "CDLTCNTT07_2\n026",
         "subject": "Lập trình cơ bản",
         "teacher": "Phan Hữu Phước",
@@ -18101,7 +25009,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1X8.204.T",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -18110,25 +25017,24 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "cd26cnttlt-13"
+        "id": "cd26cnttlt-16"
       },
       {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "teacher": "Trần T.Thanh Hương",
+        "code": "CDLTCNTT07_2\n026",
+        "subject": "Lập trình cơ bản",
+        "teacher": "Phan Hữu Phước",
         "dow": 7,
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "1A.308(LAB4)",
+        "room": "1X8.204.T",
         "weeks": [
           20
         ],
         "color": "blue",
-        "id": "cd26cnttlt-14"
+        "id": "cd26cnttlt-17"
       },
       {
         "code": "SHL",
@@ -18153,24 +25059,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26cnttlt-15"
-      },
-      {
-        "code": "CDLTCNTT08_2\n026",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "teacher": "Trần T.Thanh Hương",
-        "dow": 7,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          20
-        ],
-        "color": "blue",
-        "id": "cd26cnttlt-16"
+        "id": "cd26cnttlt-18"
       },
       {
         "code": "CDLTCNTT08_2\n026",
@@ -18185,16 +25074,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.308(LAB4)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
-        "id": "cd26cnttlt-17"
+        "id": "cd26cnttlt-19"
       },
       {
         "code": "CDLTCNTT10_2\n026",
@@ -18216,7 +25105,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd26cnttlt-18"
+        "id": "cd26cnttlt-20"
       },
       {
         "code": "CDLTCNTT08_2\n026",
@@ -18236,7 +25125,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26cnttlt-19"
+        "id": "cd26cnttlt-21"
       },
       {
         "code": "CDLTCNTT10_2\n026",
@@ -18255,7 +25144,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd26cnttlt-20"
+        "id": "cd26cnttlt-22"
       },
       {
         "code": "CDLTCNTT10_2\n026",
@@ -18277,7 +25166,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd26cnttlt-21"
+        "id": "cd26cnttlt-23"
       },
       {
         "code": "CDLTCNTT08_2\n026",
@@ -18297,7 +25186,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26cnttlt-22"
+        "id": "cd26cnttlt-24"
       },
       {
         "code": "CDLTCNTT07_2\n026",
@@ -18318,27 +25207,28 @@ const ALL_CLASSES_DATABASE =
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "blue",
-        "id": "cd26cnttlt-23"
+        "id": "cd26cnttlt-25"
       },
       {
-        "code": "CDLTCNTT07_2\n026",
-        "subject": "Lập trình cơ bản",
-        "teacher": "Phan Hữu Phước",
+        "code": "CDLTCNTT08_2\n026",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần T.Thanh Hương",
         "dow": 8,
         "periods": [
           11,
           12,
           13
         ],
-        "room": "1X8.204.T",
+        "room": "1A.308(LAB4)",
         "weeks": [
-          19
+          20
         ],
         "color": "blue",
-        "id": "cd26cnttlt-24"
+        "id": "cd26cnttlt-26"
       }
     ]
   },
@@ -18384,7 +25274,8 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
         "id": "cd26ctcklt-2"
@@ -18546,7 +25437,6 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -18591,7 +25481,6 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.309(LAB5)",
         "weeks": [
-          16,
           18,
           19,
           20
@@ -18613,10 +25502,10 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
-          15
+          15,
+          16
         ],
         "color": "emerald",
         "id": "cd26ctcklt-13"
@@ -18634,9 +25523,9 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1A.309(LAB5)",
         "weeks": [
-          16,
           18,
-          19
+          19,
+          20
         ],
         "color": "emerald",
         "id": "cd26ctcklt-14"
@@ -18655,29 +25544,13 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.305(LAB1)",
         "weeks": [
           11,
-          12,
           13,
           14,
-          15
+          15,
+          16
         ],
         "color": "emerald",
         "id": "cd26ctcklt-15"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Phạm Đình Trịnh",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
-          20
-        ],
-        "color": "emerald",
-        "id": "cd26ctcklt-16"
       },
       {
         "code": "SHL",
@@ -18702,7 +25575,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26ctcklt-17"
+        "id": "cd26ctcklt-16"
       },
       {
         "code": "CDLTHAN07_20\n26",
@@ -18715,7 +25588,7 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -18724,7 +25597,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26ctcklt-18"
+        "id": "cd26ctcklt-17"
       },
       {
         "code": "CDLTCTCK09_20\n26",
@@ -18743,6 +25616,24 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "violet",
+        "id": "cd26ctcklt-18"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Phạm Đình Trịnh",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
         "id": "cd26ctcklt-19"
       },
       {
@@ -18757,7 +25648,7 @@ const ALL_CLASSES_DATABASE =
           4,
           5
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           15
         ],
@@ -18794,7 +25685,7 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -18825,6 +25716,22 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctcklt-23"
       },
       {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Phạm Đình Trịnh",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
+        "id": "cd26ctcklt-24"
+      },
+      {
         "code": "CDLTCTCK08_20\n26",
         "subject": "Vẽ AutoCad",
         "teacher": "Lê Phước Triều",
@@ -18841,7 +25748,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd26ctcklt-24"
+        "id": "cd26ctcklt-25"
       }
     ]
   },
@@ -18878,6 +25785,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctck1-1"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26ctck1-2"
+      },
+      {
         "code": "CD26CTCK10",
         "subject": "Dung sai và lắp ghép",
         "teacher": "Chu Minh Cẩn",
@@ -18891,7 +25815,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "violet",
-        "id": "cd26ctck1-2"
+        "id": "cd26ctck1-3"
       },
       {
         "code": "CD26CTCK09",
@@ -18915,23 +25839,6 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26ctck1-3"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
-        "dow": 2,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
         "id": "cd26ctck1-4"
       },
       {
@@ -19249,19 +26156,22 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctck1-17"
       },
       {
-        "code": "CD26CTCK12",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Lê Đình Giang",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
         "dow": 7,
         "periods": [
           6,
           7,
-          8,
-          9,
-          10
+          8
         ],
-        "room": "P.ONLINE",
+        "room": "2.HTC2",
         "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
           19
         ],
         "color": "orange",
@@ -19292,6 +26202,46 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctck1-19"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26ctck1-20"
+      },
+      {
+        "code": "CD26CTCK12",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Lê Đình Giang",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26ctck1-21"
+      },
+      {
         "code": "CD26CTCK12",
         "subject": "Vẽ kỹ thuật",
         "teacher": "Lê Đình Giang",
@@ -19311,7 +26261,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26ctck1-20"
+        "id": "cd26ctck1-22"
       }
     ]
   },
@@ -19334,33 +26284,18 @@ const ALL_CLASSES_DATABASE =
           13,
           14
         ],
-        "room": "P.ONLINE",
+        "room": "P.G.MEET",
         "weeks": [
-          13,
-          14,
-          15
-        ],
-        "color": "violet",
-        "id": "cd26ctck2-1"
-      },
-      {
-        "code": "CD26CTCK11",
-        "subject": "Vật liệu cơ khí",
-        "teacher": "Nguyễn Văn Dũng",
-        "dow": 2,
-        "periods": [
           11,
           12,
           13,
-          14
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
+          14,
+          15,
           16,
           17
         ],
-        "color": "emerald",
-        "id": "cd26ctck2-2"
+        "color": "violet",
+        "id": "cd26ctck2-1"
       },
       {
         "code": "CD26MC03",
@@ -19377,7 +26312,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26ctck2-3"
+        "id": "cd26ctck2-2"
       },
       {
         "code": "CD26MC03",
@@ -19397,6 +26332,27 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
+        "id": "cd26ctck2-3"
+      },
+      {
+        "code": "CD26DKTD11",
+        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
+        "teacher": "Trần Thị Hằng",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15
+        ],
+        "color": "violet",
         "id": "cd26ctck2-4"
       },
       {
@@ -19444,6 +26400,26 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctck2-6"
       },
       {
+        "code": "CD26CTCK11",
+        "subject": "Vật liệu cơ khí",
+        "teacher": "Nguyễn Văn Dũng",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16,
+          17
+        ],
+        "color": "emerald",
+        "id": "cd26ctck2-7"
+      },
+      {
         "code": "CD26CTCK12",
         "subject": "Vẽ kỹ thuật",
         "teacher": "Nguyễn Công Tâm",
@@ -19471,7 +26447,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26ctck2-7"
+        "id": "cd26ctck2-8"
       },
       {
         "code": "CD26CTCK16",
@@ -19500,7 +26476,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "cd26ctck2-8"
+        "id": "cd26ctck2-9"
       },
       {
         "code": "CD26CTCK09",
@@ -19519,23 +26495,6 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "blue",
-        "id": "cd26ctck2-9"
-      },
-      {
-        "code": "CD26CTCK12",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Nguyễn Công Tâm",
-        "dow": 5,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "2A.201",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
         "id": "cd26ctck2-10"
       },
       {
@@ -19561,6 +26520,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ctck2-11"
       },
       {
+        "code": "CD26CTCK12",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Nguyễn Công Tâm",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13
+        ],
+        "room": "2A.201",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "cd26ctck2-12"
+      },
+      {
         "code": "CD26CTCK10",
         "subject": "Dung sai và lắp ghép",
         "teacher": "Lê Đình Giang",
@@ -19577,23 +26553,6 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "violet",
-        "id": "cd26ctck2-12"
-      },
-      {
-        "code": "CD26CTCK12",
-        "subject": "Vẽ kỹ thuật",
-        "teacher": "Nguyễn Công Tâm",
-        "dow": 6,
-        "periods": [
-          11,
-          12,
-          13
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
         "id": "cd26ctck2-13"
       },
       {
@@ -19615,6 +26574,23 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "cd26ctck2-14"
+      },
+      {
+        "code": "CD26CTCK12",
+        "subject": "Vẽ kỹ thuật",
+        "teacher": "Nguyễn Công Tâm",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "orange",
+        "id": "cd26ctck2-15"
       },
       {
         "code": "CD26MC03",
@@ -19646,7 +26622,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26ctck2-15"
+        "id": "cd26ctck2-16"
       },
       {
         "code": "CD26CTCK10",
@@ -19668,49 +26644,50 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "violet",
-        "id": "cd26ctck2-16"
-      },
-      {
-        "code": "CD26DKTD11",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Trần Thị Hằng",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2A.204",
-        "weeks": [
-          11,
-          12,
-          13,
-          14,
-          15
-        ],
-        "color": "violet",
         "id": "cd26ctck2-17"
       },
       {
-        "code": "CD26DKTD11",
-        "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
-        "teacher": "Trần Thị Hằng",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
         "dow": 7,
         "periods": [
           6,
           7,
-          8,
+          8
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26ctck2-18"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
           9,
           10
         ],
-        "room": "2A.204",
+        "room": "P.ONLINE",
         "weeks": [
+          13,
+          14,
+          15,
           16,
-          18
+          18,
+          19
         ],
-        "color": "violet",
-        "id": "cd26ctck2-18"
+        "color": "orange",
+        "id": "cd26ctck2-19"
       },
       {
         "code": "CD26CTCK16",
@@ -19740,7 +26717,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "cd26ctck2-19"
+        "id": "cd26ctck2-20"
       },
       {
         "code": "CD26CTCK16",
@@ -19769,7 +26746,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "violet",
-        "id": "cd26ctck2-20"
+        "id": "cd26ctck2-21"
       },
       {
         "code": "CD26CTCK16",
@@ -19785,7 +26762,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "cd26ctck2-21"
+        "id": "cd26ctck2-22"
       },
       {
         "code": "SHL",
@@ -19813,7 +26790,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26ctck2-22"
+        "id": "cd26ctck2-23"
       }
     ]
   },
@@ -19968,6 +26945,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26dcn1-5"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn1-6"
+      },
+      {
         "code": "CD26DCN13",
         "subject": "Cung cấp điện",
         "teacher": "Bùi Nha Trang",
@@ -19981,7 +26975,23 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dcn1-6"
+        "id": "cd26dcn1-7"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 3,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn1-8"
       },
       {
         "code": "CD26DCN11",
@@ -20005,7 +27015,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd26dcn1-7"
+        "id": "cd26dcn1-9"
       },
       {
         "code": "CD26MC03",
@@ -20039,23 +27049,48 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn1-8"
+        "id": "cd26dcn1-10"
       },
       {
-        "code": "CD26DCN11",
-        "subject": "Vẽ điện",
-        "teacher": "Hà Quốc Trung",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 5,
         "periods": [
           1,
-          2
+          2,
+          3
+        ],
+        "room": "1C.202",
+        "weeks": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn1-11"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 5,
+        "periods": [
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          15,
+          16,
+          17,
+          18,
+          19
         ],
-        "color": "blue",
-        "id": "cd26dcn1-9"
+        "color": "orange",
+        "id": "cd26dcn1-12"
       },
       {
         "code": "CD26DCN12",
@@ -20082,7 +27117,23 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26dcn1-10"
+        "id": "cd26dcn1-13"
+      },
+      {
+        "code": "CD26DCN11",
+        "subject": "Vẽ điện",
+        "teacher": "Hà Quốc Trung",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "cd26dcn1-14"
       },
       {
         "code": "CD26DCN12",
@@ -20099,7 +27150,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dcn1-11"
+        "id": "cd26dcn1-15"
       },
       {
         "code": "CD26DCN12",
@@ -20115,24 +27166,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dcn1-12"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd26dcn1-13"
+        "id": "cd26dcn1-16"
       },
       {
         "code": "CD26MC03",
@@ -20150,7 +27184,24 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dcn1-14"
+        "id": "cd26dcn1-17"
+      },
+      {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn1-18"
       },
       {
         "code": "CD26DCN09",
@@ -20174,7 +27225,26 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn1-15"
+        "id": "cd26dcn1-19"
+      },
+      {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "teacher": "Trần Quốc Anh",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "cd26dcn1-20"
       },
       {
         "code": "CD26DCN15",
@@ -20194,26 +27264,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd26dcn1-16"
-      },
-      {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "teacher": "Trần Quốc Anh",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "cd26dcn1-17"
+        "id": "cd26dcn1-21"
       },
       {
         "code": "CD26DCN09",
@@ -20229,7 +27280,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn1-18"
+        "id": "cd26dcn1-22"
       },
       {
         "code": "CD26DCN10",
@@ -20256,7 +27307,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "orange",
-        "id": "cd26dcn1-19"
+        "id": "cd26dcn1-23"
       },
       {
         "code": "CD26DCN10",
@@ -20273,7 +27324,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn1-20"
+        "id": "cd26dcn1-24"
       },
       {
         "code": "CD26DCN10",
@@ -20289,7 +27340,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn1-21"
+        "id": "cd26dcn1-25"
       }
     ]
   },
@@ -20354,6 +27405,7 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
@@ -20396,44 +27448,11 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          18,
           19
         ],
         "color": "orange",
         "id": "cd26dcn1lt-5"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Phạm Đình Trịnh",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.309(LAB5)",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "cd26dcn1lt-6"
-      },
-      {
-        "code": "CDLTDCN11_20\n26",
-        "subject": "PLC cơ bản",
-        "teacher": "Đào Danh Tài",
-        "dow": 3,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X6.201(X.TĐH)",
-        "weeks": [
-          20
-        ],
-        "color": "emerald",
-        "id": "cd26dcn1lt-7"
       },
       {
         "code": "CDLTMH01",
@@ -20450,7 +27469,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -20460,7 +27478,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn1lt-8"
+        "id": "cd26dcn1lt-6"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -20478,7 +27496,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26dcn1lt-9"
+        "id": "cd26dcn1lt-7"
       },
       {
         "code": "CDLTMH02",
@@ -20495,10 +27513,10 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12
+          13
         ],
         "color": "blue",
-        "id": "cd26dcn1lt-10"
+        "id": "cd26dcn1lt-8"
       },
       {
         "code": "CDLTMH02",
@@ -20512,10 +27530,26 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          13
+          14
         ],
         "color": "blue",
-        "id": "cd26dcn1lt-11"
+        "id": "cd26dcn1lt-9"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Phạm Đình Trịnh",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1A.309(LAB5)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "cd26dcn1lt-10"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -20530,9 +27564,29 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1X7.203(X.TBĐ)",
         "weeks": [
+          19,
           20
         ],
         "color": "teal",
+        "id": "cd26dcn1lt-11"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "teacher": "Đào Danh Tài",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "emerald",
         "id": "cd26dcn1lt-12"
       },
       {
@@ -20550,7 +27604,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -20577,7 +27630,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -20629,7 +27681,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -20820,6 +27871,23 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26dcn2-5"
       },
       {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn2-6"
+      },
+      {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
@@ -20848,7 +27916,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26dcn2-6"
+        "id": "cd26dcn2-7"
       },
       {
         "code": "CD26DCN13",
@@ -20875,7 +27943,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26dcn2-7"
+        "id": "cd26dcn2-8"
       },
       {
         "code": "CD26DCN13",
@@ -20890,23 +27958,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1X7.201(X.LĐĐ)",
         "weeks": [
           18
-        ],
-        "color": "orange",
-        "id": "cd26dcn2-8"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
         ],
         "color": "orange",
         "id": "cd26dcn2-9"
@@ -21085,6 +28136,40 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26dcn2-16"
       },
       {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "teacher": "Dương Ngọc Lan",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18,
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26dcn2-17"
+      },
+      {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "teacher": "Dương Ngọc Lan",
+        "dow": 6,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "cd26dcn2-18"
+      },
+      {
         "code": "CD26DCN09",
         "subject": "An toàn điện",
         "teacher": "Trương Thiện Quân",
@@ -21106,7 +28191,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn2-17"
+        "id": "cd26dcn2-19"
       },
       {
         "code": "CD26DCN09",
@@ -21122,7 +28207,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn2-18"
+        "id": "cd26dcn2-20"
       },
       {
         "code": "CD26DCN10",
@@ -21149,7 +28234,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "orange",
-        "id": "cd26dcn2-19"
+        "id": "cd26dcn2-21"
       },
       {
         "code": "CD26DCN10",
@@ -21166,7 +28251,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn2-20"
+        "id": "cd26dcn2-22"
       },
       {
         "code": "CD26DCN15",
@@ -21185,7 +28270,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26dcn2-21"
+        "id": "cd26dcn2-23"
       },
       {
         "code": "CD26DCN10",
@@ -21201,41 +28286,50 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn2-22"
+        "id": "cd26dcn2-24"
       },
       {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "teacher": "Dương Ngọc Lan",
-        "dow": 7,
-        "periods": [
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "cd26dcn2-23"
-      },
-      {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "teacher": "Dương Ngọc Lan",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Trần Thị Hoa",
         "dow": 7,
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "P.ONLINE",
+        "room": "1C.202",
         "weeks": [
+          13,
+          14,
+          15,
+          16,
           18,
           19
         ],
-        "color": "emerald",
-        "id": "cd26dcn2-24"
+        "color": "orange",
+        "id": "cd26dcn2-25"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Trần Thị Hoa",
+        "dow": 7,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn2-26"
       },
       {
         "code": "CD26DCN11",
@@ -21251,7 +28345,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26dcn2-25"
+        "id": "cd26dcn2-27"
       }
     ]
   },
@@ -21316,6 +28410,7 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
@@ -21358,26 +28453,11 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          18,
           19
         ],
         "color": "orange",
         "id": "cd26dcn2lt-5"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Lại Văn Duy",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.305(LAB1)",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
-        "id": "cd26dcn2lt-6"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -21395,7 +28475,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26dcn2lt-7"
+        "id": "cd26dcn2lt-6"
       },
       {
         "code": "CDLTMH01",
@@ -21412,7 +28492,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -21422,18 +28501,36 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
+        "id": "cd26dcn2lt-7"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "teacher": "Hà Quốc Trung",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
         "id": "cd26dcn2lt-8"
       },
       {
         "code": "CDLTDCN11_20\n26",
         "subject": "PLC cơ bản",
         "teacher": "Hà Quốc Trung",
-        "dow": 4,
+        "dow": 5,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          6,
+          7,
+          8,
+          9
         ],
         "room": "1X6.201(X.TĐH)",
         "weeks": [
@@ -21457,7 +28554,7 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12
+          13
         ],
         "color": "blue",
         "id": "cd26dcn2lt-10"
@@ -21474,10 +28571,26 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          13
+          14
         ],
         "color": "blue",
         "id": "cd26dcn2lt-11"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Lại Văn Duy",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1A.305(LAB1)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "cd26dcn2lt-12"
       },
       {
         "code": "CDLTDCN09_20\n26",
@@ -21495,7 +28608,26 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "cd26dcn2lt-12"
+        "id": "cd26dcn2lt-13"
+      },
+      {
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "teacher": "Hà Quốc Trung",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "1X6.201(X.TĐH)",
+        "weeks": [
+          20
+        ],
+        "color": "emerald",
+        "id": "cd26dcn2lt-14"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -21513,7 +28645,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26dcn2lt-13"
+        "id": "cd26dcn2lt-15"
+      },
+      {
+        "code": "CDLTDCN10_20\n26",
+        "subject": "Trang bị điện 1",
+        "teacher": "Hà Thị Thu Phương",
+        "dow": 6,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.203(X.TBĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "teal",
+        "id": "cd26dcn2lt-16"
       },
       {
         "code": "CDLTDCN11_20\n26",
@@ -21530,8 +28680,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
-          13,
           14,
           15,
           16,
@@ -21540,7 +28688,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "cd26dcn2lt-14"
+        "id": "cd26dcn2lt-17"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -21557,7 +28705,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -21567,7 +28714,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26dcn2lt-15"
+        "id": "cd26dcn2lt-18"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -21584,7 +28731,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -21594,7 +28740,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26dcn2lt-16"
+        "id": "cd26dcn2lt-19"
       },
       {
         "code": "CDLTDCN09_20\n26",
@@ -21621,7 +28767,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "cd26dcn2lt-17"
+        "id": "cd26dcn2lt-20"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -21648,7 +28794,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26dcn2lt-18"
+        "id": "cd26dcn2lt-21"
       },
       {
         "code": "SHL",
@@ -21673,7 +28819,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26dcn2lt-19"
+        "id": "cd26dcn2lt-22"
       }
     ]
   },
@@ -21685,6 +28831,75 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 19,
     "schedule": [
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Nguyễn T.Hoài Thu",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn3-1"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Nguyễn T.Hoài Thu",
+        "dow": 2,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn3-2"
+      },
+      {
+        "code": "CD26DCN10",
+        "subject": "Mạch Điện",
+        "teacher": "Võ Văn Thuận",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "color": "orange",
+        "id": "cd26dcn3-3"
+      },
       {
         "code": "CD26DCN10",
         "subject": "Mạch Điện",
@@ -21699,18 +28914,10 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18
+          9
         ],
         "color": "orange",
-        "id": "cd26dcn3-1"
+        "id": "cd26dcn3-4"
       },
       {
         "code": "CD26DCN13",
@@ -21737,7 +28944,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "orange",
-        "id": "cd26dcn3-2"
+        "id": "cd26dcn3-5"
       },
       {
         "code": "CD26DCN13",
@@ -21754,7 +28961,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn3-3"
+        "id": "cd26dcn3-6"
       },
       {
         "code": "CD26MC03",
@@ -21771,7 +28978,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn3-4"
+        "id": "cd26dcn3-7"
       },
       {
         "code": "CD26MC03",
@@ -21791,7 +28998,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dcn3-5"
+        "id": "cd26dcn3-8"
       },
       {
         "code": "CD26DCN13",
@@ -21807,7 +29014,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn3-6"
+        "id": "cd26dcn3-9"
       },
       {
         "code": "CD26DCN12",
@@ -21834,7 +29041,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26dcn3-7"
+        "id": "cd26dcn3-10"
       },
       {
         "code": "CD26DCN12",
@@ -21851,7 +29058,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dcn3-8"
+        "id": "cd26dcn3-11"
       },
       {
         "code": "CD26DCN12",
@@ -21867,7 +29074,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dcn3-9"
+        "id": "cd26dcn3-12"
       },
       {
         "code": "CD26DCN15",
@@ -21900,7 +29107,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26dcn3-10"
+        "id": "cd26dcn3-13"
       },
       {
         "code": "SHL",
@@ -21931,7 +29138,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26dcn3-11"
+        "id": "cd26dcn3-14"
       },
       {
         "code": "CD26DCN15",
@@ -21964,7 +29171,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26dcn3-12"
+        "id": "cd26dcn3-15"
       },
       {
         "code": "CD26DCN11",
@@ -21988,26 +29195,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26dcn3-13"
-      },
-      {
-        "code": "CD26DCN15",
-        "subject": "Máy điện 1",
-        "teacher": "Nguyễn Thị Hiên",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          17
-        ],
-        "color": "emerald",
-        "id": "cd26dcn3-14"
+        "id": "cd26dcn3-16"
       },
       {
         "code": "CD26DCN15",
@@ -22027,7 +29215,26 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd26dcn3-15"
+        "id": "cd26dcn3-17"
+      },
+      {
+        "code": "CD26DCN15",
+        "subject": "Máy điện 1",
+        "teacher": "Nguyễn Thị Hiên",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "cd26dcn3-18"
       },
       {
         "code": "CD26DCN11",
@@ -22043,7 +29250,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26dcn3-16"
+        "id": "cd26dcn3-19"
       },
       {
         "code": "CD26DCN09",
@@ -22067,7 +29274,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn3-17"
+        "id": "cd26dcn3-20"
       },
       {
         "code": "CD26DCN09",
@@ -22083,7 +29290,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn3-18"
+        "id": "cd26dcn3-21"
       },
       {
         "code": "CD26MC03",
@@ -22115,7 +29322,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn3-19"
+        "id": "cd26dcn3-22"
       }
     ]
   },
@@ -22168,9 +29375,9 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26dcn3lt-2"
       },
       {
-        "code": "CDLTDCN11_20\n26",
-        "subject": "PLC cơ bản",
-        "teacher": "Đinh Hùng",
+        "code": "CDLTDCN09_20\n26",
+        "subject": "Máy điện 1",
+        "teacher": "Trương Xuân Linh",
         "dow": 2,
         "periods": [
           11,
@@ -22178,12 +29385,29 @@ const ALL_CLASSES_DATABASE =
           13,
           14
         ],
-        "room": "2X1.301(TĐH1)",
+        "room": "2X1.202(MD)",
         "weeks": [
+          19,
           20
         ],
         "color": "emerald",
         "id": "cd26dcn3lt-3"
+      },
+      {
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Nguyễn Thị Hải Hà",
+        "dow": 2,
+        "periods": [
+          13,
+          14
+        ],
+        "room": "2B.302(LAB3)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "cd26dcn3lt-4"
       },
       {
         "code": "CDLTMH05",
@@ -22207,7 +29431,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "cd26dcn3lt-4"
+        "id": "cd26dcn3lt-5"
       },
       {
         "code": "CDLTMH01",
@@ -22222,31 +29446,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          18,
           19
         ],
         "color": "orange",
-        "id": "cd26dcn3lt-5"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Nguyễn Thị Hải Hà",
-        "dow": 3,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "2B.302(LAB3)",
-        "weeks": [
-          18
-        ],
-        "color": "emerald",
         "id": "cd26dcn3lt-6"
       },
       {
-        "code": "CDLTDCN09_20\n26",
-        "subject": "Máy điện 1",
-        "teacher": "Trương Xuân Linh",
+        "code": "CDLTDCN11_20\n26",
+        "subject": "PLC cơ bản",
+        "teacher": "Đinh Hùng",
         "dow": 3,
         "periods": [
           11,
@@ -22254,7 +29463,7 @@ const ALL_CLASSES_DATABASE =
           13,
           14
         ],
-        "room": "2X1.202(MD)",
+        "room": "2X1.301(TĐH1)",
         "weeks": [
           20
         ],
@@ -22276,7 +29485,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -22321,7 +29529,7 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12
+          13
         ],
         "color": "blue",
         "id": "cd26dcn3lt-10"
@@ -22338,10 +29546,46 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          13
+          14
         ],
         "color": "blue",
         "id": "cd26dcn3lt-11"
+      },
+      {
+        "code": "CDLTDCN08_20\n26",
+        "subject": "Kỹ thuật lắp đặt điện 1",
+        "teacher": "Lê Thanh Thịnh",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.101(LĐĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn3lt-12"
+      },
+      {
+        "code": "CDLTDCN09_20\n26",
+        "subject": "Máy điện 1",
+        "teacher": "Trương Xuân Linh",
+        "dow": 5,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "2X1.202(MD)",
+        "weeks": [
+          18
+        ],
+        "color": "emerald",
+        "id": "cd26dcn3lt-13"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -22359,32 +29603,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26dcn3lt-12"
-      },
-      {
-        "code": "SHL",
-        "subject": "Sinh hoạt lớp",
-        "teacher": "",
-        "dow": 6,
-        "periods": [
-          6
-        ],
-        "room": "2X2.102(PCNC)",
-        "weeks": [
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19
-        ],
-        "color": "rose",
-        "id": "cd26dcn3lt-13"
+        "id": "cd26dcn3lt-14"
       },
       {
         "code": "CDLTDCN09_20\n26",
@@ -22400,8 +29619,6 @@ const ALL_CLASSES_DATABASE =
         "room": "2X1.202(MD)",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
@@ -22411,7 +29628,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "cd26dcn3lt-14"
+        "id": "cd26dcn3lt-15"
       },
       {
         "code": "CDLTDCN08_20\n26",
@@ -22428,7 +29645,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -22438,7 +29654,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26dcn3lt-15"
+        "id": "cd26dcn3lt-16"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -22455,7 +29671,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -22465,7 +29680,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26dcn3lt-16"
+        "id": "cd26dcn3lt-17"
       },
       {
         "code": "CDLTDCN10_20\n26",
@@ -22492,7 +29707,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26dcn3lt-17"
+        "id": "cd26dcn3lt-18"
       },
       {
         "code": "CDLTDCN11_20\n26",
@@ -22519,7 +29734,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "emerald",
-        "id": "cd26dcn3lt-18"
+        "id": "cd26dcn3lt-19"
       },
       {
         "code": "CDLTDCN07_20\n26",
@@ -22534,10 +29749,11 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
+          19,
           20
         ],
         "color": "blue",
-        "id": "cd26dcn3lt-19"
+        "id": "cd26dcn3lt-20"
       }
     ]
   },
@@ -22593,9 +29809,8 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "P.G.MEET",
+        "room": "2.HTC2",
         "weeks": [
-          9,
           10,
           11,
           13,
@@ -22607,6 +29822,25 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "cd26dcn4-2"
+      },
+      {
+        "code": "CD26DCN10",
+        "subject": "Mạch Điện",
+        "teacher": "Võ Văn Thuận",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          9
+        ],
+        "color": "orange",
+        "id": "cd26dcn4-3"
       },
       {
         "code": "CD26DCN13",
@@ -22633,7 +29867,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "orange",
-        "id": "cd26dcn4-3"
+        "id": "cd26dcn4-4"
       },
       {
         "code": "CD26DCN13",
@@ -22650,7 +29884,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn4-4"
+        "id": "cd26dcn4-5"
       },
       {
         "code": "CD26MC03",
@@ -22667,7 +29901,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn4-5"
+        "id": "cd26dcn4-6"
       },
       {
         "code": "CD26MC03",
@@ -22687,7 +29921,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dcn4-6"
+        "id": "cd26dcn4-7"
       },
       {
         "code": "CD26DCN13",
@@ -22703,7 +29937,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dcn4-7"
+        "id": "cd26dcn4-8"
       },
       {
         "code": "CD26DCN12",
@@ -22730,7 +29964,7 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "emerald",
-        "id": "cd26dcn4-8"
+        "id": "cd26dcn4-9"
       },
       {
         "code": "CD26DCN12",
@@ -22747,7 +29981,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26dcn4-9"
+        "id": "cd26dcn4-10"
       },
       {
         "code": "CD26DCN12",
@@ -22763,7 +29997,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26dcn4-10"
+        "id": "cd26dcn4-11"
       },
       {
         "code": "CD26DCN11",
@@ -22787,7 +30021,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26dcn4-11"
+        "id": "cd26dcn4-12"
       },
       {
         "code": "CD26DCN15",
@@ -22807,7 +30041,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26dcn4-12"
+        "id": "cd26dcn4-13"
       },
       {
         "code": "CD26DCN11",
@@ -22823,7 +30057,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26dcn4-13"
+        "id": "cd26dcn4-14"
       },
       {
         "code": "CD26DCN15",
@@ -22854,7 +30088,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26dcn4-14"
+        "id": "cd26dcn4-15"
       },
       {
         "code": "SHL",
@@ -22885,7 +30119,50 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26dcn4-15"
+        "id": "cd26dcn4-16"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn4-17"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Thu Ngà-Xuân Khoát .",
+        "dow": 6,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dcn4-18"
       },
       {
         "code": "CD26DCN09",
@@ -22909,7 +30186,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn4-16"
+        "id": "cd26dcn4-19"
       },
       {
         "code": "CD26DCN09",
@@ -22925,7 +30202,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "orange",
-        "id": "cd26dcn4-17"
+        "id": "cd26dcn4-20"
       },
       {
         "code": "CD26MC03",
@@ -22957,7 +30234,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dcn4-18"
+        "id": "cd26dcn4-21"
       },
       {
         "code": "CD26DCN15",
@@ -22976,7 +30253,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26dcn4-19"
+        "id": "cd26dcn4-22"
       },
       {
         "code": "CD26DCN15",
@@ -22996,7 +30273,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "cd26dcn4-20"
+        "id": "cd26dcn4-23"
       }
     ]
   },
@@ -23035,7 +30312,7 @@ const ALL_CLASSES_DATABASE =
       {
         "code": "T26DKTD10",
         "subject": "Vẽ điện",
-        "teacher": "Đào Danh Tài",
+        "teacher": "T.H.Như-Đ.D.Tài .",
         "dow": 2,
         "periods": [
           1,
@@ -23075,7 +30352,7 @@ const ALL_CLASSES_DATABASE =
       {
         "code": "T26DKTD10",
         "subject": "Vẽ điện",
-        "teacher": "Đào Danh Tài",
+        "teacher": "T.H.Như-Đ.D.Tài .",
         "dow": 2,
         "periods": [
           5
@@ -23087,6 +30364,49 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "cd26dktd-4"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.209",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dktd-5"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 2,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dktd-6"
       },
       {
         "code": "T26DKTD15",
@@ -23117,7 +30437,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26dktd-5"
+        "id": "cd26dktd-7"
       },
       {
         "code": "T26DKTD15",
@@ -23133,7 +30453,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dktd-6"
+        "id": "cd26dktd-8"
       },
       {
         "code": "T26DKTD15",
@@ -23151,7 +30471,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dktd-7"
+        "id": "cd26dktd-9"
       },
       {
         "code": "CD26MC03",
@@ -23185,7 +30505,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26dktd-8"
+        "id": "cd26dktd-10"
       },
       {
         "code": "SHL",
@@ -23216,7 +30536,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26dktd-9"
+        "id": "cd26dktd-11"
       },
       {
         "code": "T26DKTD14",
@@ -23243,7 +30563,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "emerald",
-        "id": "cd26dktd-10"
+        "id": "cd26dktd-12"
       },
       {
         "code": "T26DKTD14",
@@ -23260,7 +30580,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dktd-11"
+        "id": "cd26dktd-13"
       },
       {
         "code": "T26DKTD14",
@@ -23276,7 +30596,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "emerald",
-        "id": "cd26dktd-12"
+        "id": "cd26dktd-14"
       },
       {
         "code": "T26DKTD09",
@@ -23303,7 +30623,7 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "orange",
-        "id": "cd26dktd-13"
+        "id": "cd26dktd-15"
       },
       {
         "code": "T26DKTD09",
@@ -23320,24 +30640,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dktd-14"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Phạm T. T Bình",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
-        "id": "cd26dktd-15"
+        "id": "cd26dktd-16"
       },
       {
         "code": "CD26MC03",
@@ -23355,7 +30658,24 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dktd-16"
+        "id": "cd26dktd-17"
+      },
+      {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Phạm T. T Bình",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26dktd-18"
       },
       {
         "code": "T26DKTD09",
@@ -23371,7 +30691,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "orange",
-        "id": "cd26dktd-17"
+        "id": "cd26dktd-19"
       },
       {
         "code": "T26DKTD15",
@@ -23395,7 +30715,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26dktd-18"
+        "id": "cd26dktd-20"
       }
     ]
   },
@@ -23407,6 +30727,23 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 19,
     "schedule": [
+      {
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          19
+        ],
+        "color": "orange",
+        "id": "cd26han-1"
+      },
       {
         "code": "CD26CTCK09",
         "subject": "Kỹ thuật an toàn và bảo hộ lao động",
@@ -23429,7 +30766,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "cd26han-1"
+        "id": "cd26han-2"
       },
       {
         "code": "CD26HAN11",
@@ -23451,23 +30788,6 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "cd26han-2"
-      },
-      {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
-        "dow": 2,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          19
-        ],
-        "color": "orange",
         "id": "cd26han-3"
       },
       {
@@ -23740,6 +31060,49 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "cd26han-14"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26han-15"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 7,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26han-16"
       }
     ]
   },
@@ -23842,31 +31205,15 @@ const ALL_CLASSES_DATABASE =
         "room": "1X3.HAN",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          17
-        ],
-        "color": "teal",
-        "id": "cd26hanlt-5"
-      },
-      {
-        "code": "CDLTHAN08_20\n26",
-        "subject": "Hàn MIG/MAG",
-        "teacher": "Trần Ngọc Thủy",
-        "dow": 4,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1X3.HAN",
-        "weeks": [
+          17,
           18
         ],
         "color": "teal",
-        "id": "cd26hanlt-6"
+        "id": "cd26hanlt-5"
       },
       {
         "code": "CDLTHAN08_20\n26",
@@ -23887,6 +31234,24 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "teal",
+        "id": "cd26hanlt-6"
+      },
+      {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
         "id": "cd26hanlt-7"
       },
       {
@@ -23914,6 +31279,22 @@ const ALL_CLASSES_DATABASE =
         "code": "CDLTHAN08_20\n26",
         "subject": "Hàn MIG/MAG",
         "teacher": "Trần Ngọc Thủy",
+        "dow": 5,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "1X3.HAN",
+        "weeks": [
+          18
+        ],
+        "color": "teal",
+        "id": "cd26hanlt-9"
+      },
+      {
+        "code": "CDLTHAN08_20\n26",
+        "subject": "Hàn MIG/MAG",
+        "teacher": "Trần Ngọc Thủy",
         "dow": 6,
         "periods": [
           1,
@@ -23929,7 +31310,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "cd26hanlt-9"
+        "id": "cd26hanlt-10"
       },
       {
         "code": "CDLTHAN08_20\n26",
@@ -23949,7 +31330,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "cd26hanlt-10"
+        "id": "cd26hanlt-11"
       },
       {
         "code": "CDLTMH06",
@@ -23965,15 +31346,15 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           10,
-          11,
-          12,
           13,
           14,
           15,
-          16
+          16,
+          18,
+          19
         ],
         "color": "orange",
-        "id": "cd26hanlt-11"
+        "id": "cd26hanlt-12"
       },
       {
         "code": "CDLTMH01",
@@ -23989,22 +31370,6 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           20
-        ],
-        "color": "orange",
-        "id": "cd26hanlt-12"
-      },
-      {
-        "code": "CDLTMH06",
-        "subject": "Tiếng anh",
-        "teacher": "Nguyễn Thị Lan",
-        "dow": 6,
-        "periods": [
-          13,
-          14
-        ],
-        "room": "P.G.MEET",
-        "weeks": [
-          18
         ],
         "color": "orange",
         "id": "cd26hanlt-13"
@@ -24067,6 +31432,22 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26hanlt-16"
       },
       {
+        "code": "CDLTMH06",
+        "subject": "Tiếng anh",
+        "teacher": "Nguyễn Thị Lan",
+        "dow": 7,
+        "periods": [
+          8,
+          9
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26hanlt-17"
+      },
+      {
         "code": "CDLTMH01",
         "subject": "Giáo dục chính trị",
         "teacher": "Nguyễn T.Hồng Vũ",
@@ -24081,7 +31462,6 @@ const ALL_CLASSES_DATABASE =
         "weeks": [
           10,
           11,
-          12,
           13,
           14,
           15,
@@ -24091,7 +31471,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "orange",
-        "id": "cd26hanlt-17"
+        "id": "cd26hanlt-18"
       },
       {
         "code": "CDLTHAN07_20\n26",
@@ -24104,7 +31484,7 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -24113,7 +31493,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26hanlt-18"
+        "id": "cd26hanlt-19"
       },
       {
         "code": "CDLTHAN07_20\n26",
@@ -24127,12 +31507,12 @@ const ALL_CLASSES_DATABASE =
           4,
           5
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           15
         ],
         "color": "violet",
-        "id": "cd26hanlt-19"
+        "id": "cd26hanlt-20"
       },
       {
         "code": "CDLTHAN07_20\n26",
@@ -24145,7 +31525,7 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.401(HT)",
+        "room": "P.G.MEET",
         "weeks": [
           10,
           11,
@@ -24154,7 +31534,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "violet",
-        "id": "cd26hanlt-20"
+        "id": "cd26hanlt-21"
       },
       {
         "code": "SHL",
@@ -24178,7 +31558,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26hanlt-21"
+        "id": "cd26hanlt-22"
       }
     ]
   },
@@ -24238,9 +31618,9 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn T.Hồng Vũ",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3
         ],
         "room": "P.G.MEET",
         "weeks": [
@@ -24507,56 +31887,47 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ktml-15"
       },
       {
-        "code": "TC17DTC03",
-        "subject": "Kỹ thuật gia công và kết nối ống đồng",
-        "teacher": "Nguyễn Trọng Công",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16,
-          17,
-          18
-        ],
-        "color": "violet",
-        "id": "cd26ktml-16"
-      },
-      {
-        "code": "TC17DTC03",
-        "subject": "Kỹ thuật gia công và kết nối ống đồng",
-        "teacher": "Nguyễn Trọng Công",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
         "dow": 5,
         "periods": [
           6,
           7,
           8
         ],
-        "room": "P.ONLINE",
+        "room": "1C.202",
         "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
           19
         ],
-        "color": "violet",
-        "id": "cd26ktml-17"
+        "color": "orange",
+        "id": "cd26ktml-16"
       },
       {
-        "code": "CD26KTML11",
-        "subject": "Cơ sở kỹ thuật nhiệt - lạnh và điều hoà không khí",
-        "teacher": "Bùi Văn Vinh",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
         "dow": 5,
         "periods": [
+          9,
           10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
         ],
         "color": "orange",
-        "id": "cd26ktml-18"
+        "id": "cd26ktml-17"
       },
       {
         "code": "CD26KTML13",
@@ -24575,6 +31946,21 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "orange",
+        "id": "cd26ktml-18"
+      },
+      {
+        "code": "TC26KTML12",
+        "subject": "Cơ sở kỹ thuật điện",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "rose",
         "id": "cd26ktml-19"
       },
       {
@@ -24700,19 +32086,56 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ktml-24"
       },
       {
-        "code": "TC26KTML12",
-        "subject": "Cơ sở kỹ thuật điện",
-        "teacher": "Vòng Quốc Bảo",
+        "code": "CD26KTML11",
+        "subject": "Cơ sở kỹ thuật nhiệt - lạnh và điều hoà không khí",
+        "teacher": "Bùi Văn Vinh",
         "dow": 7,
         "periods": [
-          6
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          18
         ],
-        "color": "rose",
+        "color": "orange",
         "id": "cd26ktml-25"
+      },
+      {
+        "code": "TC17DTC03",
+        "subject": "Kỹ thuật gia công và kết nối ống đồng",
+        "teacher": "Nguyễn Trọng Công",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "cd26ktml-26"
+      },
+      {
+        "code": "TC17DTC03",
+        "subject": "Kỹ thuật gia công và kết nối ống đồng",
+        "teacher": "Nguyễn Trọng Công",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16,
+          17,
+          18
+        ],
+        "color": "violet",
+        "id": "cd26ktml-27"
       },
       {
         "code": "CD26KTML09",
@@ -24733,7 +32156,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "orange",
-        "id": "cd26ktml-26"
+        "id": "cd26ktml-28"
       }
     ]
   },
@@ -24796,6 +32219,24 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26ktmllt-2"
       },
       {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26ktmllt-3"
+      },
+      {
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "teacher": "Nguyễn Thị ái Nhi",
@@ -24809,30 +32250,28 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26ktmllt-3"
+        "id": "cd26ktmllt-4"
       },
       {
-        "code": "CDLTKTML07_2\n026",
-        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
-        "teacher": "Đỗ Hồng Kiên",
+        "code": "CDLTMH05",
+        "subject": "Tin học",
+        "teacher": "Phan Hữu Phước",
         "dow": 3,
         "periods": [
-          11,
-          12,
           13,
           14
         ],
-        "room": "1X7.101(X.ĐL)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          20
+          19
         ],
-        "color": "rose",
-        "id": "cd26ktmllt-4"
+        "color": "emerald",
+        "id": "cd26ktmllt-5"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -24843,11 +32282,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
-          13
+          13,
+          14
         ],
         "color": "blue",
-        "id": "cd26ktmllt-5"
+        "id": "cd26ktmllt-6"
       },
       {
         "code": "CDLTMH01",
@@ -24862,16 +32301,15 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "cd26ktmllt-6"
+        "id": "cd26ktmllt-7"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -24880,10 +32318,10 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          14
+          15
         ],
         "color": "blue",
-        "id": "cd26ktmllt-7"
+        "id": "cd26ktmllt-8"
       },
       {
         "code": "CDLTKTML08_2\n026",
@@ -24901,7 +32339,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "cd26ktmllt-8"
+        "id": "cd26ktmllt-9"
+      },
+      {
+        "code": "CDLTKTML09_2\n026",
+        "subject": "Máy điện",
+        "teacher": "Võ Văn Giang",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X6.102(X.MĐ)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "cd26ktmllt-10"
       },
       {
         "code": "CDLTMH01",
@@ -24917,35 +32373,53 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "cd26ktmllt-9"
+        "id": "cd26ktmllt-11"
       },
       {
         "code": "CDLTKTML07_2\n026",
         "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
         "teacher": "Đỗ Hồng Kiên",
-        "dow": 5,
+        "dow": 6,
         "periods": [
-          11,
-          12,
-          13,
-          14
+          1,
+          2,
+          3,
+          4
         ],
         "room": "1X7.101(X.ĐL)",
         "weeks": [
           20
         ],
         "color": "rose",
-        "id": "cd26ktmllt-10"
+        "id": "cd26ktmllt-12"
+      },
+      {
+        "code": "CDLTKTML07_2\n026",
+        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
+        "teacher": "Đỗ Hồng Kiên",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1X7.101(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "cd26ktmllt-13"
       },
       {
         "code": "CDLTKTML10_2\n026",
@@ -24960,35 +32434,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "1X7.103(X.ĐL)",
         "weeks": [
-          11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
-        ],
-        "color": "teal",
-        "id": "cd26ktmllt-11"
-      },
-      {
-        "code": "CDLTKTML08_2\n026",
-        "subject": "Điện tử ứng dụng trong hệ thống lạnh",
-        "teacher": "Bùi Văn Vinh",
-        "dow": 6,
-        "periods": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "room": "1X7.204(X.ĐL)",
-        "weeks": [
+          19,
           20
         ],
-        "color": "blue",
-        "id": "cd26ktmllt-12"
+        "color": "teal",
+        "id": "cd26ktmllt-14"
       },
       {
         "code": "CDLTKTML09_2\n026",
@@ -25004,7 +32459,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1X6.102(X.MĐ)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -25012,7 +32466,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd26ktmllt-13"
+        "id": "cd26ktmllt-15"
       },
       {
         "code": "CDLTKTML09_2\n026",
@@ -25028,7 +32482,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "blue",
-        "id": "cd26ktmllt-14"
+        "id": "cd26ktmllt-16"
       },
       {
         "code": "CDLTKTML10_2\n026",
@@ -25046,7 +32500,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26ktmllt-15"
+        "id": "cd26ktmllt-17"
       },
       {
         "code": "SHL",
@@ -25071,7 +32525,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26ktmllt-16"
+        "id": "cd26ktmllt-18"
       },
       {
         "code": "CDLTKTML07_2\n026",
@@ -25087,7 +32541,6 @@ const ALL_CLASSES_DATABASE =
         "room": "1X7.101(X.ĐL)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
@@ -25097,7 +32550,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26ktmllt-17"
+        "id": "cd26ktmllt-19"
       },
       {
         "code": "CDLTMH05",
@@ -25113,31 +32566,33 @@ const ALL_CLASSES_DATABASE =
         "room": "1A.307(LAB3)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
-        ],
-        "color": "emerald",
-        "id": "cd26ktmllt-18"
-      },
-      {
-        "code": "CDLTMH05",
-        "subject": "Tin học",
-        "teacher": "Phan Hữu Phước",
-        "dow": 7,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "1A.307(LAB3)",
-        "weeks": [
+          18,
           19
         ],
         "color": "emerald",
-        "id": "cd26ktmllt-19"
+        "id": "cd26ktmllt-20"
+      },
+      {
+        "code": "CDLTKTML07_2\n026",
+        "subject": "Bảo vệ môi trường và sử dụng năng lượng hiệu quả (*)",
+        "teacher": "Đỗ Hồng Kiên",
+        "dow": 7,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.101(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "cd26ktmllt-21"
       },
       {
         "code": "CDLTKTML11_2\n026",
@@ -25162,7 +32617,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26ktmllt-20"
+        "id": "cd26ktmllt-22"
       },
       {
         "code": "CDLTKTML10_2\n026",
@@ -25180,7 +32635,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26ktmllt-21"
+        "id": "cd26ktmllt-23"
       },
       {
         "code": "CDLTKTML11_2\n026",
@@ -25201,10 +32656,11 @@ const ALL_CLASSES_DATABASE =
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "orange",
-        "id": "cd26ktmllt-22"
+        "id": "cd26ktmllt-24"
       },
       {
         "code": "CDLTKTML10_2\n026",
@@ -25223,7 +32679,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "cd26ktmllt-23"
+        "id": "cd26ktmllt-25"
+      },
+      {
+        "code": "CDLTKTML08_2\n026",
+        "subject": "Điện tử ứng dụng trong hệ thống lạnh",
+        "teacher": "Bùi Văn Vinh",
+        "dow": 8,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X7.204(X.ĐL)",
+        "weeks": [
+          20
+        ],
+        "color": "blue",
+        "id": "cd26ktmllt-26"
       }
     ]
   },
@@ -25261,6 +32735,27 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26log-1"
       },
       {
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "teacher": "Bùi Thị Thu Ngà",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "blue",
+        "id": "cd26log-2"
+      },
+      {
         "code": "TC26MC09",
         "subject": "Quản trị học",
         "teacher": "Nguyễn Thị Thu Hà",
@@ -25284,7 +32779,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "emerald",
-        "id": "cd26log-2"
+        "id": "cd26log-3"
       },
       {
         "code": "CD26LGT16",
@@ -25301,7 +32796,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26log-3"
+        "id": "cd26log-4"
       },
       {
         "code": "CD26LGT16",
@@ -25323,7 +32818,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26log-4"
+        "id": "cd26log-5"
       },
       {
         "code": "CD26MC03",
@@ -25356,7 +32851,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26log-5"
+        "id": "cd26log-6"
       },
       {
         "code": "TC26LGT10",
@@ -25382,7 +32877,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "rose",
-        "id": "cd26log-6"
+        "id": "cd26log-7"
       },
       {
         "code": "CD26MC03",
@@ -25399,7 +32894,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26log-7"
+        "id": "cd26log-8"
       },
       {
         "code": "TC15QTM24",
@@ -25425,7 +32920,7 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "violet",
-        "id": "cd26log-8"
+        "id": "cd26log-9"
       },
       {
         "code": "CD26LGT13",
@@ -25447,7 +32942,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "cd26log-9"
+        "id": "cd26log-10"
       },
       {
         "code": "SHL",
@@ -25478,33 +32973,12 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26log-10"
-      },
-      {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "teacher": "Bùi Thị Thu Ngà",
-        "dow": 5,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "2A.401(HT)",
-        "weeks": [
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "blue",
         "id": "cd26log-11"
       },
       {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "teacher": "Bùi Thị Thu Ngà",
+        "code": "CD26MC03",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
         "dow": 5,
         "periods": [
           6,
@@ -25512,11 +32986,12 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "P.G.MEET",
         "weeks": [
+          16,
           18
         ],
-        "color": "blue",
+        "color": "orange",
         "id": "cd26log-12"
       },
       {
@@ -25564,9 +33039,9 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26log-14"
       },
       {
-        "code": "CD26MC03",
-        "subject": "Giáo dục chính trị",
-        "teacher": "Nguyễn T.Hồng Vũ",
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "teacher": "Bùi Thị Thu Ngà",
         "dow": 6,
         "periods": [
           1,
@@ -25574,31 +33049,12 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "P.G.MEET",
-        "weeks": [
-          16,
-          18
-        ],
-        "color": "orange",
-        "id": "cd26log-15"
-      },
-      {
-        "code": "TC26LGT10",
-        "subject": "Nhập môn Logistics",
-        "teacher": "Vũ Thị Mai",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          18
         ],
-        "color": "rose",
-        "id": "cd26log-16"
+        "color": "blue",
+        "id": "cd26log-15"
       },
       {
         "code": "TC26LGT10",
@@ -25615,6 +33071,24 @@ const ALL_CLASSES_DATABASE =
         "room": "P.ONLINE",
         "weeks": [
           18
+        ],
+        "color": "rose",
+        "id": "cd26log-16"
+      },
+      {
+        "code": "TC26LGT10",
+        "subject": "Nhập môn Logistics",
+        "teacher": "Vũ Thị Mai",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          17
         ],
         "color": "rose",
         "id": "cd26log-17"
@@ -25657,6 +33131,47 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26log-19"
       },
       {
+        "code": "CD26LGT13",
+        "subject": "Marketing dịch vụ",
+        "teacher": "Bùi Thị Thu Ngà",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "cd26log-20"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.401(HT)",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26log-21"
+      },
+      {
         "code": "TC26MC09",
         "subject": "Quản trị học",
         "teacher": "Nguyễn Thị Thu Hà",
@@ -25672,7 +33187,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "emerald",
-        "id": "cd26log-20"
+        "id": "cd26log-22"
       },
       {
         "code": "TC26MC09",
@@ -25691,7 +33206,7 @@ const ALL_CLASSES_DATABASE =
           11
         ],
         "color": "emerald",
-        "id": "cd26log-21"
+        "id": "cd26log-23"
       },
       {
         "code": "TC26LGT11",
@@ -25710,37 +33225,39 @@ const ALL_CLASSES_DATABASE =
           12
         ],
         "color": "rose",
-        "id": "cd26log-22"
+        "id": "cd26log-24"
       },
       {
-        "code": "CD26LGT13",
-        "subject": "Marketing dịch vụ",
-        "teacher": "Bùi Thị Thu Ngà",
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Vòng Quốc Bảo",
         "dow": 7,
         "periods": [
-          6,
-          7,
-          8,
           9,
           10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
         ],
-        "color": "blue",
-        "id": "cd26log-23"
+        "color": "orange",
+        "id": "cd26log-25"
       },
       {
         "code": "CD26LGT16",
         "subject": "Quản trị Chuỗi cung ứng",
         "teacher": "Nguyễn Thị Hằng",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9
+          1,
+          2,
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -25751,7 +33268,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "orange",
-        "id": "cd26log-24"
+        "id": "cd26log-26"
       }
     ]
   },
@@ -26114,6 +33631,49 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26tkdh-15"
       },
       {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1C.202",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26tkdh-16"
+      },
+      {
+        "code": "CD26MC07",
+        "subject": "Kỹ năng mềm",
+        "teacher": "Ngô Văn Kiếp",
+        "dow": 5,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "color": "orange",
+        "id": "cd26tkdh-17"
+      },
+      {
         "code": "CD26TKDH11",
         "subject": "Mỹ thuật căn bản",
         "teacher": "Hoàng Trần Hồng Nhã",
@@ -26127,7 +33687,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "orange",
-        "id": "cd26tkdh-16"
+        "id": "cd26tkdh-18"
       },
       {
         "code": "CD26TKDH09",
@@ -26145,7 +33705,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26tkdh-17"
+        "id": "cd26tkdh-19"
       },
       {
         "code": "CD26TKDH11",
@@ -26168,7 +33728,7 @@ const ALL_CLASSES_DATABASE =
           10
         ],
         "color": "orange",
-        "id": "cd26tkdh-18"
+        "id": "cd26tkdh-20"
       },
       {
         "code": "CD26TKDH13",
@@ -26189,7 +33749,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "rose",
-        "id": "cd26tkdh-19"
+        "id": "cd26tkdh-21"
       },
       {
         "code": "CD26TKDH09",
@@ -26208,7 +33768,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26tkdh-20"
+        "id": "cd26tkdh-22"
       },
       {
         "code": "CD26MC03",
@@ -26240,7 +33800,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26tkdh-21"
+        "id": "cd26tkdh-23"
       },
       {
         "code": "CD26MC02",
@@ -26256,7 +33816,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26tkdh-22"
+        "id": "cd26tkdh-24"
       },
       {
         "code": "CD26TKDH09",
@@ -26272,7 +33832,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26tkdh-23"
+        "id": "cd26tkdh-25"
       }
     ]
   },
@@ -26310,6 +33870,24 @@ const ALL_CLASSES_DATABASE =
         "id": "cd26tkdhlt-1"
       },
       {
+        "code": "CDLTTKDH08_2\n026",
+        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
+        "teacher": "Lê Viết Huấn",
+        "dow": 2,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "cd26tkdhlt-2"
+      },
+      {
         "code": "CDLTMH06",
         "subject": "Tiếng anh",
         "teacher": "Nguyễn Thị ái Nhi",
@@ -26331,7 +33909,25 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "cd26tkdhlt-2"
+        "id": "cd26tkdhlt-3"
+      },
+      {
+        "code": "CDLTMH01",
+        "subject": "Giáo dục chính trị",
+        "teacher": "Nguyễn T.Hồng Vũ",
+        "dow": 3,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "P.G.MEET",
+        "weeks": [
+          20
+        ],
+        "color": "orange",
+        "id": "cd26tkdhlt-4"
       },
       {
         "code": "CDLTMH06",
@@ -26347,12 +33943,12 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "cd26tkdhlt-3"
+        "id": "cd26tkdhlt-5"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -26363,11 +33959,11 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
-          13
+          13,
+          14
         ],
         "color": "blue",
-        "id": "cd26tkdhlt-4"
+        "id": "cd26tkdhlt-6"
       },
       {
         "code": "CDLTMH01",
@@ -26382,16 +33978,15 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          18,
-          19
+          18
         ],
         "color": "orange",
-        "id": "cd26tkdhlt-5"
+        "id": "cd26tkdhlt-7"
       },
       {
         "code": "CDLTMH02",
         "subject": "Pháp luật",
-        "teacher": "Lê Trung Châu",
+        "teacher": "Trần Quốc Tuấn",
         "dow": 4,
         "periods": [
           11,
@@ -26400,10 +33995,28 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "P.G.MEET",
         "weeks": [
-          14
+          15
         ],
         "color": "blue",
-        "id": "cd26tkdhlt-6"
+        "id": "cd26tkdhlt-8"
+      },
+      {
+        "code": "CDLTTKDH08_2\n026",
+        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
+        "teacher": "Lê Viết Huấn",
+        "dow": 4,
+        "periods": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "room": "1X8.204.T",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "cd26tkdhlt-9"
       },
       {
         "code": "CDLTMH01",
@@ -26419,17 +34032,17 @@ const ALL_CLASSES_DATABASE =
         "room": "P.G.MEET",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           17,
           18,
-          19
+          19,
+          20
         ],
         "color": "orange",
-        "id": "cd26tkdhlt-7"
+        "id": "cd26tkdhlt-10"
       },
       {
         "code": "CDLTTKDH07_2\n026",
@@ -26444,16 +34057,16 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2B.203(LAB2)",
         "weeks": [
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
+          19,
+          20
         ],
         "color": "blue",
-        "id": "cd26tkdhlt-8"
+        "id": "cd26tkdhlt-11"
       },
       {
         "code": "CDLTTKDH10_2\n026",
@@ -26469,34 +34082,16 @@ const ALL_CLASSES_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
-        ],
-        "color": "blue",
-        "id": "cd26tkdhlt-9"
-      },
-      {
-        "code": "CDLTTKDH08_2\n026",
-        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
-        "teacher": "Lê Viết Huấn",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
+          19,
           20
         ],
-        "color": "rose",
-        "id": "cd26tkdhlt-10"
+        "color": "blue",
+        "id": "cd26tkdhlt-12"
       },
       {
         "code": "SHL",
@@ -26521,7 +34116,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26tkdhlt-11"
+        "id": "cd26tkdhlt-13"
       },
       {
         "code": "CDLTTKDH10_2\n026",
@@ -26537,34 +34132,16 @@ const ALL_CLASSES_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
           18,
-          19
-        ],
-        "color": "blue",
-        "id": "cd26tkdhlt-12"
-      },
-      {
-        "code": "CDLTTKDH08_2\n026",
-        "subject": "Xử lý và chỉnh sửa ảnh chuyên nghiệp",
-        "teacher": "Lê Viết Huấn",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "room": "1X8.204.T",
-        "weeks": [
+          19,
           20
         ],
-        "color": "rose",
-        "id": "cd26tkdhlt-13"
+        "color": "blue",
+        "id": "cd26tkdhlt-14"
       },
       {
         "code": "CDLTTKDH10_2\n026",
@@ -26580,15 +34157,15 @@ const ALL_CLASSES_DATABASE =
         "room": "2B.203(LAB2)",
         "weeks": [
           11,
-          12,
           13,
           14,
           15,
           16,
-          18
+          18,
+          19
         ],
         "color": "blue",
-        "id": "cd26tkdhlt-14"
+        "id": "cd26tkdhlt-15"
       },
       {
         "code": "CDLTTKDH10_2\n026",
@@ -26602,10 +34179,10 @@ const ALL_CLASSES_DATABASE =
         ],
         "room": "2B.203(LAB2)",
         "weeks": [
-          19
+          20
         ],
         "color": "blue",
-        "id": "cd26tkdhlt-15"
+        "id": "cd26tkdhlt-16"
       },
       {
         "code": "CDLTTKDH08_2\n026",
@@ -26631,7 +34208,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26tkdhlt-16"
+        "id": "cd26tkdhlt-17"
       },
       {
         "code": "CDLTTKDH08_2\n026",
@@ -26656,7 +34233,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "cd26tkdhlt-17"
+        "id": "cd26tkdhlt-18"
       },
       {
         "code": "CDLTTKDH08_2\n026",
@@ -26673,7 +34250,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "cd26tkdhlt-18"
+        "id": "cd26tkdhlt-19"
       },
       {
         "code": "CDLTMH05",
@@ -26697,7 +34274,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "cd26tkdhlt-19"
+        "id": "cd26tkdhlt-20"
       },
       {
         "code": "CDLTMH05",
@@ -26713,7 +34290,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "cd26tkdhlt-20"
+        "id": "cd26tkdhlt-21"
       }
     ]
   },
@@ -30141,11 +37718,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          15
+          16
         ],
         "color": "teal",
         "id": "t25cbtp-46"
@@ -30159,12 +37737,11 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          16
+          15
         ],
         "color": "teal",
         "id": "t25cbtp-47"
@@ -30235,13 +37812,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
-        "room": "2B.301(CBTP)",
+        "room": "P.ONLINE",
         "weeks": [
-          15
+          16
         ],
         "color": "teal",
         "id": "t25cbtp-51"
@@ -30253,31 +37828,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "teal",
-        "id": "t25cbtp-52"
-      },
-      {
-        "code": "TC25CBTP16",
-        "subject": "Công nghệ chế biến thịt, cá, trứng",
-        "teacher": "Phan Văn Mẫn",
-        "dow": 8,
-        "periods": [
-          6,
           7,
-          8
+          8,
+          9
         ],
         "room": "2B.301(CBTP)",
         "weeks": [
-          14
+          15
         ],
-        "color": "rose",
-        "id": "t25cbtp-53"
+        "color": "teal",
+        "id": "t25cbtp-52"
       },
       {
         "code": "TC25CBTP16",
@@ -30295,6 +37855,23 @@ const ALL_CLASSES_DATABASE =
           10,
           12,
           13
+        ],
+        "color": "rose",
+        "id": "t25cbtp-53"
+      },
+      {
+        "code": "TC25CBTP16",
+        "subject": "Công nghệ chế biến thịt, cá, trứng",
+        "teacher": "Phan Văn Mẫn",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2B.301(CBTP)",
+        "weeks": [
+          14
         ],
         "color": "rose",
         "id": "t25cbtp-54"
@@ -31046,7 +38623,7 @@ const ALL_CLASSES_DATABASE =
           12,
           13
         ],
-        "room": "1X5.101(PMAY)",
+        "room": "P.ONLINE",
         "weeks": [
           6,
           7,
@@ -33103,6 +40680,21 @@ const ALL_CLASSES_DATABASE =
         "id": "t25cgkl1-23"
       },
       {
+        "code": "TC25CGKL14",
+        "subject": "Kỹ thuật an toàn lao động",
+        "teacher": "Lê Tiến Thành",
+        "dow": 4,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "t25cgkl1-24"
+      },
+      {
         "code": "TC25DCN23",
         "subject": "Tin học nâng cao",
         "teacher": "Lê Viết Huấn",
@@ -33135,7 +40727,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "emerald",
-        "id": "t25cgkl1-24"
+        "id": "t25cgkl1-25"
       },
       {
         "code": "TC25MC05",
@@ -33153,7 +40745,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "t25cgkl1-25"
+        "id": "t25cgkl1-26"
       },
       {
         "code": "TC25DCN23",
@@ -33180,7 +40772,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t25cgkl1-26"
+        "id": "t25cgkl1-27"
       },
       {
         "code": "TC25CGKL09",
@@ -33201,7 +40793,7 @@ const ALL_CLASSES_DATABASE =
           4
         ],
         "color": "teal",
-        "id": "t25cgkl1-27"
+        "id": "t25cgkl1-28"
       },
       {
         "code": "TC25CGKL17",
@@ -33231,7 +40823,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "blue",
-        "id": "t25cgkl1-28"
+        "id": "t25cgkl1-29"
       },
       {
         "code": "TC25MC05",
@@ -33249,7 +40841,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "blue",
-        "id": "t25cgkl1-29"
+        "id": "t25cgkl1-30"
       },
       {
         "code": "TC25CGKL21",
@@ -33267,21 +40859,6 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "rose",
-        "id": "t25cgkl1-30"
-      },
-      {
-        "code": "TC25CGKL14",
-        "subject": "Kỹ thuật an toàn lao động",
-        "teacher": "Lê Tiến Thành",
-        "dow": 5,
-        "periods": [
-          1
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "violet",
         "id": "t25cgkl1-31"
       },
       {
@@ -33412,7 +40989,7 @@ const ALL_CLASSES_DATABASE =
           12,
           13
         ],
-        "room": "1X5.101(PMAY)",
+        "room": "P.ONLINE",
         "weeks": [
           6,
           7,
@@ -33581,7 +41158,7 @@ const ALL_CLASSES_DATABASE =
         "room": "1C.202",
         "weeks": [
           10,
-          11,
+          12,
           13,
           14,
           15,
@@ -35296,12 +42873,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1X.ĐIOTO2(EV)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "rose",
         "id": "t25cnot1-18"
@@ -35317,9 +42891,12 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "1X.ĐIOTO2(EV)",
         "weeks": [
-          17
+          13,
+          14,
+          15,
+          16
         ],
         "color": "rose",
         "id": "t25cnot1-19"
@@ -35335,9 +42912,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "t25cnot1-20"
@@ -35353,9 +42930,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "t25cnot1-21"
@@ -35910,9 +43487,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "t25cnot1-46"
@@ -35928,9 +43505,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "t25cnot1-47"
@@ -36118,6 +43695,22 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
+        ],
+        "color": "violet",
+        "id": "t25cnot1-55"
+      },
+      {
+        "code": "TC25CNOT19",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
+        "teacher": "Lê Hồng Bích",
+        "dow": 8,
+        "periods": [
+          6,
           7,
           8,
           9
@@ -36131,22 +43724,6 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "violet",
-        "id": "t25cnot1-55"
-      },
-      {
-        "code": "TC25CNOT19",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
-        "teacher": "Lê Hồng Bích",
-        "dow": 8,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
         ],
         "color": "violet",
         "id": "t25cnot1-56"
@@ -37640,12 +45217,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1X.ĐIOTO2(EV)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "rose",
         "id": "t25cnot3-18"
@@ -37661,9 +45235,12 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "1X.ĐIOTO2(EV)",
         "weeks": [
-          17
+          13,
+          14,
+          15,
+          16
         ],
         "color": "rose",
         "id": "t25cnot3-19"
@@ -37679,9 +45256,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "t25cnot3-20"
@@ -37697,9 +45274,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "t25cnot3-21"
@@ -38254,9 +45831,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.309(LAB5)",
+        "room": "1A.307(LAB3)",
         "weeks": [
-          18
+          19
         ],
         "color": "emerald",
         "id": "t25cnot3-46"
@@ -38272,9 +45849,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1A.307(LAB3)",
+        "room": "1A.309(LAB5)",
         "weeks": [
-          19
+          18
         ],
         "color": "emerald",
         "id": "t25cnot3-47"
@@ -38462,6 +46039,22 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
+        ],
+        "color": "violet",
+        "id": "t25cnot3-55"
+      },
+      {
+        "code": "TC25CNOT19",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
+        "teacher": "Lê Hồng Bích",
+        "dow": 8,
+        "periods": [
+          6,
           7,
           8,
           9
@@ -38475,22 +46068,6 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14
-        ],
-        "color": "violet",
-        "id": "t25cnot3-55"
-      },
-      {
-        "code": "TC25CNOT19",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
-        "teacher": "Lê Hồng Bích",
-        "dow": 8,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
         ],
         "color": "violet",
         "id": "t25cnot3-56"
@@ -38794,12 +46371,15 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "2X3.202(ĐCO)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "t25cnot4-14"
@@ -38813,15 +46393,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "2X3.202(ĐCO)",
         "weeks": [
-          13,
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "t25cnot4-15"
@@ -38915,11 +46492,16 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "2X3.202(ĐCO)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "t25cnot4-20"
@@ -38932,16 +46514,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "2X3.202(ĐCO)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "t25cnot4-21"
@@ -40806,22 +48383,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "violet",
-        "id": "t25cnot5-48"
-      },
-      {
-        "code": "TC25CNOT19",
-        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
-        "teacher": "Cao Huỳnh Minh Hiếu",
-        "dow": 7,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -40835,6 +48396,22 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "violet",
+        "id": "t25cnot5-48"
+      },
+      {
+        "code": "TC25CNOT19",
+        "subject": "Sửa chữa - bảo dưỡng hệ thống truyền lực trên ô tô",
+        "teacher": "Cao Huỳnh Minh Hiếu",
+        "dow": 7,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "violet",
         "id": "t25cnot5-49"
@@ -40973,16 +48550,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 2,
         "periods": [
           1,
-          2,
-          3,
-          4
+          2
         ],
-        "room": "1A.308(LAB4)",
+        "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          18
         ],
         "color": "blue",
         "id": "t25cntt1-4"
@@ -40994,11 +48566,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 2,
         "periods": [
           1,
-          2
+          2,
+          3,
+          4
         ],
-        "room": "P.ONLINE",
+        "room": "1A.308(LAB4)",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16
         ],
         "color": "blue",
         "id": "t25cntt1-5"
@@ -43747,22 +51324,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "emerald",
-        "id": "t25ctck1-37"
-      },
-      {
-        "code": "TC25CTCK16",
-        "subject": "Chế tạo khung nhà công nghiệp",
-        "teacher": "Nguyễn Ngọc Sáng",
-        "dow": 7,
-        "periods": [
-          11,
           12,
           13,
           14
@@ -43777,6 +51338,22 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "emerald",
+        "id": "t25ctck1-37"
+      },
+      {
+        "code": "TC25CTCK16",
+        "subject": "Chế tạo khung nhà công nghiệp",
+        "teacher": "Nguyễn Ngọc Sáng",
+        "dow": 7,
+        "periods": [
+          11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "emerald",
         "id": "t25ctck1-38"
@@ -44797,22 +52374,6 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          15
-        ],
-        "color": "violet",
-        "id": "t25ctck2-41"
-      },
-      {
-        "code": "TC25CTCK13",
-        "subject": "Gia công các chi tiết bằng tay",
-        "teacher": "Nguyễn Ngọc Sáng",
-        "dow": 8,
-        "periods": [
-          6,
           7,
           8,
           9
@@ -44826,6 +52387,22 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14
+        ],
+        "color": "violet",
+        "id": "t25ctck2-41"
+      },
+      {
+        "code": "TC25CTCK13",
+        "subject": "Gia công các chi tiết bằng tay",
+        "teacher": "Nguyễn Ngọc Sáng",
+        "dow": 8,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          15
         ],
         "color": "violet",
         "id": "t25ctck2-42"
@@ -45398,13 +52975,12 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
-        "room": "1X6.102(X.MĐ)",
+        "room": "P.ONLINE",
         "weeks": [
-          4,
-          5,
-          6
+          12
         ],
         "color": "emerald",
         "id": "t25dcn1-26"
@@ -45418,12 +52994,13 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "1X6.102(X.MĐ)",
         "weeks": [
-          12
+          4,
+          5,
+          6
         ],
         "color": "emerald",
         "id": "t25dcn1-27"
@@ -45786,25 +53363,6 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
-        ],
-        "color": "teal",
-        "id": "t25dcn1-42"
-      },
-      {
-        "code": "TC25DCN16",
-        "subject": "Trang bị điện 1",
-        "teacher": "Hà Thị Thu Phương",
-        "dow": 8,
-        "periods": [
-          6,
-          7,
-          8,
           9
         ],
         "room": "P.ONLINE",
@@ -45819,6 +53377,25 @@ const ALL_CLASSES_DATABASE =
           13,
           14,
           15
+        ],
+        "color": "teal",
+        "id": "t25dcn1-42"
+      },
+      {
+        "code": "TC25DCN16",
+        "subject": "Trang bị điện 1",
+        "teacher": "Hà Thị Thu Phương",
+        "dow": 8,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
         ],
         "color": "teal",
         "id": "t25dcn1-43"
@@ -49433,16 +57010,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "1X2.HAN",
         "weeks": [
-          14,
-          15,
-          16,
-          17
+          18
         ],
         "color": "blue",
         "id": "t25han1-34"
@@ -49454,11 +57026,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 5,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "1X2.HAN",
         "weeks": [
-          18
+          14,
+          15,
+          16,
+          17
         ],
         "color": "blue",
         "id": "t25han1-35"
@@ -50061,6 +57638,22 @@ const ALL_CLASSES_DATABASE =
         "dow": 2,
         "periods": [
           11,
+          12
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "t25han2-11"
+      },
+      {
+        "code": "TC25HAN13",
+        "subject": "Hàn hồ quang nâng cao",
+        "teacher": "Hồ Văn Ngữ",
+        "dow": 2,
+        "periods": [
+          11,
           12,
           13,
           14
@@ -50084,22 +57677,6 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           17
-        ],
-        "color": "blue",
-        "id": "t25han2-11"
-      },
-      {
-        "code": "TC25HAN13",
-        "subject": "Hàn hồ quang nâng cao",
-        "teacher": "Hồ Văn Ngữ",
-        "dow": 2,
-        "periods": [
-          11,
-          12
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
         ],
         "color": "blue",
         "id": "t25han2-12"
@@ -51164,15 +58741,9 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "1X7.101(X.ĐL)",
+        "room": "P.ONLINE",
         "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
+          18
         ],
         "color": "blue",
         "id": "t25ktml1-7"
@@ -51188,9 +58759,15 @@ const ALL_CLASSES_DATABASE =
           8,
           9
         ],
-        "room": "P.ONLINE",
+        "room": "1X7.101(X.ĐL)",
         "weeks": [
-          18
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
         ],
         "color": "blue",
         "id": "t25ktml1-8"
@@ -52015,12 +59592,14 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          6
+          2,
+          3,
+          4,
+          5
         ],
         "color": "teal",
         "id": "t25ktml1-44"
@@ -52034,14 +59613,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          2,
-          3,
-          4,
-          5
+          6
         ],
         "color": "teal",
         "id": "t25ktml1-45"
@@ -53284,12 +60861,14 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          6
+          2,
+          3,
+          4,
+          5
         ],
         "color": "teal",
         "id": "t25ktml2-50"
@@ -53303,14 +60882,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          2,
-          3,
-          4,
-          5
+          6
         ],
         "color": "teal",
         "id": "t25ktml2-51"
@@ -56348,16 +63925,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           1,
-          2,
-          3,
-          4
+          2
         ],
         "room": "P.ONLINE",
         "weeks": [
-          5,
-          6,
-          7,
-          8
+          9
         ],
         "color": "emerald",
         "id": "t25tkdh1-40"
@@ -56369,11 +63941,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 8,
         "periods": [
           1,
-          2
+          2,
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          9
+          5,
+          6,
+          7,
+          8
         ],
         "color": "emerald",
         "id": "t25tkdh1-41"
@@ -57261,11 +64838,16 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7
+          7,
+          8,
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          13,
+          14,
+          15,
+          16
         ],
         "color": "emerald",
         "id": "t25tkdh2-37"
@@ -57277,16 +64859,11 @@ const ALL_CLASSES_DATABASE =
         "dow": 7,
         "periods": [
           6,
-          7,
-          8,
-          9
+          7
         ],
         "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15,
-          16
+          18
         ],
         "color": "emerald",
         "id": "t25tkdh2-38"
@@ -61392,6 +68969,36 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cbma1-voc-1"
       },
       {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cbma1-vh-1"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cbma1-vh-2"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Quang Cường",
@@ -61415,7 +69022,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cbma1-vh-1"
+        "id": "t26cbma1-vh-3"
       },
       {
         "code": "TC26CBMA10",
@@ -61484,7 +69091,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cbma1-vh-2"
+        "id": "t26cbma1-vh-4"
       },
       {
         "code": "SHL",
@@ -61563,6 +69170,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cbma1-voc-6"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cbma1-vh-5"
+      },
+      {
         "code": "T26VH05",
         "subject": "Hóa học",
         "teacher": "Hồ Ngọc Lệ Thanh",
@@ -61587,7 +69212,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26cbma1-vh-3"
+        "id": "t26cbma1-vh-6"
       },
       {
         "code": "T26VH05",
@@ -61613,7 +69238,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26cbma1-vh-4"
+        "id": "t26cbma1-vh-7"
       },
       {
         "code": "TC26CBMA12",
@@ -61662,6 +69287,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cbma1-voc-8"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cbma1-vh-8"
+      },
+      {
         "code": "TC26CBMA12",
         "subject": "Thương phẩm & an toàn thực phẩm",
         "teacher": "Phan Văn Mẫn",
@@ -61707,7 +69350,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cbma1-vh-5"
+        "id": "t26cbma1-vh-9"
       },
       {
         "code": "T26VH02",
@@ -61738,7 +69381,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cbma1-vh-6"
+        "id": "t26cbma1-vh-10"
       },
       {
         "code": "T26VH02",
@@ -61756,7 +69399,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26cbma1-vh-7"
+        "id": "t26cbma1-vh-11"
       },
       {
         "code": "TC26CBMA10",
@@ -61801,7 +69444,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cbma1-vh-8"
+        "id": "t26cbma1-vh-12"
       },
       {
         "code": "T26VH01",
@@ -61830,7 +69473,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cbma1-vh-9"
+        "id": "t26cbma1-vh-13"
       },
       {
         "code": "TC26MC04",
@@ -61885,7 +69528,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26cbma1-vh-10"
+        "id": "t26cbma1-vh-14"
       },
       {
         "code": "TC26MC06",
@@ -61957,6 +69600,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Lê Thị Ngọc Nhi",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cbma2-vh-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -61980,7 +69641,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cbma2-vh-1"
+        "id": "t26cbma2-vh-2"
       },
       {
         "code": "T26VH01",
@@ -62010,7 +69671,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-2"
+        "id": "t26cbma2-vh-3"
       },
       {
         "code": "TC26CBMA10",
@@ -62073,6 +69734,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cbma2-voc-4"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cbma2-vh-4"
+      },
+      {
         "code": "T26VH05",
         "subject": "Hóa học",
         "teacher": "Hồ Ngọc Lệ Thanh",
@@ -62097,7 +69776,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cbma2-vh-3"
+        "id": "t26cbma2-vh-5"
       },
       {
         "code": "T26VH01",
@@ -62115,7 +69794,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-4"
+        "id": "t26cbma2-vh-6"
       },
       {
         "code": "T26VH01",
@@ -62131,7 +69810,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-5"
+        "id": "t26cbma2-vh-7"
       },
       {
         "code": "T26VH02",
@@ -62148,7 +69827,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cbma2-vh-6"
+        "id": "t26cbma2-vh-8"
+      },
+      {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cbma2-vh-9"
       },
       {
         "code": "T26VH03",
@@ -62174,7 +69868,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-7"
+        "id": "t26cbma2-vh-10"
       },
       {
         "code": "T26VH02",
@@ -62191,7 +69885,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26cbma2-vh-8"
+        "id": "t26cbma2-vh-11"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cbma2-vh-12"
       },
       {
         "code": "TC26CBMA15",
@@ -62254,7 +69963,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-9"
+        "id": "t26cbma2-vh-13"
       },
       {
         "code": "TC26MC04",
@@ -62299,7 +70008,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cbma2-vh-10"
+        "id": "t26cbma2-vh-14"
       },
       {
         "code": "SHL",
@@ -62457,7 +70166,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cbma2-vh-11"
+        "id": "t26cbma2-vh-15"
       },
       {
         "code": "T26VH02",
@@ -62486,7 +70195,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cbma2-vh-12"
+        "id": "t26cbma2-vh-16"
       },
       {
         "code": "TC26CBMA15",
@@ -62527,11 +70236,14 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8
+          8,
+          9
         ],
-        "room": "P.ONLINE",
+        "room": "2B.101(CBMA)",
         "weeks": [
-          19
+          15,
+          16,
+          18
         ],
         "color": "teal",
         "id": "t26cbma2-voc-15"
@@ -62544,14 +70256,11 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           6,
           7,
-          8,
-          9
+          8
         ],
-        "room": "2B.101(CBMA)",
+        "room": "P.ONLINE",
         "weeks": [
-          15,
-          16,
-          18
+          19
         ],
         "color": "teal",
         "id": "t26cbma2-voc-16"
@@ -62613,6 +70322,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cdt2-voc-2"
       },
       {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "teacher": "Trương Thiện Quân",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2.HTC2",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "t26cdt2-voc-3"
+      },
+      {
         "code": "TC26CDT10",
         "subject": "Dung sai lắp ghép và đo lường kỹ thuật",
         "teacher": "Trần Trường Lam",
@@ -62626,7 +70353,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "blue",
-        "id": "t26cdt2-voc-3"
+        "id": "t26cdt2-voc-4"
+      },
+      {
+        "code": "TC26CDT11",
+        "subject": "Kỹ thuật điện",
+        "teacher": "Trương Thiện Quân",
+        "dow": 2,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "emerald",
+        "id": "t26cdt2-voc-5"
       },
       {
         "code": "T26VH01",
@@ -62690,6 +70432,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cdt2-vh-2"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cdt2-vh-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cdt2-vh-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -62714,7 +70489,22 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt2-vh-3"
+        "id": "t26cdt2-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cdt2-vh-6"
       },
       {
         "code": "T26VH04",
@@ -62740,7 +70530,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cdt2-vh-4"
+        "id": "t26cdt2-vh-7"
       },
       {
         "code": "SHL",
@@ -62772,7 +70562,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "t26cdt2-voc-4"
+        "id": "t26cdt2-voc-6"
       },
       {
         "code": "TC26CDT13",
@@ -62804,7 +70594,7 @@ const ALL_CLASSES_DATABASE =
           17
         ],
         "color": "emerald",
-        "id": "t26cdt2-voc-5"
+        "id": "t26cdt2-voc-7"
       },
       {
         "code": "TC26MC06",
@@ -62830,7 +70620,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "orange",
-        "id": "t26cdt2-voc-6"
+        "id": "t26cdt2-voc-8"
       },
       {
         "code": "TC26CDT09",
@@ -62854,7 +70644,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "t26cdt2-voc-7"
+        "id": "t26cdt2-voc-9"
       },
       {
         "code": "TC26CDT11",
@@ -62877,7 +70667,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "t26cdt2-voc-8"
+        "id": "t26cdt2-voc-10"
       },
       {
         "code": "TC26CDT09",
@@ -62893,7 +70683,7 @@ const ALL_CLASSES_DATABASE =
           9
         ],
         "color": "blue",
-        "id": "t26cdt2-voc-9"
+        "id": "t26cdt2-voc-11"
       },
       {
         "code": "TC26CDT11",
@@ -62908,7 +70698,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "emerald",
-        "id": "t26cdt2-voc-10"
+        "id": "t26cdt2-voc-12"
       },
       {
         "code": "T26VH02",
@@ -62939,7 +70729,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt2-vh-5"
+        "id": "t26cdt2-vh-8"
       },
       {
         "code": "T26VH01",
@@ -62969,7 +70759,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt2-vh-6"
+        "id": "t26cdt2-vh-9"
       },
       {
         "code": "TC26CDT12",
@@ -62997,12 +70787,12 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "teal",
-        "id": "t26cdt2-voc-11"
+        "id": "t26cdt2-voc-13"
       },
       {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "teacher": "Trương Thiện Quân",
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
         "dow": 6,
         "periods": [
           1,
@@ -63010,27 +70800,12 @@ const ALL_CLASSES_DATABASE =
           3,
           4
         ],
-        "room": "2.HTC2",
+        "room": "2A.202",
         "weeks": [
-          19
+          20
         ],
-        "color": "emerald",
-        "id": "t26cdt2-voc-12"
-      },
-      {
-        "code": "TC26CDT11",
-        "subject": "Kỹ thuật điện",
-        "teacher": "Trương Thiện Quân",
-        "dow": 6,
-        "periods": [
-          5
-        ],
-        "room": "2X2.102(PCNC)",
-        "weeks": [
-          19
-        ],
-        "color": "emerald",
-        "id": "t26cdt2-voc-13"
+        "color": "teal",
+        "id": "t26cdt2-vh-10"
       },
       {
         "code": "T26VH04",
@@ -63057,7 +70832,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cdt2-vh-7"
+        "id": "t26cdt2-vh-11"
       },
       {
         "code": "T26VH03",
@@ -63083,7 +70858,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt2-vh-8"
+        "id": "t26cdt2-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -63121,7 +70896,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt2-vh-9"
+        "id": "t26cdt2-vh-13"
       },
       {
         "code": "T26VH02",
@@ -63137,7 +70912,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt2-vh-10"
+        "id": "t26cdt2-vh-14"
       },
       {
         "code": "T26VH02",
@@ -63154,7 +70929,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt2-vh-11"
+        "id": "t26cdt2-vh-15"
       },
       {
         "code": "T26VH01",
@@ -63170,7 +70945,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt2-vh-12"
+        "id": "t26cdt2-vh-16"
       },
       {
         "code": "TC26CDT12",
@@ -63541,6 +71316,21 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cgkl1-voc-9"
       },
       {
+        "code": "TC25CGKL14",
+        "subject": "Kỹ thuật an toàn lao động",
+        "teacher": "Lê Tiến Thành",
+        "dow": 4,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          19
+        ],
+        "color": "violet",
+        "id": "t26cgkl1-voc-10"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Nguyễn Thị Bảo Anh",
@@ -63590,6 +71380,21 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn Quang Cường",
         "dow": 4,
         "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cgkl1-vh-7"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
           9,
           10
         ],
@@ -63608,7 +71413,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl1-vh-7"
+        "id": "t26cgkl1-vh-8"
       },
       {
         "code": "T26VH01",
@@ -63624,7 +71429,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl1-vh-8"
+        "id": "t26cgkl1-vh-9"
       },
       {
         "code": "TC15QTM24",
@@ -63651,21 +71456,6 @@ const ALL_CLASSES_DATABASE =
           13
         ],
         "color": "violet",
-        "id": "t26cgkl1-voc-10"
-      },
-      {
-        "code": "TC25CGKL14",
-        "subject": "Kỹ thuật an toàn lao động",
-        "teacher": "Lê Tiến Thành",
-        "dow": 5,
-        "periods": [
-          1
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          19
-        ],
-        "color": "violet",
         "id": "t26cgkl1-voc-11"
       },
       {
@@ -63686,6 +71476,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "violet",
         "id": "t26cgkl1-voc-12"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cgkl1-vh-10"
       },
       {
         "code": "TC26MC06",
@@ -63791,7 +71599,7 @@ const ALL_CLASSES_DATABASE =
         "room": "1C.202",
         "weeks": [
           10,
-          11,
+          12,
           13,
           14,
           15,
@@ -63801,6 +71609,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "violet",
         "id": "t26cgkl1-voc-17"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cgkl1-vh-11"
       },
       {
         "code": "TC26CGKL15",
@@ -63877,7 +71703,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl1-vh-9"
+        "id": "t26cgkl1-vh-12"
       },
       {
         "code": "T26VH02",
@@ -63894,7 +71720,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl1-vh-10"
+        "id": "t26cgkl1-vh-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cgkl1-vh-14"
       },
       {
         "code": "T26VH04",
@@ -63920,7 +71761,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cgkl1-vh-11"
+        "id": "t26cgkl1-vh-15"
       },
       {
         "code": "T26VH02",
@@ -63936,7 +71777,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl1-vh-12"
+        "id": "t26cgkl1-vh-16"
       },
       {
         "code": "TC26CGKL15",
@@ -64123,6 +71964,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cnot1-vh-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cnot1-vh-2"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Đoàn Hoàng Anh",
@@ -64146,7 +72005,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cnot1-vh-2"
+        "id": "t26cnot1-vh-3"
       },
       {
         "code": "TC26CNOT08",
@@ -64213,7 +72072,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cnot1-vh-3"
+        "id": "t26cnot1-vh-4"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cnot1-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cnot1-vh-6"
       },
       {
         "code": "T26VH04",
@@ -64239,7 +72128,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cnot1-vh-4"
+        "id": "t26cnot1-vh-7"
       },
       {
         "code": "TC26CNOT16",
@@ -64321,7 +72210,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot1-vh-5"
+        "id": "t26cnot1-vh-8"
       },
       {
         "code": "T26VH01",
@@ -64353,7 +72242,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot1-vh-6"
+        "id": "t26cnot1-vh-9"
       },
       {
         "code": "TC26MC04",
@@ -64403,7 +72292,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot1-vh-7"
+        "id": "t26cnot1-vh-10"
       },
       {
         "code": "T26VH02",
@@ -64434,7 +72323,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot1-vh-8"
+        "id": "t26cnot1-vh-11"
       },
       {
         "code": "SHL",
@@ -64497,6 +72386,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cnot1-voc-12"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cnot1-vh-12"
+      },
+      {
         "code": "TC26CNOT14",
         "subject": "Cấu tạo ô tô",
         "teacher": "Huỳnh Minh Tuấn",
@@ -64552,7 +72459,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot1-vh-9"
+        "id": "t26cnot1-vh-13"
       },
       {
         "code": "T26VH01",
@@ -64568,7 +72475,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot1-vh-10"
+        "id": "t26cnot1-vh-14"
       }
     ],
     "campus": "CS1",
@@ -64605,6 +72512,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26cnot2-voc-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cnot2-vh-1"
       },
       {
         "code": "TC26CNOT16",
@@ -64663,7 +72588,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cnot2-vh-1"
+        "id": "t26cnot2-vh-2"
       },
       {
         "code": "T26VH04",
@@ -64689,7 +72614,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cnot2-vh-2"
+        "id": "t26cnot2-vh-3"
       },
       {
         "code": "TC26CNOT08",
@@ -64798,7 +72723,55 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cnot2-vh-3"
+        "id": "t26cnot2-vh-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cnot2-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cnot2-vh-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cnot2-vh-7"
       },
       {
         "code": "T26VH03",
@@ -64824,7 +72797,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cnot2-vh-4"
+        "id": "t26cnot2-vh-8"
       },
       {
         "code": "TC26MC04",
@@ -64874,7 +72847,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot2-vh-5"
+        "id": "t26cnot2-vh-9"
       },
       {
         "code": "T26VH02",
@@ -64906,7 +72879,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot2-vh-6"
+        "id": "t26cnot2-vh-10"
       },
       {
         "code": "SHL",
@@ -65019,7 +72992,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot2-vh-7"
+        "id": "t26cnot2-vh-11"
       },
       {
         "code": "T26VH01",
@@ -65050,7 +73023,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot2-vh-8"
+        "id": "t26cnot2-vh-12"
       },
       {
         "code": "TC26CNOT14",
@@ -65136,7 +73109,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot2-vh-9"
+        "id": "t26cnot2-vh-13"
       },
       {
         "code": "T26VH02",
@@ -65152,7 +73125,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot2-vh-10"
+        "id": "t26cnot2-vh-14"
       }
     ],
     "campus": "CS1",
@@ -65219,7 +73192,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.203",
         "weeks": [
           5,
           6,
@@ -65246,7 +73219,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.204",
         "weeks": [
           20
         ],
@@ -65262,7 +73235,7 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "2A.205",
+        "room": "2A.204",
         "weeks": [
           20
         ],
@@ -65429,6 +73402,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cnot3-voc-6"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cnot3-vh-6"
+      },
+      {
         "code": "SHL",
         "subject": "Sinh hoạt lớp",
         "teacher": "",
@@ -65489,7 +73480,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-6"
+        "id": "t26cnot3-vh-7"
       },
       {
         "code": "T26VH02",
@@ -65519,7 +73510,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cnot3-vh-7"
+        "id": "t26cnot3-vh-8"
       },
       {
         "code": "TC26CNOT08",
@@ -65569,6 +73560,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cnot3-voc-9"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cnot3-vh-9"
+      },
+      {
         "code": "TC26CNOT08",
         "subject": "Kỹ thuật an toàn lao động",
         "teacher": "Huỳnh Minh Tuấn",
@@ -65609,7 +73618,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-8"
+        "id": "t26cnot3-vh-10"
       },
       {
         "code": "T26VH03",
@@ -65628,7 +73637,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-9"
+        "id": "t26cnot3-vh-11"
       },
       {
         "code": "T26VH03",
@@ -65648,7 +73657,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-10"
+        "id": "t26cnot3-vh-12"
       },
       {
         "code": "T26VH04",
@@ -65674,7 +73683,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cnot3-vh-11"
+        "id": "t26cnot3-vh-13"
       },
       {
         "code": "TC26MC06",
@@ -65717,7 +73726,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-12"
+        "id": "t26cnot3-vh-14"
       },
       {
         "code": "T26VH01",
@@ -65733,7 +73742,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-13"
+        "id": "t26cnot3-vh-15"
       },
       {
         "code": "TC26MC04",
@@ -65770,7 +73779,37 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cnot3-vh-14"
+        "id": "t26cnot3-vh-16"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          8
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cnot3-vh-17"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.205",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26cnot3-vh-18"
       }
     ],
     "campus": "CS2",
@@ -65814,6 +73853,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26cntt1-voc-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cntt1-vh-1"
       },
       {
         "code": "TC17DTC09",
@@ -65875,7 +73932,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-1"
+        "id": "t26cntt1-vh-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cntt1-vh-3"
+      },
+      {
+        "code": "T25VH04.1",
+        "subject": "Vật lý.",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cntt1-vh-4"
       },
       {
         "code": "TC17DTC09",
@@ -65951,7 +74038,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-2"
+        "id": "t26cntt1-vh-5"
       },
       {
         "code": "SHL",
@@ -66112,7 +74199,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-3"
+        "id": "t26cntt1-vh-6"
       },
       {
         "code": "T26VH01",
@@ -66143,7 +74230,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-4"
+        "id": "t26cntt1-vh-7"
       },
       {
         "code": "TC26CNTT11",
@@ -66244,7 +74331,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cntt1-vh-5"
+        "id": "t26cntt1-vh-8"
       },
       {
         "code": "T25VH04.1",
@@ -66270,7 +74357,26 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-6"
+        "id": "t26cntt1-vh-9"
+      },
+      {
+        "code": "TC26CNTT11",
+        "subject": "Lập trình cơ bản",
+        "teacher": "Trần T.Thanh Hương",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "1A.308(LAB4)",
+        "weeks": [
+          19
+        ],
+        "color": "blue",
+        "id": "t26cntt1-voc-15"
       },
       {
         "code": "TC26CNTT11",
@@ -66289,25 +74395,6 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           18
-        ],
-        "color": "blue",
-        "id": "t26cntt1-voc-15"
-      },
-      {
-        "code": "TC26CNTT11",
-        "subject": "Lập trình cơ bản",
-        "teacher": "Trần T.Thanh Hương",
-        "dow": 6,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "1A.308(LAB4)",
-        "weeks": [
-          19
         ],
         "color": "blue",
         "id": "t26cntt1-voc-16"
@@ -66378,7 +74465,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-7"
+        "id": "t26cntt1-vh-10"
       },
       {
         "code": "T26VH02",
@@ -66407,7 +74494,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cntt1-vh-8"
+        "id": "t26cntt1-vh-11"
       },
       {
         "code": "TC26CNTT11",
@@ -66431,6 +74518,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cntt1-voc-19"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cntt1-vh-12"
+      },
+      {
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Nguyễn Hải Yến",
@@ -66445,7 +74550,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26cntt1-vh-9"
+        "id": "t26cntt1-vh-13"
       },
       {
         "code": "TC26MC06",
@@ -66489,7 +74594,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26cntt1-vh-10"
+        "id": "t26cntt1-vh-14"
       },
       {
         "code": "TC26CNTT09",
@@ -66624,7 +74729,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -66655,7 +74760,7 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -66714,23 +74819,35 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Trần Lệ Thủy",
         "dow": 3,
         "periods": [
-          6,
-          7,
-          8,
-          9
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "2B.203(LAB2)",
+        "room": "2B.202(LAB1)",
         "weeks": [
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
           18
         ],
         "color": "blue",
         "id": "t26cntt2-voc-7"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cntt2-vh-3"
       },
       {
         "code": "T26VH03",
@@ -66757,7 +74874,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cntt2-vh-3"
+        "id": "t26cntt2-vh-4"
       },
       {
         "code": "T25VH04.2",
@@ -66777,7 +74894,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "t26cntt2-vh-4"
+        "id": "t26cntt2-vh-5"
       },
       {
         "code": "T25VH04.2",
@@ -66806,7 +74923,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26cntt2-vh-5"
+        "id": "t26cntt2-vh-6"
+      },
+      {
+        "code": "T25VH04.2",
+        "subject": "Vật lý..",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "t26cntt2-vh-7"
       },
       {
         "code": "TC17DTC09",
@@ -66835,45 +74967,29 @@ const ALL_CLASSES_DATABASE =
           14,
           15,
           16,
-          17
+          17,
+          18
         ],
         "color": "blue",
         "id": "t26cntt2-voc-8"
       },
       {
-        "code": "TC17DTC09",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "teacher": "Trần Lệ Thủy",
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
         "dow": 4,
         "periods": [
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
-        "room": "2B.303(LAB4)",
+        "room": "2A.305",
         "weeks": [
-          18
+          20
         ],
-        "color": "blue",
-        "id": "t26cntt2-voc-9"
-      },
-      {
-        "code": "TC17DTC09",
-        "subject": "Xử lý và phân tích dữ liệu cơ bản",
-        "teacher": "Trần Lệ Thủy",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "blue",
-        "id": "t26cntt2-voc-10"
+        "color": "teal",
+        "id": "t26cntt2-vh-8"
       },
       {
         "code": "T25VH04.2",
@@ -66892,7 +75008,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26cntt2-vh-6"
+        "id": "t26cntt2-vh-9"
       },
       {
         "code": "T26VH03",
@@ -66918,7 +75034,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cntt2-vh-7"
+        "id": "t26cntt2-vh-10"
       },
       {
         "code": "T25VH04.2",
@@ -66936,7 +75052,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26cntt2-vh-8"
+        "id": "t26cntt2-vh-11"
       },
       {
         "code": "TC26CNTT11",
@@ -66966,7 +75082,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "blue",
-        "id": "t26cntt2-voc-11"
+        "id": "t26cntt2-voc-9"
       },
       {
         "code": "T26VH02",
@@ -66998,7 +75114,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cntt2-vh-9"
+        "id": "t26cntt2-vh-12"
       },
       {
         "code": "T26VH01",
@@ -67029,7 +75145,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cntt2-vh-10"
+        "id": "t26cntt2-vh-13"
       },
       {
         "code": "TC26CNTT09",
@@ -67050,7 +75166,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "orange",
-        "id": "t26cntt2-voc-12"
+        "id": "t26cntt2-voc-10"
       },
       {
         "code": "TC26CNTT11",
@@ -67076,7 +75192,7 @@ const ALL_CLASSES_DATABASE =
           14
         ],
         "color": "blue",
-        "id": "t26cntt2-voc-13"
+        "id": "t26cntt2-voc-11"
       },
       {
         "code": "SHL",
@@ -67108,6 +75224,47 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
+        "id": "t26cntt2-voc-12"
+      },
+      {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần Lệ Thủy",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "blue",
+        "id": "t26cntt2-voc-13"
+      },
+      {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần Lệ Thủy",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "room": "2B.202(LAB1)",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
         "id": "t26cntt2-voc-14"
       },
       {
@@ -67191,6 +75348,37 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26cntt2-voc-18"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.304",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26cntt2-vh-14"
+      },
+      {
+        "code": "TC17DTC09",
+        "subject": "Xử lý và phân tích dữ liệu cơ bản",
+        "teacher": "Trần Lệ Thủy",
+        "dow": 8,
+        "periods": [
+          3,
+          4
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
+        ],
+        "color": "blue",
+        "id": "t26cntt2-voc-19"
       }
     ],
     "campus": "CS2",
@@ -67370,6 +75558,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26ctck-voc-5"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26ctck-vh-3"
+      },
+      {
         "code": "TC26CTCK11",
         "subject": "Vật liệu cơ khí",
         "teacher": "Nguyễn Văn Dũng",
@@ -67425,7 +75631,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26ctck-vh-3"
+        "id": "t26ctck-vh-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26ctck-vh-5"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26ctck-vh-6"
       },
       {
         "code": "T26VH03",
@@ -67451,7 +75687,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26ctck-vh-4"
+        "id": "t26ctck-vh-7"
       },
       {
         "code": "TC26CTCK12",
@@ -67517,6 +75753,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26ctck-voc-10"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26ctck-vh-8"
       },
       {
         "code": "TC26MC06",
@@ -67603,7 +75857,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ctck-vh-5"
+        "id": "t26ctck-vh-9"
       },
       {
         "code": "T26VH02",
@@ -67633,7 +75887,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ctck-vh-6"
+        "id": "t26ctck-vh-10"
       },
       {
         "code": "TC26CTCK14",
@@ -67736,7 +75990,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26ctck-vh-7"
+        "id": "t26ctck-vh-11"
       },
       {
         "code": "T26VH04",
@@ -67762,7 +76016,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26ctck-vh-8"
+        "id": "t26ctck-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -67800,7 +76054,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ctck-vh-9"
+        "id": "t26ctck-vh-13"
       },
       {
         "code": "T26VH01",
@@ -67816,7 +76070,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ctck-vh-10"
+        "id": "t26ctck-vh-14"
       },
       {
         "code": "T26VH01",
@@ -67833,7 +76087,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ctck-vh-11"
+        "id": "t26ctck-vh-15"
       },
       {
         "code": "T26VH02",
@@ -67849,7 +76103,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ctck-vh-12"
+        "id": "t26ctck-vh-16"
       },
       {
         "code": "TC26CTCK14",
@@ -68082,6 +76336,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn1-voc-6"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn1-vh-3"
+      },
+      {
         "code": "TC26DCN09",
         "subject": "An toàn điện",
         "teacher": "Trương Thiện Quân",
@@ -68142,7 +76414,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn1-vh-3"
+        "id": "t26dcn1-vh-4"
       },
       {
         "code": "T26VH02",
@@ -68172,7 +76444,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn1-vh-4"
+        "id": "t26dcn1-vh-5"
       },
       {
         "code": "TC26DCN14",
@@ -68205,6 +76477,25 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26dcn1-voc-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn1-vh-6"
       },
       {
         "code": "SHL",
@@ -68263,7 +76554,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn1-vh-5"
+        "id": "t26dcn1-vh-7"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26dcn1-vh-8"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 4,
+        "periods": [
+          7
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26dcn1-vh-9"
       },
       {
         "code": "T26VH03",
@@ -68289,7 +76610,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn1-vh-6"
+        "id": "t26dcn1-vh-10"
       },
       {
         "code": "TC26DCN14",
@@ -68418,7 +76739,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn1-vh-7"
+        "id": "t26dcn1-vh-11"
       },
       {
         "code": "TC26MC06",
@@ -68480,7 +76801,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn1-vh-8"
+        "id": "t26dcn1-vh-12"
       },
       {
         "code": "T26VH01",
@@ -68496,7 +76817,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn1-vh-9"
+        "id": "t26dcn1-vh-13"
       },
       {
         "code": "TC26DCN14",
@@ -68543,7 +76864,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn1-vh-10"
+        "id": "t26dcn1-vh-14"
       },
       {
         "code": "T26VH04",
@@ -68569,7 +76890,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn1-vh-11"
+        "id": "t26dcn1-vh-15"
       },
       {
         "code": "T26VH02",
@@ -68585,7 +76906,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn1-vh-12"
+        "id": "t26dcn1-vh-16"
       }
     ],
     "campus": "CS1",
@@ -68707,6 +77028,54 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn4-vh-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn4-vh-2"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26dcn4-vh-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26dcn4-vh-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -68730,7 +77099,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn4-vh-2"
+        "id": "t26dcn4-vh-5"
       },
       {
         "code": "TC26DCN14",
@@ -68774,13 +77143,12 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          13,
-          14,
-          15
+          16
         ],
         "color": "orange",
         "id": "t26dcn4-voc-6"
@@ -68794,12 +77162,13 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          16
+          13,
+          14,
+          15
         ],
         "color": "orange",
         "id": "t26dcn4-voc-7"
@@ -68847,6 +77216,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "emerald",
         "id": "t26dcn4-voc-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn4-vh-6"
       },
       {
         "code": "TC26DCN12",
@@ -68944,7 +77331,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn4-vh-3"
+        "id": "t26dcn4-vh-7"
       },
       {
         "code": "T26VH03",
@@ -68971,7 +77358,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn4-vh-4"
+        "id": "t26dcn4-vh-8"
       },
       {
         "code": "T26VH01",
@@ -68988,7 +77375,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn4-vh-5"
+        "id": "t26dcn4-vh-9"
       },
       {
         "code": "T26VH04",
@@ -69014,7 +77401,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn4-vh-6"
+        "id": "t26dcn4-vh-10"
       },
       {
         "code": "TC26DCN10",
@@ -69103,7 +77490,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn4-vh-7"
+        "id": "t26dcn4-vh-11"
       },
       {
         "code": "T26VH02",
@@ -69133,7 +77520,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn4-vh-8"
+        "id": "t26dcn4-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -69211,7 +77598,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn4-vh-9"
+        "id": "t26dcn4-vh-13"
       },
       {
         "code": "T26VH01",
@@ -69243,7 +77630,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn4-vh-10"
+        "id": "t26dcn4-vh-14"
       }
     ],
     "campus": "CS2",
@@ -69308,6 +77695,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26han2-voc-2"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.203",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26han2-vh-1"
+      },
+      {
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Trần Thị Cẩm Nuôi",
@@ -69322,7 +77727,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han2-vh-1"
+        "id": "t26han2-vh-2"
       },
       {
         "code": "T26VH04",
@@ -69348,7 +77753,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26han2-vh-2"
+        "id": "t26han2-vh-3"
       },
       {
         "code": "T26VH02",
@@ -69364,7 +77769,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han2-vh-3"
+        "id": "t26han2-vh-4"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.203",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26han2-vh-5"
       },
       {
         "code": "SHL",
@@ -69426,7 +77849,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han2-vh-4"
+        "id": "t26han2-vh-6"
       },
       {
         "code": "T26VH02",
@@ -69456,7 +77879,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han2-vh-5"
+        "id": "t26han2-vh-7"
       },
       {
         "code": "TC26HAN10",
@@ -69519,7 +77942,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han2-vh-6"
+        "id": "t26han2-vh-8"
       },
       {
         "code": "T26VH01",
@@ -69549,7 +77972,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han2-vh-7"
+        "id": "t26han2-vh-9"
       },
       {
         "code": "TC26HAN09",
@@ -69676,7 +78099,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26han2-vh-8"
+        "id": "t26han2-vh-10"
       },
       {
         "code": "T26VH03",
@@ -69702,7 +78125,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han2-vh-9"
+        "id": "t26han2-vh-11"
       },
       {
         "code": "TC26MC04",
@@ -69739,7 +78162,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han2-vh-10"
+        "id": "t26han2-vh-12"
       },
       {
         "code": "TC26MC06",
@@ -69781,7 +78204,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han2-vh-11"
+        "id": "t26han2-vh-13"
       },
       {
         "code": "TC26HAN11",
@@ -69836,7 +78259,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han2-vh-12"
+        "id": "t26han2-vh-14"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26han2-vh-15"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26han2-vh-16"
       }
     ],
     "campus": "CS2",
@@ -69922,6 +78375,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Huỳnh Trí Dũng",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26ktml1-vh-1"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -69945,7 +78416,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-1"
+        "id": "t26ktml1-vh-2"
       },
       {
         "code": "T26VH02",
@@ -69975,7 +78446,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml1-vh-2"
+        "id": "t26ktml1-vh-3"
       },
       {
         "code": "SHL",
@@ -70057,6 +78528,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26ktml1-voc-6"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26ktml1-vh-4"
+      },
+      {
         "code": "TC17DTC03",
         "subject": "Kỹ thuật gia công và kết nối ống đồng",
         "teacher": "Bùi Văn Vinh",
@@ -70115,7 +78604,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml1-vh-3"
+        "id": "t26ktml1-vh-5"
       },
       {
         "code": "T26VH01",
@@ -70145,7 +78634,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-4"
+        "id": "t26ktml1-vh-6"
       },
       {
         "code": "TC26MC08",
@@ -70216,39 +78705,6 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-5"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Lê Đoàn Hoàng Anh",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "teal",
-        "id": "t26ktml1-vh-6"
-      },
-      {
-        "code": "T26VH04",
-        "subject": "Vật lý",
-        "teacher": "Bùi Quang Đạt",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "emerald",
         "id": "t26ktml1-vh-7"
       },
       {
@@ -70272,8 +78728,7 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
         "id": "t26ktml1-vh-8"
@@ -70315,6 +78770,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26ktml1-voc-12"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.110",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26ktml1-vh-9"
       },
       {
         "code": "TC26MC06",
@@ -70415,7 +78888,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-9"
+        "id": "t26ktml1-vh-10"
       },
       {
         "code": "TC15QTM24",
@@ -70448,7 +78921,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-10"
+        "id": "t26ktml1-vh-11"
       },
       {
         "code": "TC26MC08",
@@ -70482,7 +78955,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml1-vh-11"
+        "id": "t26ktml1-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -70545,11 +79018,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
-        "id": "t26ktml1-vh-12"
+        "id": "t26ktml1-vh-13"
       },
       {
         "code": "T26VH02",
@@ -70566,7 +79038,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml1-vh-13"
+        "id": "t26ktml1-vh-14"
       },
       {
         "code": "T26VH03",
@@ -70588,11 +79060,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "teal",
-        "id": "t26ktml1-vh-14"
+        "id": "t26ktml1-vh-15"
       },
       {
         "code": "TC15QTM24",
@@ -71036,6 +79507,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26ktml2-vh-5"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26ktml2-vh-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26ktml2-vh-7"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Nguyễn Thị Bảo Anh",
@@ -71059,7 +79563,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26ktml2-vh-6"
+        "id": "t26ktml2-vh-8"
       },
       {
         "code": "TC26KTML11",
@@ -71098,6 +79602,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26ktml2-voc-13"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26ktml2-vh-9"
       },
       {
         "code": "TC26MC06",
@@ -71273,7 +79795,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml2-vh-7"
+        "id": "t26ktml2-vh-10"
       },
       {
         "code": "T26VH02",
@@ -71289,7 +79811,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml2-vh-8"
+        "id": "t26ktml2-vh-11"
       },
       {
         "code": "T26VH04",
@@ -71316,7 +79838,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26ktml2-vh-9"
+        "id": "t26ktml2-vh-12"
       },
       {
         "code": "T26VH01",
@@ -71333,7 +79855,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml2-vh-10"
+        "id": "t26ktml2-vh-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26ktml2-vh-14"
       },
       {
         "code": "T26VH03",
@@ -71359,7 +79896,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26ktml2-vh-11"
+        "id": "t26ktml2-vh-15"
       },
       {
         "code": "T26VH01",
@@ -71375,7 +79912,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml2-vh-12"
+        "id": "t26ktml2-vh-16"
       },
       {
         "code": "TC15QTM24",
@@ -71436,6 +79973,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26ktml3-voc-1"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26ktml3-vh-1"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -71460,7 +80015,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26ktml3-vh-1"
+        "id": "t26ktml3-vh-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          8
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26ktml3-vh-3"
       },
       {
         "code": "T26VH04",
@@ -71486,7 +80056,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26ktml3-vh-2"
+        "id": "t26ktml3-vh-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 2,
+        "periods": [
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26ktml3-vh-5"
       },
       {
         "code": "SHL",
@@ -71565,6 +80150,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26ktml3-voc-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26ktml3-vh-6"
       },
       {
         "code": "TC26KTML11",
@@ -71781,7 +80384,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26ktml3-vh-3"
+        "id": "t26ktml3-vh-7"
       },
       {
         "code": "T26VH01",
@@ -71799,7 +80402,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml3-vh-4"
+        "id": "t26ktml3-vh-8"
       },
       {
         "code": "T26VH03",
@@ -71825,7 +80428,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26ktml3-vh-5"
+        "id": "t26ktml3-vh-9"
       },
       {
         "code": "T26VH02",
@@ -71842,7 +80445,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml3-vh-6"
+        "id": "t26ktml3-vh-10"
       },
       {
         "code": "TC26MC08",
@@ -71888,6 +80491,21 @@ const ALL_CLASSES_DATABASE =
         "id": "t26ktml3-voc-16"
       },
       {
+        "code": "TC26KTML12",
+        "subject": "Cơ sở kỹ thuật điện",
+        "teacher": "Vòng Quốc Bảo",
+        "dow": 6,
+        "periods": [
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "rose",
+        "id": "t26ktml3-voc-17"
+      },
+      {
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Trần Thị Cẩm Nuôi",
@@ -71914,7 +80532,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml3-vh-7"
+        "id": "t26ktml3-vh-11"
       },
       {
         "code": "T26VH01",
@@ -71944,7 +80562,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml3-vh-8"
+        "id": "t26ktml3-vh-12"
       },
       {
         "code": "TC26KTML12",
@@ -71967,7 +80585,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "rose",
-        "id": "t26ktml3-voc-17"
+        "id": "t26ktml3-voc-18"
       },
       {
         "code": "TC26MC04",
@@ -71988,7 +80606,7 @@ const ALL_CLASSES_DATABASE =
           7
         ],
         "color": "blue",
-        "id": "t26ktml3-voc-18"
+        "id": "t26ktml3-voc-19"
       },
       {
         "code": "TC26KTML12",
@@ -72003,21 +80621,6 @@ const ALL_CLASSES_DATABASE =
           5
         ],
         "room": "2A.302",
-        "weeks": [
-          16
-        ],
-        "color": "rose",
-        "id": "t26ktml3-voc-19"
-      },
-      {
-        "code": "TC26KTML12",
-        "subject": "Cơ sở kỹ thuật điện",
-        "teacher": "Vòng Quốc Bảo",
-        "dow": 7,
-        "periods": [
-          6
-        ],
-        "room": "P.ONLINE",
         "weeks": [
           16
         ],
@@ -72053,7 +80656,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26ktml3-vh-9"
+        "id": "t26ktml3-vh-13"
       },
       {
         "code": "T26VH02",
@@ -72085,7 +80688,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26ktml3-vh-10"
+        "id": "t26ktml3-vh-14"
       },
       {
         "code": "TC17DTC03",
@@ -72204,6 +80807,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26nhks-voc-3"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26nhks-vh-1"
+      },
+      {
         "code": "T26NHKS08",
         "subject": "Marketing nhà hàng, khách sạn (*)",
         "teacher": "Phạm Thị Trang",
@@ -72262,7 +80883,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26nhks-vh-1"
+        "id": "t26nhks-vh-2"
       },
       {
         "code": "T25VH05.1",
@@ -72288,7 +80909,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26nhks-vh-2"
+        "id": "t26nhks-vh-3"
       },
       {
         "code": "T26NHKS18",
@@ -72322,6 +80943,36 @@ const ALL_CLASSES_DATABASE =
         "id": "t26nhks-voc-6"
       },
       {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26nhks-vh-4"
+      },
+      {
+        "code": "T25VH05.1",
+        "subject": "Hóa học.",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26nhks-vh-5"
+      },
+      {
         "code": "T26NHKS19",
         "subject": "Nghiệp vụ buồng phòng",
         "teacher": "Nguyễn Thị Thu Huệ",
@@ -72352,6 +81003,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26nhks-voc-7"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.303",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26nhks-vh-6"
       },
       {
         "code": "SHL",
@@ -72414,7 +81083,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26nhks-vh-3"
+        "id": "t26nhks-vh-7"
       },
       {
         "code": "T26VH01",
@@ -72445,7 +81114,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26nhks-vh-4"
+        "id": "t26nhks-vh-8"
       },
       {
         "code": "T26NHKS07",
@@ -72551,7 +81220,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26nhks-vh-5"
+        "id": "t26nhks-vh-9"
       },
       {
         "code": "T26VH02",
@@ -72582,7 +81251,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26nhks-vh-6"
+        "id": "t26nhks-vh-10"
       },
       {
         "code": "T26NHKS15",
@@ -72714,7 +81383,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26nhks-vh-7"
+        "id": "t26nhks-vh-11"
       },
       {
         "code": "T26VH03",
@@ -72740,7 +81409,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26nhks-vh-8"
+        "id": "t26nhks-vh-12"
       },
       {
         "code": "TC26MC06",
@@ -72873,7 +81542,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -72904,7 +81573,7 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -72933,6 +81602,22 @@ const ALL_CLASSES_DATABASE =
         "dow": 3,
         "periods": [
           1,
+          2
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          16
+        ],
+        "color": "orange",
+        "id": "t26tkdh-voc-4"
+      },
+      {
+        "code": "TC26TKDH11",
+        "subject": "Mỹ thuật căn bản",
+        "teacher": "Hoàng Trần Hồng Nhã",
+        "dow": 3,
+        "periods": [
+          1,
           2,
           3,
           4
@@ -72945,22 +81630,6 @@ const ALL_CLASSES_DATABASE =
           8,
           9,
           10
-        ],
-        "color": "orange",
-        "id": "t26tkdh-voc-4"
-      },
-      {
-        "code": "TC26TKDH11",
-        "subject": "Mỹ thuật căn bản",
-        "teacher": "Hoàng Trần Hồng Nhã",
-        "dow": 3,
-        "periods": [
-          1,
-          2
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          16
         ],
         "color": "orange",
         "id": "t26tkdh-voc-5"
@@ -72982,6 +81651,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26tkdh-voc-6"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26tkdh-vh-3"
       },
       {
         "code": "T26VH03",
@@ -73008,7 +81695,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26tkdh-vh-3"
+        "id": "t26tkdh-vh-4"
       },
       {
         "code": "T25VH04.2",
@@ -73028,7 +81715,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "t26tkdh-vh-4"
+        "id": "t26tkdh-vh-5"
       },
       {
         "code": "T25VH04.2",
@@ -73057,7 +81744,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26tkdh-vh-5"
+        "id": "t26tkdh-vh-6"
+      },
+      {
+        "code": "T25VH04.2",
+        "subject": "Vật lý..",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "t26tkdh-vh-7"
       },
       {
         "code": "TC26TKDH13",
@@ -73093,6 +81795,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26tkdh-voc-7"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26tkdh-vh-8"
+      },
+      {
         "code": "T25VH04.2",
         "subject": "Vật lý..",
         "teacher": "Nguyễn Thị Bảo Anh",
@@ -73109,7 +81829,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26tkdh-vh-6"
+        "id": "t26tkdh-vh-9"
       },
       {
         "code": "T26VH03",
@@ -73135,7 +81855,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26tkdh-vh-7"
+        "id": "t26tkdh-vh-10"
       },
       {
         "code": "T25VH04.2",
@@ -73153,7 +81873,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26tkdh-vh-8"
+        "id": "t26tkdh-vh-11"
       },
       {
         "code": "TC26TKDH09",
@@ -73266,7 +81986,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26tkdh-vh-9"
+        "id": "t26tkdh-vh-12"
       },
       {
         "code": "T26VH01",
@@ -73297,7 +82017,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26tkdh-vh-10"
+        "id": "t26tkdh-vh-13"
       },
       {
         "code": "TC26MC02",
@@ -73444,6 +82164,21 @@ const ALL_CLASSES_DATABASE =
         "id": "t26tkdh-voc-17"
       },
       {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.304",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26tkdh-vh-14"
+      },
+      {
         "code": "TC26TKDH09",
         "subject": "Lắp ráp và cài đặt máy tính",
         "teacher": "Hoàng Thanh Bình",
@@ -73496,6 +82231,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Huỳnh Trí Dũng",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh01-1"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -73519,7 +82272,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh01-1"
+        "id": "t26vh01-2"
       },
       {
         "code": "T26VH02",
@@ -73549,7 +82302,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh01-2"
+        "id": "t26vh01-3"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh01-4"
       },
       {
         "code": "T26VH02",
@@ -73580,7 +82351,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh01-3"
+        "id": "t26vh01-5"
       },
       {
         "code": "T26VH01",
@@ -73610,7 +82381,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh01-4"
+        "id": "t26vh01-6"
       },
       {
         "code": "T26VH03",
@@ -73638,39 +82409,6 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh01-5"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Lê Đoàn Hoàng Anh",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "teal",
-        "id": "t26vh01-6"
-      },
-      {
-        "code": "T26VH04",
-        "subject": "Vật lý",
-        "teacher": "Bùi Quang Đạt",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "emerald",
         "id": "t26vh01-7"
       },
       {
@@ -73694,11 +82432,28 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
         "id": "t26vh01-8"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.110",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26vh01-9"
       },
       {
         "code": "T26VH01",
@@ -73715,7 +82470,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh01-9"
+        "id": "t26vh01-10"
       },
       {
         "code": "T26VH01",
@@ -73731,7 +82486,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh01-10"
+        "id": "t26vh01-11"
       },
       {
         "code": "T26VH02",
@@ -73747,7 +82502,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh01-11"
+        "id": "t26vh01-12"
       },
       {
         "code": "T26VH04",
@@ -73770,11 +82525,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
-        "id": "t26vh01-12"
+        "id": "t26vh01-13"
       },
       {
         "code": "T26VH02",
@@ -73791,7 +82545,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh01-13"
+        "id": "t26vh01-14"
       },
       {
         "code": "T26VH03",
@@ -73813,11 +82567,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "teal",
-        "id": "t26vh01-14"
+        "id": "t26vh01-15"
       }
     ]
   },
@@ -73979,6 +82732,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh02-5"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh02-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh02-7"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Nguyễn Thị Bảo Anh",
@@ -74002,7 +82788,25 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh02-6"
+        "id": "t26vh02-8"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh02-9"
       },
       {
         "code": "T26VH02",
@@ -74019,7 +82823,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh02-7"
+        "id": "t26vh02-10"
       },
       {
         "code": "T26VH02",
@@ -74035,7 +82839,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh02-8"
+        "id": "t26vh02-11"
       },
       {
         "code": "T26VH04",
@@ -74062,7 +82866,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh02-9"
+        "id": "t26vh02-12"
       },
       {
         "code": "T26VH01",
@@ -74079,7 +82883,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh02-10"
+        "id": "t26vh02-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh02-14"
       },
       {
         "code": "T26VH03",
@@ -74105,7 +82924,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh02-11"
+        "id": "t26vh02-15"
       },
       {
         "code": "T26VH01",
@@ -74121,7 +82940,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh02-12"
+        "id": "t26vh02-16"
       }
     ]
   },
@@ -74200,6 +83019,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Huỳnh Trí Dũng",
         "dow": 3,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh03-3"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 3,
+        "periods": [
           6,
           7,
           8
@@ -74223,7 +83060,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh03-3"
+        "id": "t26vh03-4"
       },
       {
         "code": "T26VH02",
@@ -74253,7 +83090,26 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh03-4"
+        "id": "t26vh03-5"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh03-6"
       },
       {
         "code": "T26VH04",
@@ -74280,7 +83136,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh03-5"
+        "id": "t26vh03-7"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh03-8"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 4,
+        "periods": [
+          7
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh03-9"
       },
       {
         "code": "T26VH03",
@@ -74290,83 +83176,6 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           9,
           10
-        ],
-        "room": "1A.110",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "teal",
-        "id": "t26vh03-6"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Nguyễn Thị Cẩm Tú",
-        "dow": 6,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "1A.110",
-        "weeks": [
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh03-7"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Huỳnh Trí Dũng",
-        "dow": 7,
-        "periods": [
-          1,
-          2,
-          3
-        ],
-        "room": "1A.110",
-        "weeks": [
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh03-8"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Huỳnh Trí Dũng",
-        "dow": 7,
-        "periods": [
-          4,
-          5
-        ],
-        "room": "1A.110",
-        "weeks": [
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh03-9"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Lê Đoàn Hoàng Anh",
-        "dow": 7,
-        "periods": [
-          6,
-          7,
-          8
         ],
         "room": "1A.110",
         "weeks": [
@@ -74386,6 +83195,83 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh03-10"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh03-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 7,
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh03-12"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 7,
+        "periods": [
+          4,
+          5
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh03-13"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.110",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh03-14"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Bùi Quang Đạt",
@@ -74409,7 +83295,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh03-11"
+        "id": "t26vh03-15"
       },
       {
         "code": "T26VH02",
@@ -74425,7 +83311,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh03-12"
+        "id": "t26vh03-16"
       }
     ]
   },
@@ -74609,6 +83495,21 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn Quang Cường",
         "dow": 4,
         "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh04-7"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
           9,
           10
         ],
@@ -74627,7 +83528,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh04-7"
+        "id": "t26vh04-8"
       },
       {
         "code": "T26VH01",
@@ -74643,7 +83544,43 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh04-8"
+        "id": "t26vh04-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh04-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh04-11"
       },
       {
         "code": "T26VH03",
@@ -74670,7 +83607,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh04-9"
+        "id": "t26vh04-12"
       },
       {
         "code": "T26VH02",
@@ -74687,7 +83624,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh04-10"
+        "id": "t26vh04-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh04-14"
       },
       {
         "code": "T26VH04",
@@ -74713,7 +83665,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh04-11"
+        "id": "t26vh04-15"
       },
       {
         "code": "T26VH02",
@@ -74729,7 +83681,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh04-12"
+        "id": "t26vh04-16"
       }
     ]
   },
@@ -74769,27 +83721,19 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh05-1"
       },
       {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Lê Đoàn Hoàng Anh",
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
         "dow": 2,
         "periods": [
-          9,
-          10
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
           6,
           7,
           8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16
+          9
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
         ],
         "color": "teal",
         "id": "t26vh05-2"
@@ -74798,11 +83742,10 @@ const ALL_CLASSES_DATABASE =
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Đoàn Hoàng Anh",
-        "dow": 3,
+        "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          9,
+          10
         ],
         "room": "1A.211",
         "weeks": [
@@ -74822,6 +83765,63 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh05-3"
       },
       {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh05-4"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh05-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh05-6"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Bùi Quang Đạt",
@@ -74845,110 +83845,16 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh05-4"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Nguyễn Thị Cẩm Tú",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh05-5"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Minh Quân",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh05-6"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Minh Quân",
-        "dow": 5,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.211",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
         "id": "t26vh05-7"
       },
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Nguyễn Thị Cẩm Tú",
-        "dow": 5,
+        "dow": 4,
         "periods": [
-          8,
-          9,
-          10
+          6,
+          7
         ],
         "room": "1A.211",
         "weeks": [
@@ -74958,6 +83864,7 @@ const ALL_CLASSES_DATABASE =
           8,
           9,
           10,
+          11,
           12,
           13,
           14,
@@ -74970,6 +83877,117 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "violet",
         "id": "t26vh05-8"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 4,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh05-9"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh05-10"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 5,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.211",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh05-11"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh05-12"
       },
       {
         "code": "T26VH02",
@@ -74986,7 +84004,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh05-9"
+        "id": "t26vh05-13"
       },
       {
         "code": "T26VH01",
@@ -75002,7 +84020,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh05-10"
+        "id": "t26vh05-14"
       }
     ]
   },
@@ -75014,6 +84032,24 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh06-1"
+      },
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
@@ -75039,7 +84075,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh06-1"
+        "id": "t26vh06-2"
       },
       {
         "code": "T26VH04",
@@ -75049,33 +84085,6 @@ const ALL_CLASSES_DATABASE =
         "periods": [
           9,
           10
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16
-        ],
-        "color": "emerald",
-        "id": "t26vh06-2"
-      },
-      {
-        "code": "T26VH04",
-        "subject": "Vật lý",
-        "teacher": "Bùi Quang Đạt",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
         ],
         "room": "1A.210",
         "weeks": [
@@ -75095,6 +84104,81 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh06-3"
       },
       {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "color": "emerald",
+        "id": "t26vh06-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh06-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh06-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh06-7"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Đoàn Hoàng Anh",
@@ -75118,131 +84202,131 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh06-4"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Minh Quân",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh06-5"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Nguyễn Thị Cẩm Tú",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh06-6"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Nguyễn Thị Cẩm Tú",
-        "dow": 5,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh06-7"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Minh Quân",
-        "dow": 5,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.210",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
         "id": "t26vh06-8"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 4,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh06-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 4,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh06-10"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 5,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh06-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 5,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "1A.210",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh06-12"
       },
       {
         "code": "T26VH01",
@@ -75259,7 +84343,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh06-9"
+        "id": "t26vh06-13"
       },
       {
         "code": "T26VH02",
@@ -75275,7 +84359,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh06-10"
+        "id": "t26vh06-14"
       }
     ]
   },
@@ -75287,6 +84371,24 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh07-1"
+      },
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
@@ -75312,7 +84414,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh07-1"
+        "id": "t26vh07-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh07-3"
+      },
+      {
+        "code": "T25VH04.1",
+        "subject": "Vật lý.",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.407",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh07-4"
       },
       {
         "code": "T26VH03",
@@ -75338,7 +84470,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh07-2"
+        "id": "t26vh07-5"
       },
       {
         "code": "T26VH01",
@@ -75368,7 +84500,7 @@ const ALL_CLASSES_DATABASE =
           18
         ],
         "color": "teal",
-        "id": "t26vh07-3"
+        "id": "t26vh07-6"
       },
       {
         "code": "T26VH01",
@@ -75399,7 +84531,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh07-4"
+        "id": "t26vh07-7"
       },
       {
         "code": "T26VH02",
@@ -75431,7 +84563,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh07-5"
+        "id": "t26vh07-8"
       },
       {
         "code": "T25VH04.1",
@@ -75457,7 +84589,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26vh07-6"
+        "id": "t26vh07-9"
       },
       {
         "code": "T25VH04.1",
@@ -75484,7 +84616,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh07-7"
+        "id": "t26vh07-10"
       },
       {
         "code": "T26VH02",
@@ -75513,7 +84645,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh07-8"
+        "id": "t26vh07-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 7,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh07-12"
       },
       {
         "code": "T26VH02",
@@ -75530,7 +84680,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26vh07-9"
+        "id": "t26vh07-13"
       },
       {
         "code": "T26VH01",
@@ -75548,7 +84698,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26vh07-10"
+        "id": "t26vh07-14"
       }
     ]
   },
@@ -75560,6 +84710,36 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh08-1"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "1A.406",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh08-2"
+      },
       {
         "code": "T26VH03",
         "subject": "Lịch sử",
@@ -75584,7 +84764,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh08-1"
+        "id": "t26vh08-3"
       },
       {
         "code": "T26VH03",
@@ -75611,7 +84791,25 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh08-2"
+        "id": "t26vh08-4"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh08-5"
       },
       {
         "code": "T26VH05",
@@ -75638,7 +84836,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26vh08-3"
+        "id": "t26vh08-6"
       },
       {
         "code": "T26VH05",
@@ -75664,7 +84862,25 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26vh08-4"
+        "id": "t26vh08-7"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh08-8"
       },
       {
         "code": "T26VH01",
@@ -75696,7 +84912,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh08-5"
+        "id": "t26vh08-9"
       },
       {
         "code": "T26VH02",
@@ -75727,7 +84943,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh08-6"
+        "id": "t26vh08-10"
       },
       {
         "code": "T26VH02",
@@ -75745,7 +84961,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26vh08-7"
+        "id": "t26vh08-11"
       },
       {
         "code": "T26VH02",
@@ -75775,7 +84991,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh08-8"
+        "id": "t26vh08-12"
       },
       {
         "code": "T26VH01",
@@ -75804,7 +85020,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh08-9"
+        "id": "t26vh08-13"
       },
       {
         "code": "T26VH01",
@@ -75821,7 +85037,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26vh08-10"
+        "id": "t26vh08-14"
       }
     ]
   },
@@ -75895,6 +85111,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh09-2"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh09-3"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Võ Thị Thu Thảo",
@@ -75919,7 +85153,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh09-3"
+        "id": "t26vh09-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh09-5"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh09-6"
       },
       {
         "code": "T26VH03",
@@ -75945,7 +85209,25 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh09-4"
+        "id": "t26vh09-7"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh09-8"
       },
       {
         "code": "T26VH01",
@@ -75976,7 +85258,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh09-5"
+        "id": "t26vh09-9"
       },
       {
         "code": "T26VH02",
@@ -76006,7 +85288,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh09-6"
+        "id": "t26vh09-10"
       },
       {
         "code": "T26VH03",
@@ -76033,7 +85315,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh09-7"
+        "id": "t26vh09-11"
       },
       {
         "code": "T26VH04",
@@ -76059,7 +85341,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh09-8"
+        "id": "t26vh09-12"
       },
       {
         "code": "T26VH02",
@@ -76076,7 +85358,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh09-9"
+        "id": "t26vh09-13"
       },
       {
         "code": "T26VH01",
@@ -76092,7 +85374,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh09-10"
+        "id": "t26vh09-14"
       },
       {
         "code": "T26VH01",
@@ -76109,7 +85391,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh09-11"
+        "id": "t26vh09-15"
       },
       {
         "code": "T26VH02",
@@ -76125,7 +85407,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh09-12"
+        "id": "t26vh09-16"
       }
     ]
   },
@@ -76199,6 +85481,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh10-2"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh10-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh10-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -76223,7 +85538,22 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh10-3"
+        "id": "t26vh10-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh10-6"
       },
       {
         "code": "T26VH04",
@@ -76249,7 +85579,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh10-4"
+        "id": "t26vh10-7"
       },
       {
         "code": "T26VH02",
@@ -76280,7 +85610,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh10-5"
+        "id": "t26vh10-8"
       },
       {
         "code": "T26VH01",
@@ -76310,7 +85640,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh10-6"
+        "id": "t26vh10-9"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh10-10"
       },
       {
         "code": "T26VH04",
@@ -76337,7 +85685,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh10-7"
+        "id": "t26vh10-11"
       },
       {
         "code": "T26VH03",
@@ -76363,7 +85711,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh10-8"
+        "id": "t26vh10-12"
       },
       {
         "code": "T26VH01",
@@ -76380,7 +85728,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh10-9"
+        "id": "t26vh10-13"
       },
       {
         "code": "T26VH02",
@@ -76396,7 +85744,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh10-10"
+        "id": "t26vh10-14"
       },
       {
         "code": "T26VH02",
@@ -76413,7 +85761,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh10-11"
+        "id": "t26vh10-15"
       },
       {
         "code": "T26VH01",
@@ -76429,7 +85777,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh10-12"
+        "id": "t26vh10-16"
       }
     ]
   },
@@ -76441,6 +85789,24 @@ const ALL_CLASSES_DATABASE =
     "startDate": "2026-09-07",
     "maxWeeks": 20,
     "schedule": [
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.203",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh11-1"
+      },
       {
         "code": "T26VH02",
         "subject": "Ngữ văn",
@@ -76456,7 +85822,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh11-1"
+        "id": "t26vh11-2"
       },
       {
         "code": "T26VH04",
@@ -76482,7 +85848,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh11-2"
+        "id": "t26vh11-3"
       },
       {
         "code": "T26VH02",
@@ -76498,37 +85864,6 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh11-3"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Văn Tuấn",
-        "dow": 3,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "2A.203",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
         "id": "t26vh11-4"
       },
       {
@@ -76537,6 +85872,55 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Trần Thị Cẩm Nuôi",
         "dow": 3,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.203",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh11-5"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.203",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh11-6"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 3,
+        "periods": [
           9,
           10
         ],
@@ -76559,7 +85943,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh11-5"
+        "id": "t26vh11-7"
       },
       {
         "code": "T26VH02",
@@ -76590,7 +85974,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh11-6"
+        "id": "t26vh11-8"
       },
       {
         "code": "T26VH01",
@@ -76620,7 +86004,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh11-7"
+        "id": "t26vh11-9"
       },
       {
         "code": "T26VH04",
@@ -76647,7 +86031,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh11-8"
+        "id": "t26vh11-10"
       },
       {
         "code": "T26VH03",
@@ -76673,7 +86057,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh11-9"
+        "id": "t26vh11-11"
       },
       {
         "code": "T26VH01",
@@ -76690,7 +86074,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh11-10"
+        "id": "t26vh11-12"
       },
       {
         "code": "T26VH01",
@@ -76706,7 +86090,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh11-11"
+        "id": "t26vh11-13"
       },
       {
         "code": "T26VH03",
@@ -76733,7 +86117,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh11-12"
+        "id": "t26vh11-14"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh11-15"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.203",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26vh11-16"
       }
     ]
   },
@@ -76755,7 +86169,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.203",
         "weeks": [
           5,
           6,
@@ -76782,7 +86196,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.205",
+        "room": "2A.204",
         "weeks": [
           20
         ],
@@ -76798,7 +86212,7 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "2A.205",
+        "room": "2A.204",
         "weeks": [
           20
         ],
@@ -76872,6 +86286,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Trần Văn Tuấn",
         "dow": 4,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh12-6"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 4,
+        "periods": [
           6,
           7,
           8
@@ -76895,7 +86327,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-6"
+        "id": "t26vh12-7"
       },
       {
         "code": "T26VH02",
@@ -76925,7 +86357,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh12-7"
+        "id": "t26vh12-8"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh12-9"
       },
       {
         "code": "T26VH03",
@@ -76952,7 +86402,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh12-8"
+        "id": "t26vh12-10"
       },
       {
         "code": "T26VH03",
@@ -76971,7 +86421,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-9"
+        "id": "t26vh12-11"
       },
       {
         "code": "T26VH03",
@@ -76991,7 +86441,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-10"
+        "id": "t26vh12-12"
       },
       {
         "code": "T26VH04",
@@ -77017,7 +86467,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh12-11"
+        "id": "t26vh12-13"
       },
       {
         "code": "T26VH01",
@@ -77034,7 +86484,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-12"
+        "id": "t26vh12-14"
       },
       {
         "code": "T26VH01",
@@ -77050,7 +86500,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-13"
+        "id": "t26vh12-15"
       },
       {
         "code": "T26VH03",
@@ -77066,7 +86516,37 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh12-14"
+        "id": "t26vh12-16"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          8
+        ],
+        "room": "2A.205",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh12-17"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 7,
+        "periods": [
+          9
+        ],
+        "room": "2A.205",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26vh12-18"
       }
     ]
   },
@@ -77106,6 +86586,54 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh13-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh13-2"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh13-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh13-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -77129,7 +86657,25 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh13-2"
+        "id": "t26vh13-5"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh13-6"
       },
       {
         "code": "T26VH02",
@@ -77147,7 +86693,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh13-3"
+        "id": "t26vh13-7"
       },
       {
         "code": "T26VH03",
@@ -77174,7 +86720,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh13-4"
+        "id": "t26vh13-8"
       },
       {
         "code": "T26VH01",
@@ -77191,7 +86737,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh13-5"
+        "id": "t26vh13-9"
       },
       {
         "code": "T26VH04",
@@ -77217,129 +86763,129 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh13-6"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Võ Văn Đạt",
-        "dow": 6,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh13-7"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Trần Thị Cẩm Nuôi",
-        "dow": 6,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh13-8"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Trần Thị Cẩm Nuôi",
-        "dow": 7,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh13-9"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Võ Văn Đạt",
-        "dow": 7,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "2A.301",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "teal",
         "id": "t26vh13-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 6,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh13-11"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 6,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh13-12"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 7,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh13-13"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 7,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.301",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh13-14"
       }
     ]
   },
@@ -77352,6 +86898,24 @@ const ALL_CLASSES_DATABASE =
     "maxWeeks": 20,
     "schedule": [
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh14-1"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -77376,7 +86940,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26vh14-1"
+        "id": "t26vh14-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          8
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh14-3"
       },
       {
         "code": "T26VH04",
@@ -77402,61 +86981,50 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26vh14-2"
+        "id": "t26vh14-4"
       },
       {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Nguyễn Thị Bảo Anh",
-        "dow": 5,
+        "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          9
         ],
         "room": "2A.302",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
+          16
         ],
         "color": "emerald",
-        "id": "t26vh14-3"
+        "id": "t26vh14-5"
       },
       {
         "code": "T26VH01",
         "subject": "Toán",
         "teacher": "Trần Võ Văn Đạt",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh14-6"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
         "dow": 5,
         "periods": [
           6,
           7,
           8
-        ],
-        "room": "2A.302",
-        "weeks": [
-          19,
-          20
-        ],
-        "color": "teal",
-        "id": "t26vh14-4"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Nguyễn Thị Hồng Ân",
-        "dow": 5,
-        "periods": [
-          9,
-          10
         ],
         "room": "2A.302",
         "weeks": [
@@ -77472,79 +87040,21 @@ const ALL_CLASSES_DATABASE =
           14,
           15
         ],
-        "color": "teal",
-        "id": "t26vh14-5"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Trần Thị Cẩm Nuôi",
-        "dow": 5,
-        "periods": [
-          9,
-          10
-        ],
-        "room": "2A.302",
-        "weeks": [
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh14-6"
-      },
-      {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Trần Thị Cẩm Nuôi",
-        "dow": 6,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "2A.302",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
+        "color": "emerald",
         "id": "t26vh14-7"
       },
       {
         "code": "T26VH01",
         "subject": "Toán",
         "teacher": "Trần Võ Văn Đạt",
-        "dow": 6,
+        "dow": 5,
         "periods": [
-          8,
-          9,
-          10
+          6,
+          7,
+          8
         ],
         "room": "2A.302",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          12,
-          13,
-          14,
-          15,
-          16,
-          18,
           19,
           20
         ],
@@ -77552,13 +87062,13 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh14-8"
       },
       {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Võ Văn Đạt",
-        "dow": 7,
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 5,
         "periods": [
-          6,
-          7
+          9,
+          10
         ],
         "room": "2A.302",
         "weeks": [
@@ -77572,12 +87082,7 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
+          15
         ],
         "color": "teal",
         "id": "t26vh14-9"
@@ -77586,6 +87091,113 @@ const ALL_CLASSES_DATABASE =
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 5,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.302",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh14-10"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 6,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh14-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 6,
+        "periods": [
+          8,
+          9,
+          10
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh14-12"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 7,
+        "periods": [
+          6,
+          7
+        ],
+        "room": "2A.302",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh14-13"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
         "dow": 7,
         "periods": [
           8,
@@ -77612,7 +87224,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh14-10"
+        "id": "t26vh14-14"
       }
     ]
   },
@@ -77634,7 +87246,7 @@ const ALL_CLASSES_DATABASE =
           7,
           8
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -77665,7 +87277,7 @@ const ALL_CLASSES_DATABASE =
           9,
           10
         ],
-        "room": "2A.401(HT)",
+        "room": "2A.205",
         "weeks": [
           5,
           6,
@@ -77688,6 +87300,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh15-2"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh15-3"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Văn Thái",
@@ -77712,7 +87342,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh15-3"
+        "id": "t26vh15-4"
       },
       {
         "code": "T25VH04.2",
@@ -77732,7 +87362,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "rose",
-        "id": "t26vh15-4"
+        "id": "t26vh15-5"
       },
       {
         "code": "T25VH04.2",
@@ -77761,7 +87391,40 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26vh15-5"
+        "id": "t26vh15-6"
+      },
+      {
+        "code": "T25VH04.2",
+        "subject": "Vật lý..",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "rose",
+        "id": "t26vh15-7"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh15-8"
       },
       {
         "code": "T25VH04.2",
@@ -77780,7 +87443,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26vh15-6"
+        "id": "t26vh15-9"
       },
       {
         "code": "T26VH03",
@@ -77806,7 +87469,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh15-7"
+        "id": "t26vh15-10"
       },
       {
         "code": "T25VH04.2",
@@ -77824,7 +87487,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "rose",
-        "id": "t26vh15-8"
+        "id": "t26vh15-11"
       },
       {
         "code": "T26VH02",
@@ -77856,7 +87519,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh15-9"
+        "id": "t26vh15-12"
       },
       {
         "code": "T26VH01",
@@ -77887,7 +87550,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh15-10"
+        "id": "t26vh15-13"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 7,
+        "periods": [
+          10
+        ],
+        "room": "2A.304",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh15-14"
       }
     ]
   },
@@ -77900,28 +87578,19 @@ const ALL_CLASSES_DATABASE =
     "maxWeeks": 20,
     "schedule": [
       {
-        "code": "T25VH05.1",
-        "subject": "Hóa học.",
-        "teacher": "Hồ Ngọc Lệ Thanh",
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
         "dow": 2,
         "periods": [
-          6,
-          7,
-          8
+          1,
+          2,
+          3,
+          4
         ],
-        "room": "2A.304",
+        "room": "2A.305",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          13,
-          14,
-          15,
-          16
+          20
         ],
         "color": "teal",
         "id": "t26vh16-1"
@@ -77932,8 +87601,9 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Hồ Ngọc Lệ Thanh",
         "dow": 2,
         "periods": [
-          9,
-          10
+          6,
+          7,
+          8
         ],
         "room": "2A.304",
         "weeks": [
@@ -77953,47 +87623,15 @@ const ALL_CLASSES_DATABASE =
         "id": "t26vh16-2"
       },
       {
-        "code": "T26VH02",
-        "subject": "Ngữ văn",
-        "teacher": "Lê Thị Ngọc Nhi",
-        "dow": 4,
-        "periods": [
-          6,
-          7,
-          8
-        ],
-        "room": "2A.305",
-        "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ],
-        "color": "violet",
-        "id": "t26vh16-3"
-      },
-      {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Thị Thu Hiền",
-        "dow": 4,
+        "code": "T25VH05.1",
+        "subject": "Hóa học.",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 2,
         "periods": [
           9,
           10
         ],
-        "room": "2A.305",
+        "room": "2A.304",
         "weeks": [
           5,
           6,
@@ -78002,47 +87640,40 @@ const ALL_CLASSES_DATABASE =
           9,
           10,
           11,
-          12,
           13,
           14,
           15,
-          16,
-          17,
-          18,
-          19,
-          20
+          16
+        ],
+        "color": "teal",
+        "id": "t26vh16-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
         ],
         "color": "teal",
         "id": "t26vh16-4"
       },
       {
-        "code": "T26VH01",
-        "subject": "Toán",
-        "teacher": "Trần Thị Thu Hiền",
-        "dow": 5,
+        "code": "T25VH05.1",
+        "subject": "Hóa học.",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
         "periods": [
-          6,
-          7,
-          8
+          9
         ],
-        "room": "2A.305",
+        "room": "2A.201",
         "weeks": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
+          17
         ],
         "color": "teal",
         "id": "t26vh16-5"
@@ -78051,6 +87682,119 @@ const ALL_CLASSES_DATABASE =
         "code": "T26VH02",
         "subject": "Ngữ văn",
         "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.303",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh16-6"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.305",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh16-7"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 4,
+        "periods": [
+          9,
+          10
+        ],
+        "room": "2A.305",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh16-8"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8
+        ],
+        "room": "2A.305",
+        "weeks": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh16-9"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
         "dow": 5,
         "periods": [
           9,
@@ -78076,7 +87820,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh16-6"
+        "id": "t26vh16-10"
       },
       {
         "code": "T26VH03",
@@ -78103,7 +87847,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh16-7"
+        "id": "t26vh16-11"
       },
       {
         "code": "T26VH03",
@@ -78129,7 +87873,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh16-8"
+        "id": "t26vh16-12"
       }
     ]
   },
@@ -78147,6 +87891,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Lê Thị Ngọc Nhi",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26vh17-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -78170,7 +87932,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh17-1"
+        "id": "t26vh17-2"
       },
       {
         "code": "T26VH01",
@@ -78200,7 +87962,25 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh17-2"
+        "id": "t26vh17-3"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26vh17-4"
       },
       {
         "code": "T26VH05",
@@ -78227,7 +88007,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh17-3"
+        "id": "t26vh17-5"
       },
       {
         "code": "T26VH01",
@@ -78245,7 +88025,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26vh17-4"
+        "id": "t26vh17-6"
       },
       {
         "code": "T26VH01",
@@ -78261,7 +88041,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh17-5"
+        "id": "t26vh17-7"
       },
       {
         "code": "T26VH02",
@@ -78278,7 +88058,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh17-6"
+        "id": "t26vh17-8"
+      },
+      {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26vh17-9"
       },
       {
         "code": "T26VH03",
@@ -78304,7 +88099,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh17-7"
+        "id": "t26vh17-10"
       },
       {
         "code": "T26VH02",
@@ -78321,7 +88116,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26vh17-8"
+        "id": "t26vh17-11"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26vh17-12"
       },
       {
         "code": "T26VH03",
@@ -78348,7 +88158,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26vh17-9"
+        "id": "t26vh17-13"
       },
       {
         "code": "T26VH05",
@@ -78374,7 +88184,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26vh17-10"
+        "id": "t26vh17-14"
       },
       {
         "code": "T26VH01",
@@ -78404,7 +88214,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26vh17-11"
+        "id": "t26vh17-15"
       },
       {
         "code": "T26VH02",
@@ -78433,7 +88243,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26vh17-12"
+        "id": "t26vh17-16"
       }
     ]
   },
@@ -78490,6 +88300,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn2-n1-voc-2"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn2-n1-vh-1"
+      },
+      {
         "code": "TC26DCN10",
         "subject": "Mạch Điện",
         "teacher": "Lê Minh Tân",
@@ -78534,7 +88362,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-1"
+        "id": "t26dcn2-n1-vh-2"
       },
       {
         "code": "T26VH02",
@@ -78564,7 +88392,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n1-vh-2"
+        "id": "t26dcn2-n1-vh-3"
       },
       {
         "code": "TC26DCN09",
@@ -78613,6 +88441,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "t26dcn2-n1-voc-5"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.107",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn2-n1-vh-4"
       },
       {
         "code": "TC26DCN09",
@@ -78675,7 +88521,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n1-vh-3"
+        "id": "t26dcn2-n1-vh-5"
       },
       {
         "code": "T26VH01",
@@ -78705,7 +88551,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-4"
+        "id": "t26dcn2-n1-vh-6"
       },
       {
         "code": "TC26DCN14",
@@ -78784,39 +88630,6 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-5"
-      },
-      {
-        "code": "T26VH03",
-        "subject": "Lịch sử",
-        "teacher": "Lê Đoàn Hoàng Anh",
-        "dow": 4,
-        "periods": [
-          6,
-          7
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "teal",
-        "id": "t26dcn2-n1-vh-6"
-      },
-      {
-        "code": "T26VH04",
-        "subject": "Vật lý",
-        "teacher": "Bùi Quang Đạt",
-        "dow": 4,
-        "periods": [
-          8,
-          9,
-          10
-        ],
-        "room": "1A.107",
-        "weeks": [
-          17
-        ],
-        "color": "emerald",
         "id": "t26dcn2-n1-vh-7"
       },
       {
@@ -78840,8 +88653,7 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
         "id": "t26dcn2-n1-vh-8"
@@ -78911,6 +88723,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn2-n1-voc-11"
       },
       {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.110",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26dcn2-n1-vh-9"
+      },
+      {
         "code": "TC26MC04",
         "subject": "Pháp luật",
         "teacher": "Lê Thị Thu Thúy",
@@ -78972,7 +88802,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-9"
+        "id": "t26dcn2-n1-vh-10"
       },
       {
         "code": "T26VH01",
@@ -78988,7 +88818,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-10"
+        "id": "t26dcn2-n1-vh-11"
       },
       {
         "code": "T26VH02",
@@ -79004,7 +88834,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n1-vh-11"
+        "id": "t26dcn2-n1-vh-12"
       },
       {
         "code": "TC26DCN12",
@@ -79087,11 +88917,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "emerald",
-        "id": "t26dcn2-n1-vh-12"
+        "id": "t26dcn2-n1-vh-13"
       },
       {
         "code": "T26VH02",
@@ -79108,7 +88937,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n1-vh-13"
+        "id": "t26dcn2-n1-vh-14"
       },
       {
         "code": "T26VH03",
@@ -79130,30 +88959,10 @@ const ALL_CLASSES_DATABASE =
           12,
           13,
           14,
-          15,
-          16
+          15
         ],
         "color": "teal",
-        "id": "t26dcn2-n1-vh-14"
-      },
-      {
-        "code": "TC26DCN14",
-        "subject": "Kỹ thuật lắp đặt điện 1",
-        "teacher": "Hà Thị Thu Phương",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "t26dcn2-n1-voc-17"
+        "id": "t26dcn2-n1-vh-15"
       },
       {
         "code": "TC26DCN14",
@@ -79171,6 +88980,25 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           17
+        ],
+        "color": "orange",
+        "id": "t26dcn2-n1-voc-17"
+      },
+      {
+        "code": "TC26DCN14",
+        "subject": "Kỹ thuật lắp đặt điện 1",
+        "teacher": "Hà Thị Thu Phương",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
         ],
         "color": "orange",
         "id": "t26dcn2-n1-voc-18"
@@ -79529,6 +89357,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn2-n2-vh-5"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn2-n2-vh-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26dcn2-n2-vh-7"
+      },
+      {
         "code": "T26VH04",
         "subject": "Vật lý",
         "teacher": "Nguyễn Thị Bảo Anh",
@@ -79552,7 +89413,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn2-n2-vh-6"
+        "id": "t26dcn2-n2-vh-8"
       },
       {
         "code": "TC26DCN14",
@@ -79617,6 +89478,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26dcn2-n2-voc-11"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 5,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.108",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn2-n2-vh-9"
       },
       {
         "code": "TC26MC04",
@@ -79724,7 +89603,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n2-vh-7"
+        "id": "t26dcn2-n2-vh-10"
       },
       {
         "code": "TC26DCN12",
@@ -79756,7 +89635,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn2-n2-vh-8"
+        "id": "t26dcn2-n2-vh-11"
       },
       {
         "code": "T26VH04",
@@ -79783,7 +89662,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn2-n2-vh-9"
+        "id": "t26dcn2-n2-vh-12"
       },
       {
         "code": "T26VH01",
@@ -79800,7 +89679,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n2-vh-10"
+        "id": "t26dcn2-n2-vh-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          6
+        ],
+        "room": "1A.108",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26dcn2-n2-vh-14"
       },
       {
         "code": "T26VH03",
@@ -79826,7 +89720,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn2-n2-vh-11"
+        "id": "t26dcn2-n2-vh-15"
       },
       {
         "code": "T26VH01",
@@ -79842,26 +89736,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn2-n2-vh-12"
-      },
-      {
-        "code": "TC26DCN14",
-        "subject": "Kỹ thuật lắp đặt điện 1",
-        "teacher": "Hà Thị Thu Phương",
-        "dow": 8,
-        "periods": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "room": "P.ONLINE",
-        "weeks": [
-          18
-        ],
-        "color": "orange",
-        "id": "t26dcn2-n2-voc-17"
+        "id": "t26dcn2-n2-vh-16"
       },
       {
         "code": "TC26DCN14",
@@ -79879,6 +89754,25 @@ const ALL_CLASSES_DATABASE =
           15,
           16,
           17
+        ],
+        "color": "orange",
+        "id": "t26dcn2-n2-voc-17"
+      },
+      {
+        "code": "TC26DCN14",
+        "subject": "Kỹ thuật lắp đặt điện 1",
+        "teacher": "Hà Thị Thu Phương",
+        "dow": 8,
+        "periods": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "room": "P.ONLINE",
+        "weeks": [
+          18
         ],
         "color": "orange",
         "id": "t26dcn2-n2-voc-18"
@@ -80194,6 +90088,21 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Nguyễn Quang Cường",
         "dow": 4,
         "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cdt1-n1-vh-7"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Quang Cường",
+        "dow": 4,
+        "periods": [
           9,
           10
         ],
@@ -80212,7 +90121,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt1-n1-vh-7"
+        "id": "t26cdt1-n1-vh-8"
       },
       {
         "code": "T26VH01",
@@ -80228,7 +90137,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt1-n1-vh-8"
+        "id": "t26cdt1-n1-vh-9"
       },
       {
         "code": "TC26CDT13",
@@ -80257,6 +90166,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "emerald",
         "id": "t26cdt1-n1-voc-7"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Hải Yến",
+        "dow": 5,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cdt1-n1-vh-10"
       },
       {
         "code": "SHL",
@@ -80337,6 +90264,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "t26cdt1-n1-voc-10"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Mỹ Hương",
+        "dow": 6,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.109",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cdt1-n1-vh-11"
       },
       {
         "code": "TC26MC06",
@@ -80425,7 +90370,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt1-n1-vh-9"
+        "id": "t26cdt1-n1-vh-12"
       },
       {
         "code": "T26VH02",
@@ -80442,7 +90387,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt1-n1-vh-10"
+        "id": "t26cdt1-n1-vh-13"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 7,
+        "periods": [
+          7
+        ],
+        "room": "1A.109",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cdt1-n1-vh-14"
       },
       {
         "code": "T26VH04",
@@ -80468,7 +90428,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cdt1-n1-vh-11"
+        "id": "t26cdt1-n1-vh-15"
       },
       {
         "code": "T26VH02",
@@ -80484,7 +90444,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt1-n1-vh-12"
+        "id": "t26cdt1-n1-vh-16"
       },
       {
         "code": "TC26CDT13",
@@ -80690,6 +90650,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Huỳnh Trí Dũng",
         "dow": 3,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cdt1-n2-vh-3"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Huỳnh Trí Dũng",
+        "dow": 3,
+        "periods": [
           6,
           7,
           8
@@ -80713,7 +90691,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt1-n2-vh-3"
+        "id": "t26cdt1-n2-vh-4"
       },
       {
         "code": "T26VH02",
@@ -80743,7 +90721,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt1-n2-vh-4"
+        "id": "t26cdt1-n2-vh-5"
       },
       {
         "code": "TC26CDT09",
@@ -80768,6 +90746,25 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "blue",
         "id": "t26cdt1-n2-voc-5"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.110",
+        "weeks": [
+          19,
+          20
+        ],
+        "color": "violet",
+        "id": "t26cdt1-n2-vh-6"
       },
       {
         "code": "TC26CDT09",
@@ -80810,7 +90807,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cdt1-n2-vh-5"
+        "id": "t26cdt1-n2-vh-7"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 4,
+        "periods": [
+          6
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cdt1-n2-vh-8"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 4,
+        "periods": [
+          7
+        ],
+        "room": "1A.110",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cdt1-n2-vh-9"
       },
       {
         "code": "T26VH03",
@@ -80836,7 +90863,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt1-n2-vh-6"
+        "id": "t26cdt1-n2-vh-10"
       },
       {
         "code": "TC26CDT13",
@@ -80961,7 +90988,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt1-n2-vh-7"
+        "id": "t26cdt1-n2-vh-11"
       },
       {
         "code": "TC26MC06",
@@ -81004,7 +91031,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt1-n2-vh-8"
+        "id": "t26cdt1-n2-vh-12"
       },
       {
         "code": "T26VH01",
@@ -81020,7 +91047,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cdt1-n2-vh-9"
+        "id": "t26cdt1-n2-vh-13"
       },
       {
         "code": "TC26CDT10",
@@ -81083,7 +91110,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cdt1-n2-vh-10"
+        "id": "t26cdt1-n2-vh-14"
       },
       {
         "code": "T26VH04",
@@ -81109,7 +91136,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cdt1-n2-vh-11"
+        "id": "t26cdt1-n2-vh-15"
       },
       {
         "code": "T26VH02",
@@ -81125,7 +91152,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cdt1-n2-vh-12"
+        "id": "t26cdt1-n2-vh-16"
       },
       {
         "code": "TC26CDT13",
@@ -81237,6 +91264,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26han1-n1-vh-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26han1-n1-vh-2"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Đoàn Hoàng Anh",
@@ -81260,7 +91305,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han1-n1-vh-2"
+        "id": "t26han1-n1-vh-3"
       },
       {
         "code": "TC26HAN11",
@@ -81346,7 +91391,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han1-n1-vh-3"
+        "id": "t26han1-n1-vh-4"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26han1-n1-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.211",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26han1-n1-vh-6"
       },
       {
         "code": "T26VH04",
@@ -81372,7 +91447,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26han1-n1-vh-4"
+        "id": "t26han1-n1-vh-7"
       },
       {
         "code": "TC26HAN10",
@@ -81454,7 +91529,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n1-vh-5"
+        "id": "t26han1-n1-vh-8"
       },
       {
         "code": "T26VH01",
@@ -81486,7 +91561,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n1-vh-6"
+        "id": "t26han1-n1-vh-9"
       },
       {
         "code": "TC26MC04",
@@ -81555,7 +91630,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n1-vh-7"
+        "id": "t26han1-n1-vh-10"
       },
       {
         "code": "T26VH02",
@@ -81586,7 +91661,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n1-vh-8"
+        "id": "t26han1-n1-vh-11"
       },
       {
         "code": "TC26MC06",
@@ -81613,6 +91688,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26han1-n1-voc-8"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.211",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26han1-n1-vh-12"
       },
       {
         "code": "TC26HAN09",
@@ -81647,15 +91740,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "emerald",
         "id": "t26han1-n1-voc-10"
@@ -81669,12 +91759,15 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          12,
+          13,
+          14,
+          15,
+          16
         ],
         "color": "emerald",
         "id": "t26han1-n1-voc-11"
@@ -81694,7 +91787,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n1-vh-9"
+        "id": "t26han1-n1-vh-13"
       },
       {
         "code": "T26VH01",
@@ -81710,7 +91803,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n1-vh-10"
+        "id": "t26han1-n1-vh-14"
       },
       {
         "code": "TC26HAN09",
@@ -81773,6 +91866,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26han1-n2-voc-1"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Cẩm Tú",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26han1-n2-vh-1"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Lê Đoàn Hoàng Anh",
@@ -81797,7 +91908,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han1-n2-vh-1"
+        "id": "t26han1-n2-vh-2"
       },
       {
         "code": "T26VH04",
@@ -81823,7 +91934,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26han1-n2-vh-2"
+        "id": "t26han1-n2-vh-3"
       },
       {
         "code": "TC26HAN11",
@@ -81909,7 +92020,55 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26han1-n2-vh-3"
+        "id": "t26han1-n2-vh-4"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Minh Quân",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "1A.210",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26han1-n2-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Bùi Quang Đạt",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26han1-n2-vh-6"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Đoàn Hoàng Anh",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "1A.210",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26han1-n2-vh-7"
       },
       {
         "code": "T26VH03",
@@ -81935,7 +92094,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26han1-n2-vh-4"
+        "id": "t26han1-n2-vh-8"
       },
       {
         "code": "TC26HAN10",
@@ -82017,7 +92176,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n2-vh-5"
+        "id": "t26han1-n2-vh-9"
       },
       {
         "code": "T26VH02",
@@ -82049,7 +92208,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n2-vh-6"
+        "id": "t26han1-n2-vh-10"
       },
       {
         "code": "TC26MC04",
@@ -82118,7 +92277,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n2-vh-7"
+        "id": "t26han1-n2-vh-11"
       },
       {
         "code": "T26VH01",
@@ -82149,7 +92308,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n2-vh-8"
+        "id": "t26han1-n2-vh-12"
       },
       {
         "code": "TC26MC06",
@@ -82210,15 +92369,12 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
         "room": "P.ONLINE",
         "weeks": [
-          12,
-          13,
-          14,
-          15,
-          16
+          17
         ],
         "color": "emerald",
         "id": "t26han1-n2-voc-10"
@@ -82232,12 +92388,15 @@ const ALL_CLASSES_DATABASE =
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          12,
+          13,
+          14,
+          15,
+          16
         ],
         "color": "emerald",
         "id": "t26han1-n2-voc-11"
@@ -82257,7 +92416,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26han1-n2-vh-9"
+        "id": "t26han1-n2-vh-13"
       },
       {
         "code": "T26VH02",
@@ -82273,7 +92432,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26han1-n2-vh-10"
+        "id": "t26han1-n2-vh-14"
       },
       {
         "code": "TC26HAN09",
@@ -82496,6 +92655,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cgkl2-n1-voc-6"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cgkl2-n1-vh-3"
+      },
+      {
         "code": "TC26CGKL12",
         "subject": "Vẽ kỹ thuật",
         "teacher": "Từ Thị Tuyết",
@@ -82536,7 +92713,37 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cgkl2-n1-vh-3"
+        "id": "t26cgkl2-n1-vh-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cgkl2-n1-vh-5"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cgkl2-n1-vh-6"
       },
       {
         "code": "T26VH03",
@@ -82562,7 +92769,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl2-n1-vh-4"
+        "id": "t26cgkl2-n1-vh-7"
       },
       {
         "code": "TC26CGKL15",
@@ -82659,6 +92866,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "rose",
         "id": "t26cgkl2-n1-voc-11"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 4,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cgkl2-n1-vh-8"
       },
       {
         "code": "TC26MC06",
@@ -82793,7 +93018,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n1-vh-5"
+        "id": "t26cgkl2-n1-vh-9"
       },
       {
         "code": "T26VH02",
@@ -82823,7 +93048,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n1-vh-6"
+        "id": "t26cgkl2-n1-vh-10"
       },
       {
         "code": "TC15QTM24",
@@ -82932,7 +93157,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl2-n1-vh-7"
+        "id": "t26cgkl2-n1-vh-11"
       },
       {
         "code": "T26VH04",
@@ -82958,7 +93183,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cgkl2-n1-vh-8"
+        "id": "t26cgkl2-n1-vh-12"
       },
       {
         "code": "TC26CGKL11",
@@ -83021,7 +93246,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n1-vh-9"
+        "id": "t26cgkl2-n1-vh-13"
       },
       {
         "code": "T26VH01",
@@ -83037,7 +93262,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n1-vh-10"
+        "id": "t26cgkl2-n1-vh-14"
       },
       {
         "code": "TC26CGKL11",
@@ -83087,7 +93312,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n1-vh-11"
+        "id": "t26cgkl2-n1-vh-15"
       },
       {
         "code": "T26VH02",
@@ -83103,7 +93328,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n1-vh-12"
+        "id": "t26cgkl2-n1-vh-16"
       },
       {
         "code": "TC26CGKL14",
@@ -83341,6 +93566,39 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cgkl2-n2-voc-7"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Nguyễn Thị Yến",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26cgkl2-n2-vh-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 3,
+        "periods": [
+          6
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26cgkl2-n2-vh-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -83365,7 +93623,22 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl2-n2-vh-3"
+        "id": "t26cgkl2-n2-vh-5"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Võ Thị Thu Thảo",
+        "dow": 3,
+        "periods": [
+          7
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26cgkl2-n2-vh-6"
       },
       {
         "code": "T26VH04",
@@ -83391,7 +93664,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cgkl2-n2-vh-4"
+        "id": "t26cgkl2-n2-vh-7"
       },
       {
         "code": "TC26CGKL15",
@@ -83622,7 +93895,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n2-vh-5"
+        "id": "t26cgkl2-n2-vh-8"
       },
       {
         "code": "T26VH01",
@@ -83652,7 +93925,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n2-vh-6"
+        "id": "t26cgkl2-n2-vh-9"
       },
       {
         "code": "TC15QTM24",
@@ -83722,6 +93995,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26cgkl2-n2-voc-19"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Văn Tuấn",
+        "dow": 6,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26cgkl2-n2-vh-10"
+      },
+      {
         "code": "TC15QTM24",
         "subject": "Bảo vệ môi trường, sử dụng hiệu quả năng lượng và tài nguyên",
         "teacher": "Nguyễn Chí Thức",
@@ -83761,7 +94052,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26cgkl2-n2-vh-7"
+        "id": "t26cgkl2-n2-vh-11"
       },
       {
         "code": "T26VH03",
@@ -83787,7 +94078,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26cgkl2-n2-vh-8"
+        "id": "t26cgkl2-n2-vh-12"
       },
       {
         "code": "TC26CGKL11",
@@ -83850,7 +94141,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n2-vh-9"
+        "id": "t26cgkl2-n2-vh-13"
       },
       {
         "code": "T26VH02",
@@ -83866,7 +94157,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n2-vh-10"
+        "id": "t26cgkl2-n2-vh-14"
       },
       {
         "code": "TC26CGKL11",
@@ -83916,7 +94207,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26cgkl2-n2-vh-11"
+        "id": "t26cgkl2-n2-vh-15"
       },
       {
         "code": "T26VH01",
@@ -83932,7 +94223,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26cgkl2-n2-vh-12"
+        "id": "t26cgkl2-n2-vh-16"
       },
       {
         "code": "TC26CGKL14",
@@ -84088,6 +94379,54 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn3-n1-vh-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 2,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn3-n1-vh-2"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 2,
+        "periods": [
+          6
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26dcn3-n1-vh-3"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          7
+        ],
+        "room": "2A.301",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26dcn3-n1-vh-4"
+      },
+      {
         "code": "T26VH03",
         "subject": "Lịch sử",
         "teacher": "Nguyễn Thị Hồng Ân",
@@ -84111,7 +94450,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn3-n1-vh-2"
+        "id": "t26dcn3-n1-vh-5"
       },
       {
         "code": "TC26DCN14",
@@ -84177,6 +94516,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26dcn3-n1-voc-7"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 4,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.301",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn3-n1-vh-6"
       },
       {
         "code": "SHL",
@@ -84286,7 +94643,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n1-vh-3"
+        "id": "t26dcn3-n1-vh-7"
       },
       {
         "code": "T26VH03",
@@ -84313,7 +94670,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26dcn3-n1-vh-4"
+        "id": "t26dcn3-n1-vh-8"
       },
       {
         "code": "T26VH01",
@@ -84330,7 +94687,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n1-vh-5"
+        "id": "t26dcn3-n1-vh-9"
       },
       {
         "code": "T26VH04",
@@ -84356,7 +94713,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26dcn3-n1-vh-6"
+        "id": "t26dcn3-n1-vh-10"
       },
       {
         "code": "TC26DCN10",
@@ -84484,7 +94841,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n1-vh-7"
+        "id": "t26dcn3-n1-vh-11"
       },
       {
         "code": "T26VH02",
@@ -84514,7 +94871,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n1-vh-8"
+        "id": "t26dcn3-n1-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -84592,7 +94949,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n1-vh-9"
+        "id": "t26dcn3-n1-vh-13"
       },
       {
         "code": "T26VH01",
@@ -84624,7 +94981,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n1-vh-10"
+        "id": "t26dcn3-n1-vh-14"
       }
     ],
     "campus": "CS2",
@@ -84706,6 +95063,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26dcn3-n2-voc-3"
       },
       {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Trần Thị Cẩm Nuôi",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26dcn3-n2-vh-1"
+      },
+      {
         "code": "TC26DCN09",
         "subject": "An toàn điện",
         "teacher": "Nguyễn T. Thu Hương",
@@ -84762,7 +95137,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26dcn3-n2-vh-1"
+        "id": "t26dcn3-n2-vh-2"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Nguyễn Thị Hồng Ân",
+        "dow": 2,
+        "periods": [
+          8
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "teal",
+        "id": "t26dcn3-n2-vh-3"
       },
       {
         "code": "T26VH04",
@@ -84788,7 +95178,22 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26dcn3-n2-vh-2"
+        "id": "t26dcn3-n2-vh-4"
+      },
+      {
+        "code": "T26VH04",
+        "subject": "Vật lý",
+        "teacher": "Nguyễn Thị Bảo Anh",
+        "dow": 2,
+        "periods": [
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          16
+        ],
+        "color": "emerald",
+        "id": "t26dcn3-n2-vh-5"
       },
       {
         "code": "TC26DCN14",
@@ -84821,6 +95226,24 @@ const ALL_CLASSES_DATABASE =
         ],
         "color": "orange",
         "id": "t26dcn3-n2-voc-6"
+      },
+      {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Võ Văn Đạt",
+        "dow": 3,
+        "periods": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "room": "2A.302",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26dcn3-n2-vh-6"
       },
       {
         "code": "TC26DCN14",
@@ -84972,7 +95395,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "emerald",
-        "id": "t26dcn3-n2-vh-3"
+        "id": "t26dcn3-n2-vh-7"
       },
       {
         "code": "T26VH01",
@@ -84990,7 +95413,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n2-vh-4"
+        "id": "t26dcn3-n2-vh-8"
       },
       {
         "code": "T26VH03",
@@ -85016,7 +95439,7 @@ const ALL_CLASSES_DATABASE =
           15
         ],
         "color": "teal",
-        "id": "t26dcn3-n2-vh-5"
+        "id": "t26dcn3-n2-vh-9"
       },
       {
         "code": "T26VH02",
@@ -85033,7 +95456,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n2-vh-6"
+        "id": "t26dcn3-n2-vh-10"
       },
       {
         "code": "TC26DCN10",
@@ -85161,7 +95584,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n2-vh-7"
+        "id": "t26dcn3-n2-vh-11"
       },
       {
         "code": "T26VH01",
@@ -85191,7 +95614,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n2-vh-8"
+        "id": "t26dcn3-n2-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -85269,7 +95692,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26dcn3-n2-vh-9"
+        "id": "t26dcn3-n2-vh-13"
       },
       {
         "code": "T26VH02",
@@ -85301,7 +95724,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26dcn3-n2-vh-10"
+        "id": "t26dcn3-n2-vh-14"
       }
     ],
     "campus": "CS2",
@@ -85342,6 +95765,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26log-n1-voc-1"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 2,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.305",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26log-n1-vh-1"
+      },
+      {
         "code": "T25VH05.1",
         "subject": "Hóa học.",
         "teacher": "Hồ Ngọc Lệ Thanh",
@@ -85366,7 +95807,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-1"
+        "id": "t26log-n1-vh-2"
       },
       {
         "code": "T25VH05.1",
@@ -85392,7 +95833,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-2"
+        "id": "t26log-n1-vh-3"
       },
       {
         "code": "TC26MC09",
@@ -85460,6 +95901,36 @@ const ALL_CLASSES_DATABASE =
         "id": "t26log-n1-voc-4"
       },
       {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26log-n1-vh-4"
+      },
+      {
+        "code": "T25VH05.1",
+        "subject": "Hóa học.",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.201",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26log-n1-vh-5"
+      },
+      {
         "code": "TC26LGT10",
         "subject": "Nhập môn Logistics",
         "teacher": "Vũ Thị Mai",
@@ -85491,6 +95962,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Lê Thị Ngọc Nhi",
         "dow": 4,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.303",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26log-n1-vh-6"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 4,
+        "periods": [
           6,
           7,
           8
@@ -85515,7 +96004,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26log-n1-vh-3"
+        "id": "t26log-n1-vh-7"
       },
       {
         "code": "T26VH01",
@@ -85546,7 +96035,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-4"
+        "id": "t26log-n1-vh-8"
       },
       {
         "code": "TC15QTM24",
@@ -85635,7 +96124,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-5"
+        "id": "t26log-n1-vh-9"
       },
       {
         "code": "T26VH02",
@@ -85666,7 +96155,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26log-n1-vh-6"
+        "id": "t26log-n1-vh-10"
       },
       {
         "code": "TC26LGT11",
@@ -85721,11 +96210,12 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          18
         ],
         "color": "rose",
         "id": "t26log-n1-voc-10"
@@ -85739,12 +96229,11 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          17
         ],
         "color": "rose",
         "id": "t26log-n1-voc-11"
@@ -85811,7 +96300,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-7"
+        "id": "t26log-n1-vh-11"
       },
       {
         "code": "T26VH03",
@@ -85837,7 +96326,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n1-vh-8"
+        "id": "t26log-n1-vh-12"
       },
       {
         "code": "TC26MC04",
@@ -85946,12 +96435,12 @@ const ALL_CLASSES_DATABASE =
         "code": "CD26LGT16",
         "subject": "Quản trị Chuỗi cung ứng",
         "teacher": "Nguyễn Thị Hằng",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9
+          1,
+          2,
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
@@ -86008,6 +96497,24 @@ const ALL_CLASSES_DATABASE =
         "teacher": "Lê Thị Ngọc Nhi",
         "dow": 2,
         "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.201",
+        "weeks": [
+          20
+        ],
+        "color": "violet",
+        "id": "t26log-n2-vh-1"
+      },
+      {
+        "code": "T26VH02",
+        "subject": "Ngữ văn",
+        "teacher": "Lê Thị Ngọc Nhi",
+        "dow": 2,
+        "periods": [
           6,
           7,
           8
@@ -86031,7 +96538,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26log-n2-vh-1"
+        "id": "t26log-n2-vh-2"
       },
       {
         "code": "T26VH01",
@@ -86061,7 +96568,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-2"
+        "id": "t26log-n2-vh-3"
       },
       {
         "code": "TC26MC09",
@@ -86129,6 +96636,24 @@ const ALL_CLASSES_DATABASE =
         "id": "t26log-n2-voc-4"
       },
       {
+        "code": "T26VH01",
+        "subject": "Toán",
+        "teacher": "Trần Thị Thu Hiền",
+        "dow": 3,
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "room": "2A.202",
+        "weeks": [
+          20
+        ],
+        "color": "teal",
+        "id": "t26log-n2-vh-4"
+      },
+      {
         "code": "T26VH05",
         "subject": "Hóa học",
         "teacher": "Hồ Ngọc Lệ Thanh",
@@ -86153,7 +96678,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26log-n2-vh-3"
+        "id": "t26log-n2-vh-5"
       },
       {
         "code": "T26VH01",
@@ -86171,7 +96696,7 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-4"
+        "id": "t26log-n2-vh-6"
       },
       {
         "code": "T26VH01",
@@ -86187,7 +96712,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-5"
+        "id": "t26log-n2-vh-7"
       },
       {
         "code": "T26VH02",
@@ -86204,7 +96729,22 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26log-n2-vh-6"
+        "id": "t26log-n2-vh-8"
+      },
+      {
+        "code": "T26VH05",
+        "subject": "Hóa học",
+        "teacher": "Hồ Ngọc Lệ Thanh",
+        "dow": 3,
+        "periods": [
+          8
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "emerald",
+        "id": "t26log-n2-vh-9"
       },
       {
         "code": "T26VH03",
@@ -86230,7 +96770,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-7"
+        "id": "t26log-n2-vh-10"
       },
       {
         "code": "T26VH02",
@@ -86247,7 +96787,22 @@ const ALL_CLASSES_DATABASE =
           19
         ],
         "color": "violet",
-        "id": "t26log-n2-vh-8"
+        "id": "t26log-n2-vh-11"
+      },
+      {
+        "code": "T26VH03",
+        "subject": "Lịch sử",
+        "teacher": "Lê Văn Thái",
+        "dow": 3,
+        "periods": [
+          9
+        ],
+        "room": "2A.202",
+        "weeks": [
+          17
+        ],
+        "color": "teal",
+        "id": "t26log-n2-vh-12"
       },
       {
         "code": "TC26LGT10",
@@ -86300,7 +96855,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-9"
+        "id": "t26log-n2-vh-13"
       },
       {
         "code": "TC15QTM24",
@@ -86383,7 +96938,7 @@ const ALL_CLASSES_DATABASE =
           16
         ],
         "color": "emerald",
-        "id": "t26log-n2-vh-10"
+        "id": "t26log-n2-vh-14"
       },
       {
         "code": "TC26LGT11",
@@ -86438,11 +96993,12 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9
+          9,
+          10
         ],
         "room": "P.ONLINE",
         "weeks": [
-          17
+          18
         ],
         "color": "rose",
         "id": "t26log-n2-voc-10"
@@ -86456,12 +97012,11 @@ const ALL_CLASSES_DATABASE =
           6,
           7,
           8,
-          9,
-          10
+          9
         ],
         "room": "P.ONLINE",
         "weeks": [
-          18
+          17
         ],
         "color": "rose",
         "id": "t26log-n2-voc-11"
@@ -86531,7 +97086,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "teal",
-        "id": "t26log-n2-vh-11"
+        "id": "t26log-n2-vh-15"
       },
       {
         "code": "T26VH02",
@@ -86560,7 +97115,7 @@ const ALL_CLASSES_DATABASE =
           20
         ],
         "color": "violet",
-        "id": "t26log-n2-vh-12"
+        "id": "t26log-n2-vh-16"
       },
       {
         "code": "TC26MC04",
@@ -86669,12 +97224,12 @@ const ALL_CLASSES_DATABASE =
         "code": "CD26LGT16",
         "subject": "Quản trị Chuỗi cung ứng",
         "teacher": "Nguyễn Thị Hằng",
-        "dow": 7,
+        "dow": 8,
         "periods": [
-          6,
-          7,
-          8,
-          9
+          1,
+          2,
+          3,
+          4
         ],
         "room": "P.ONLINE",
         "weeks": [
